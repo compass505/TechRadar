@@ -23,17 +23,13 @@
     "yesterday_ai": [
       "292e5b324dc3",
       "d6904be835a9",
-      "408b24aea934",
-      "cccdf46f584f"
+      "408b24aea934"
     ],
     "yesterday_enterprise_it": [
       "28aee0930257",
       "292e5b324dc3",
-      "408b24aea934",
-      "cccdf46f584f"
+      "408b24aea934"
     ],
-    "yesterday_development": [
-      "cccdf46f584f"
-    ]
+    "yesterday_development": []
   }
 }
