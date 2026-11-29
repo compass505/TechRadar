@@ -1,5 +1,38 @@
 [
   {
+    "source": "Impress Watch",
+    "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
+    "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+    "summary": "大規模な個人情報漏えいと、AIを用いた高度なフィッシングが増加している現状を解説。人的注意だけでは限界があり、Googleの「高度な保護」など実践的な防御策の導入を勧める。攻撃手法の進化と対策が主テーマ。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "AIを悪用したフィッシング増加という広範なリスクと、実務で取るべき防御策を提示しており読者実務に直結するため。",
+    "published_at": "2026-11-29 09:30:00",
+    "created_at": "2026-11-30 07:11:56"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+    "summary": "ITRが国内ソフトウェア／クラウド147市場を分析し、AIエージェント台頭とSaaSの関係を2029年度までの見通しで示す。SaaS終焉論の実態と市場影響を検証する内容。ベンダー戦略や顧客導入に示唆を与える報告。",
+    "importance": 4,
+    "category": "ビジネス",
+    "reason": "SaaS／クラウド市場の中長期見通しとAIの影響を示す市場分析で、ベンダーやユーザーの戦略判断に直結するため。",
+    "published_at": "2026-11-29 08:00:00",
+    "created_at": "2026-11-30 07:11:56"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+    "summary": "多くの企業でExcel依存が続き、DXやAI導入の障壁になっている点を調査と事例で分析。現場の抵抗や業務慣行の問題点、脱却に向けた実践例と示唆を示す。業務改革とデータ管理の観点から解決策を探る記事。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "業務プロセスとデータ管理がAI/DX導入を阻む具体的な障壁と事例を示し、情シス・経営判断に役立つため。",
+    "published_at": "2026-11-29 08:00:00",
+    "created_at": "2026-11-30 07:11:56"
+  },
+  {
     "source": "＠IT",
     "title": "「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news006.html",
@@ -627,17 +660,6 @@
     "created_at": "2026-11-24 11:23:59"
   },
   {
-    "source": "Impress Watch",
-    "title": "何枚も撮りたくなる小型カメラ「instax Pal 2」 エフェクトも豊富【ミニレビュー】",
-    "url": "https://www.watch.impress.co.jp/docs/review/minireview/2156000.html",
-    "summary": "富士フイルムの小型インスタントカメラ「instax Pal 2」を実機レビュー。天面モニターやファインダーなど操作性が向上、価格は25,300円。",
-    "importance": 1,
-    "category": "ガジェット",
-    "reason": "ガジェット新製品レビューとして読者の購買判断に役立つが技術的影響は限定的",
-    "published_at": "2026-11-22 10:00:00",
-    "created_at": "2026-11-23 06:07:07"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定",
     "url": "https://www.itmedia.co.jp/news/article/2611/22/2000003388/",
@@ -646,28 +668,6 @@
     "category": "AI",
     "reason": "AIと形式検証による高度な学術成果は技術力・信頼性議論やAI応用範囲の評価に直結するため重要",
     "published_at": "2026-11-22 08:21:31",
-    "created_at": "2026-11-23 06:07:07"
-  },
-  {
-    "source": "＠IT",
-    "title": "若手こそ「Linux」を学ぶべきなのはなぜ？ AI時代に「エンジニアとして生き残る方法」",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/22/news001.html",
-    "summary": "AI普及で求められるエンジニア像が変化する中、若手がLinuxを学ぶべき理由を複数の調査結果を基に解説。具体的な学習分野や職務への影響も提示する。",
-    "importance": 1,
-    "category": "開発",
-    "reason": "若手開発者のキャリア指針として有用だが影響範囲は限定的のため低め評価",
-    "published_at": "2026-11-22 08:00:00",
-    "created_at": "2026-11-23 06:07:07"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "AIに必要なのは知識か、企業独自の判断基準か？ 管理職調査で見えたAI活用の盲点",
-    "url": "https://kn.itmedia.co.jp/kn/article/2611/22/2000003384/",
-    "summary": "管理職を対象とした調査で、企業内で利用されなくなったAIツールや用途が半数以上あると判明。企業独自の判断基準や運用面の課題が背景にあると分析される。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "実務導入の落とし穴を示し、経営や情シスのAI導入・運用判断に役立つため採用",
-    "published_at": "2026-11-22 06:00:00",
     "created_at": "2026-11-23 06:07:07"
   },
   {
@@ -2739,17 +2739,6 @@
     "created_at": "2026-10-31 04:58:19"
   },
   {
-    "source": "＠IT",
-    "title": "もう「CVSSで重大→修正急務」は限界 「即対応」脆弱性を9割減らすGitHub推奨の優先順位付け基準",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/30/news060.html",
-    "summary": "GitHubがAdvisory Databaseの分析を基に、CVSSのみではなく実被害やエコシステム要因を加味した脆弱性優先度付けを提案。優先対応を劇的に減らす手法を示す。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "情シス・開発チームの脆弱性対応負荷を下げる実務的提言で、運用方針にすぐ役立つため。",
-    "published_at": "2026-10-30 17:15:00",
-    "created_at": "2026-10-31 04:58:19"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "無印良品、不正アクセスで最大2726万件の会員情報漏えいか 退会済みのユーザーも対象",
     "url": "https://www.itmedia.co.jp/news/article/2610/30/2000002756/",
@@ -2769,50 +2758,6 @@
     "category": "セキュリティ",
     "reason": "大規模な不正出金・サービス停止で金融市場・ユーザーに直ちに広範な影響が及ぶ重大インシデントのため。",
     "published_at": "2026-10-30 12:52:04",
-    "created_at": "2026-10-31 04:58:19"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Meta Ray-Banで向かいの席から撮影→指の動きからスマホのパスワードを解読する盗み見攻撃",
-    "url": "https://www.itmedia.co.jp/news/article/2610/30/2000002684/",
-    "summary": "研究者らがスマートグラス映像から指の動きを解析し、スマホのパスワードを推定する手法を実証。スマートグラスのプライバシーと盗み見リスクが顕在化した研究結果。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "スマートグラス普及に伴う新たなサイドチャネル攻撃の実証は製品設計・利用ポリシーに影響するため掲載価値が高い。",
-    "published_at": "2026-10-30 12:00:00",
-    "created_at": "2026-10-31 04:58:19"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "国産LLM「Sarashina」に初の「思考モデル」 ツール呼び出しやWeb検索性能が向上 APIで提供",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2610/30/2000002743/",
-    "summary": "SB Intuitionsが国産LLM『Sarashina3.2 mini thinking』を発表。初の“思考モデル”で応答精度を高め、ツール呼び出し・Web検索性能を改善、API提供を開始する。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "国内開発のLLMで実運用向けの改善が進む点は企業導入やデータ主権の観点で重要。",
-    "published_at": "2026-10-30 11:11:54",
-    "created_at": "2026-10-31 04:58:19"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Amazon決算、AWS売上高が39.3％増で約5年ぶりの高成長 フリーキャッシュフローは大幅悪化",
-    "url": "https://www.itmedia.co.jp/news/article/2610/30/2000002736/",
-    "summary": "Amazonの四半期決算でAWSが前年比39.3％増と加速、一方で設備投資でフリーキャッシュフローは大幅赤字。Anthropic関連の一時要因で純利益は微減。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "クラウド市場の成長率・投資動向を示す決算は企業戦略と市場予測に直接影響するため重要。",
-    "published_at": "2026-10-30 09:14:48",
-    "created_at": "2026-10-31 04:58:19"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAI、AIの行動指針「Model Spec」を改定 “記憶”の使い方や人間による監督を明記",
-    "url": "https://www.itmedia.co.jp/news/article/2610/30/2000002735/",
-    "summary": "OpenAIがModel Specを改定し、メモリ扱いやエージェントの人間による監督について明確化。モデル呼称を変更するなどガバナンス面の再構成を行った。運用指針の更新が中心。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "AI運用とガバナンスに関わる主要プレーヤーの仕様変更で、企業の導入方針や安全管理に示唆を与えるため。",
-    "published_at": "2026-10-30 08:24:32",
     "created_at": "2026-10-31 04:58:19"
   },
   {
@@ -9329,17 +9274,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "映像に「いつ・誰が・どう編集したか」を刻む技術、NHK技研が開発 来歴情報で“AIフェイク”も判別可能",
-    "url": "https://www.itmedia.co.jp/news/articles/2605/30/news025.html",
-    "summary": "NHK技研がC2PA準拠の来歴情報技術を公開し、撮影から配信までの履歴を記録・検証できる仕組みを展示。放送局と視聴者がコンテンツの信頼性を確認可能にする。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "AI生成コンテンツ対策としてメディア信頼性に直結する技術で、放送・プラットフォーム運用に影響するため。",
-    "published_at": "2026-05-30 09:00:00",
-    "created_at": "2026-05-31 04:52:37"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "OpenAIが生命科学推論AI「GPT-Rosalind」をバイオディフェンスに開放 デュアルユースリスクに懸念も",
     "url": "https://www.itmedia.co.jp/news/articles/2605/30/news031.html",
     "summary": "OpenAIが生命科学向けの推論モデルGPT-Rosalindを、防疫・バイオディフェンス目的で審査済み開発者や政府機関に無償提供するプログラムを発表。生物脅威検知が目的だがデュアルユース（悪用）リスクが指摘されている。",
@@ -9347,17 +9281,6 @@
     "category": "セキュリティ",
     "reason": "生命科学モデルの限定供給だがデュアルユースの安全リスクが高く、政策・セキュリティ面で重大な影響を及ぼすため。",
     "published_at": "2026-05-30 06:48:00",
-    "created_at": "2026-05-31 04:52:37"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "OpenAI、金融機関に「GPT-5.5-Cyber」提供 「日本サイバーアクションプラン」",
-    "url": "https://www.watch.impress.co.jp/docs/news/2113108.html",
-    "summary": "OpenAIが日本でのサイバーセキュリティ協力を強化する計画を発表。金融機関向けにサイバー対策特化モデルGPT-5.5-Cyberを提供し、AISIとの連携も進める。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "重要インフラである金融セクターへのAI導入とサイバー協力は国・企業レベルの安全運用や規制に影響するため。",
-    "published_at": "2026-05-30 00:01:00",
     "created_at": "2026-05-31 04:52:37"
   },
   {
