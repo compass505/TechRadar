@@ -1,5 +1,148 @@
 [
   {
+    "source": "ITmedia NEWS",
+    "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
+    "summary": "Natureの報道を受けて『OpenAIやAnthropicがRSAを破るアルゴリズムを発見した』とのうわさが拡散。元デジタル相が政府対応の準備を促す投稿をした件を報告。",
+    "importance": 2,
+    "category": "法規制",
+    "reason": "暗号の破壊という大きな懸念をめぐる噂と政治的反応だが、真偽未確定で冷静な説明が必要な段階。",
+    "published_at": "2026-11-30 14:19:49",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "＠IT",
+    "title": "NTTドコモが進める「9000万超契約レガシーCRMのフロントエンド分離」、“通信制御の基盤”をどう刷新？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news025.html",
+    "summary": "NTTドコモのレガシーCRMをフロントエンド分離してマイクロサービス化する取り組みと、通信制御・負荷対策の設計課題を解説するケーススタディ。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "大規模顧客基盤を持つ通信事業者のシステム刷新事例は、同規模システム運用や情シスの意思決定に有益。",
+    "published_at": "2026-11-30 13:00:00",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+    "summary": "開発環境に不正アクセスがあり、本番からコピーした過去時点のデータが漏えいした可能性。クラウド経由で自社サーバにも不正アクセスが及んだと公表。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "EC事業者の開発→本番横断で大規模顧客データが影響、運用・クラウド分離の教訓が重要。",
+    "published_at": "2026-11-30 12:22:02",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "マイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
+    "summary": "マイナアプリの脆弱性により、不正リンク経由でユーザーをフィッシングサイトに誘導される恐れが判明。最新版への更新が呼びかけられている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "公的デジタルサービス（マイナ）に関わる脆弱性で国民への影響が大きく、迅速な周知と修正が必要。",
+    "published_at": "2026-11-30 12:21:16",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
+    "summary": "ベルリン工科大チームがACM CCS ’26で発表した論文で、Windows Hello/BitLockerの4桁PINをハードウェア攻撃で実証的に総当たりできる手法を示した。実演では57分で解除。対策が必要。",
+    "importance": 5,
+    "category": "セキュリティ",
+    "reason": "PoC付きで主要認証・暗号化機能（Windows Hello/BitLocker）を現実的に突破しており即時対応・影響が広範。",
+    "published_at": "2026-11-30 12:00:00",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か 米大ら調査",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003482/",
+    "summary": "国際会議で発表された研究は、パスワード変更後も攻撃者が継続してアクセスを維持する「継続的アクセス攻撃」を報告。複数の大手サービスに締め出しの課題があると指摘。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "広範なWebサービスに共通する運用上の欠陥を指摘し、検出・セッション管理の見直しが必要な点で業界影響が大きい。",
+    "published_at": "2026-11-30 12:00:00",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは",
+    "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+    "summary": "キオクシアがNVIDIAと提携し、AIシステムの課題（I/Oやストレージ性能など）を共同で解決する狙いを解説。高性能SSDの活用戦略を示す。",
+    "importance": 4,
+    "category": "半導体",
+    "reason": "大手メモリ企業とGPU大手の連携はAIインフラ最適化に直結し、半導体・データセンター市場への影響が大きい。",
+    "published_at": "2026-11-30 12:00:00",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+    "summary": "NHK文化センターのWebサイトが不正アクセスを受け、受講者約121万人分の氏名、住所などが漏えい。サイトは公開停止中。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "公的色の強い教育サービスで多数の個人情報流出、利用者影響は大きいが範囲は企業大規模事案より狭い。",
+    "published_at": "2026-11-30 11:17:30",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+    "summary": "さくらインターネットが月額固定料金でAIを提供するサービス『シンプルAI』を発表。組み込み用途を想定した料金体系を打ち出す。",
+    "importance": 1,
+    "category": "クラウド",
+    "reason": "クラウドベンダーの料金プラン新設は注目だが製品発表ベースで影響範囲は限定的。",
+    "published_at": "2026-11-30 11:00:49",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+    "summary": "KARTEへの不正アクセスにより、日経IDのユーザー情報約539万件が流出。氏名や生年月、変換済みメール・電話などが含まれると報告。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大手メディアのID基盤が第三者サービス経由で被害、サードパーティ依存とデータ連携のリスク示唆。",
+    "published_at": "2026-11-30 08:13:17",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+    "summary": "参天製薬はCopilot導入により現場主導で約4000のAIエージェントを運用し、導入1年でROIを達成。業務削減やMR訓練など具体活用事例を紹介。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "大企業での現場主導型AI導入成功事例は同業他社の意思決定やROI試算に資するため価値が高い。",
+    "published_at": "2026-11-30 06:30:00",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "Publickey",
+    "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+    "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+    "summary": "Agentic AI FoundationがMCP（Model Context Protocol）仕様の更新頻度を半年ごと（3月・9月）に定めると発表。標準化の安定化を図る意図。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "AIエージェント間の相互運用基準の更新スケジュール確定はエコシステムと開発計画に影響するため開発者目線で重要。",
+    "published_at": "2026-11-30 00:08:08",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
+    "source": "Publickey",
+    "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+    "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+    "summary": "非営利団体が独自のレンダリング/JSエンジンを一から開発するブラウザ『Ladybird』がアルファに到達、Mac/Linuxで試用可能に。",
+    "importance": 1,
+    "category": "開発",
+    "reason": "新規ブラウザエンジンの進捗は技術コミュニティにとって興味深いが当面の業界影響は限定的。",
+    "published_at": "2026-11-30 00:06:36",
+    "created_at": "2026-12-01 14:55:51"
+  },
+  {
     "source": "Impress Watch",
     "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
     "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
@@ -624,17 +767,6 @@
     "category": "企業IT",
     "reason": "Microsoftの主要生産性ツールの廃止で企業の移行計画とデータ管理を情シスが検討する必要があるため。",
     "published_at": "2026-11-23 12:12:33",
-    "created_at": "2026-11-24 11:23:59"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "Rokid、75gのARグラス「Rokid Max 2」を本格展開 69800円",
-    "url": "https://www.watch.impress.co.jp/docs/news/2153983.html",
-    "summary": "Rokidが軽量ARグラスRokid Max 2を日本で本格展開。75gの軽量設計で価格は69,800円、公式ストアで販売を強化する。",
-    "importance": 1,
-    "category": "ガジェット",
-    "reason": "コンシューマ向けの製品展開情報でガジェット読者には関心があるが業界影響は限定的なため。",
-    "published_at": "2026-11-23 09:00:00",
     "created_at": "2026-11-24 11:23:59"
   },
   {
@@ -2673,17 +2805,6 @@
     "created_at": "2026-10-31 04:58:19"
   },
   {
-    "source": "＠IT",
-    "title": "「Pythonは今年も2位」 いま人とAIが“最も使える”言語とは――GitHub年次調査「Octoverse 2026」",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/31/news006.html",
-    "summary": "GitHubの年次レポートで過去1年のプッシュ数やAIエージェント起点のPull Request比率（40％超）などを公表。開発ワークフローと言語選択の変化が示されている。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発現場のワークフロー変化（AI起点のPR増加など）はエンジニア組織やツール選定に直接影響するため重要。",
-    "published_at": "2026-10-31 08:15:00",
-    "created_at": "2026-11-01 04:23:55"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "Binanceの約1兆円流出、北朝鮮ハッカー集団「TraderTraitor」の犯行か",
     "url": "https://www.itmedia.co.jp/news/article/2610/31/2000002775/",
@@ -2692,17 +2813,6 @@
     "category": "セキュリティ",
     "reason": "過去最大級の暗号資産流出で資金洗浄や規制・取引所対応に広範な影響が及ぶため重要。",
     "published_at": "2026-10-31 07:13:43",
-    "created_at": "2026-11-01 04:23:55"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "AIエージェントは「実運用」が主流に 「明確な成果」を得る企業の共通点は？",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/31/news008.html",
-    "summary": "生成AIエージェントの“試用”から“実運用”への移行が進展。INDUSTRIAL-Xの調査で、技術以外（組織・運用）の差が成果を分ける点が明らかに。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "企業のAI導入フェーズ変化と運用上の示唆は経営・情シスの判断に直結するため多くの読者が押さえるべき。",
-    "published_at": "2026-10-31 07:00:00",
     "created_at": "2026-11-01 04:23:55"
   },
   {
@@ -9238,39 +9348,6 @@
     "reason": "重要インフラ向けの指針翻訳・提示は国内事業者の実務対応と規制順守に直結するため高い重要度。",
     "published_at": "2026-06-01 13:00:00",
     "created_at": "2026-06-02 08:08:23"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ソフトバンクG、フランスで最大750億ユーロ（約14兆円）投資 5GWのAIデータセンター整備へ",
-    "url": "https://www.itmedia.co.jp/news/articles/2605/31/news022.html",
-    "summary": "ソフトバンクグループがフランスでAI向けデータセンター5GW分を整備するため、最大750億ユーロを投資。第1フェーズで2031年までに3.1GWを提供し数千人規模の雇用を想定。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "欧州での大規模AIインフラ投資は市場構造やクラウド/SI事業者に影響し、事業戦略・規制面でも重要度が高いため。",
-    "published_at": "2026-05-31 10:31:00",
-    "created_at": "2026-06-01 04:52:36"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "日立はAnthropicと組んで何を狙うのか 従業員29万人へのClaude導入で目指す姿",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2605/30/news010.html",
-    "summary": "日立がAnthropicと提携し、従業員29万人規模でClaude導入を進める戦略を解説。ミッションクリティカル領域でのAI活用やガバナンスの狙いに焦点。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "大手企業による大規模AI導入は企業ITの実務、ガバナンス、ベンダー戦略に直結するため有用な事例報告。",
-    "published_at": "2026-05-31 08:00:00",
-    "created_at": "2026-06-01 04:52:36"
-  },
-  {
-    "source": "＠IT",
-    "title": "「開発者はおいしい脆弱性になった」 AIコーディング、採用、OSS、CI/CD“4つの包囲網”と生存戦略",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2605/31/news005.html",
-    "summary": "AIコーディングやエージェント、OSS利用、CI/CD自動化の普及で開発者が攻撃者の狙い目になっている点を指摘。組織が取るべき防御策や権限管理の在り方を論じる。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "開発プロセスとツールの変化が直接的に組織の攻撃面を拡大しており、情シス・開発・セキュリティの対応が急務なため。",
-    "published_at": "2026-05-31 08:00:00",
-    "created_at": "2026-06-01 04:52:36"
   },
   {
     "source": "ITmedia NEWS",

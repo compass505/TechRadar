@@ -3,8 +3,7 @@
   "surfaces": {
     "top_yesterday": [
       "23322b6dc5d9",
-      "ac561e706570",
-      "cd799e010035"
+      "ac561e706570"
     ],
     "recent_important": [
       "8c370d7adac4",
@@ -23,18 +22,12 @@
       "e47ad9372471"
     ],
     "yesterday_ai": [
-      "ac561e706570",
-      "cd799e010035",
-      "24d247fa9ef0"
+      "ac561e706570"
     ],
     "yesterday_enterprise_it": [
       "23322b6dc5d9",
-      "ac561e706570",
-      "cd799e010035",
-      "24d247fa9ef0"
+      "ac561e706570"
     ],
-    "yesterday_development": [
-      "24d247fa9ef0"
-    ]
+    "yesterday_development": []
   }
 }
