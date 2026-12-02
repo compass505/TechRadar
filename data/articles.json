@@ -1,5 +1,115 @@
 [
   {
+    "source": "Publickey",
+    "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+    "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+    "summary": "AWSがAIエージェントと形式検証を組み合わせた『Project C2』を発表。仕様とコードから検証可能なLean形式のコードを生成し、稀なバグの検出・修正を図る。",
+    "importance": 3,
+    "category": "開発",
+    "reason": "ソフトウェア品質と自動検証に関する技術的前進で、開発プロセスに影響を与える可能性がある。",
+    "published_at": "2026-12-01 15:09:38",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "＠IT",
+    "title": "偵察から特権奪取まで「わずか数分」 ARTEXのアーキテクチャを“完全解剖”",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news038.html",
+    "summary": "MicrosoftがAI搭載ペネトレーションテストフレームワーク『ARTEX』を分析。AIエージェントが偵察から特権取得まで自動化する手口と検知・緩和策を解説している。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "AIエージェントを悪用した攻撃の自動化は防御側の戦略見直しを迫るため、実務的インパクト大。",
+    "published_at": "2026-12-01 12:45:00",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+    "summary": "児童向け職種の性犯罪歴確認を行う日本版DBSで脆弱性が発覚。こども家庭庁は既存改修を断念しシステムを作り直す方針、本稼働は約1年遅延する見込み。",
+    "importance": 4,
+    "category": "法規制",
+    "reason": "公的審査制度の基盤が脆弱性で作り直しに、制度運用と政府IT調達に大きな影響が及ぶため。",
+    "published_at": "2026-12-01 11:15:38",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+    "summary": "楽天とAST SpaceMobileが新会社を設立し、総務省が1480億円補助する衛星ダイレクト通信事業「J-LEO」の衛星網構築を開始。短期スケジュールで整備を目指す。",
+    "importance": 4,
+    "category": "ビジネス",
+    "reason": "大規模公的補助による通信インフラ事業で競争・政策・市場構造に影響が大きい。",
+    "published_at": "2026-12-01 10:00:00",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+    "summary": "AppleはSiri AIのニュース応答に報道機関のコンテンツを商業契約で活用開始。APやBBCなどが初期提携先で、回答に参照元リンクを付す方針。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "大手プラットフォーマーと報道機関の商業協業はコンテンツ流通と著作権・ビジネスモデルに影響するため重要。",
+    "published_at": "2026-12-01 08:31:38",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "IIJ、ISP向けメールシステムに不正アクセス メアドとパスワード最大30万件超漏えいか",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
+    "summary": "IIJのISP向けメールシステムに不正アクセスが発覚。利用事業者経由で最大30万件超のメールアドレスとパスワードが流出した可能性がある。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "ISP系の認証情報流出は広範囲な二次被害を招く恐れがあり、運用・対策情報が重要。",
+    "published_at": "2026-12-01 08:06:15",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "＠IT",
+    "title": "BASIC認証など約11万件のパスワードを「平文保存」 ロリポップで約51万件の情報漏えい",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html",
+    "summary": "GMOペパボのロリポップで不正アクセスにより約51万件の顧客情報が流出。内部システム経由で氏名やBASIC認証の平文パスワード約11万件が含まれる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "平文パスワードの大量流出は運用/設計の重大欠陥で、情シス・開発に直接影響するため掲載優先度高。",
+    "published_at": "2026-12-01 08:00:00",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+    "summary": "Googleは検索やマップ等の利用履歴について、保存は継続しつつ生成AIのトレーニング利用のみを拒否できる新設定を追加。数カ月で段階提供予定。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "ユーザーデータのAI学習利用に関する設定強化はプライバシーと企業運用のあり方に関わるため関心が高い。",
+    "published_at": "2026-12-01 07:52:34",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
+    "summary": "食材直販サービス『食べチョク』が不正アクセスを受け、現会員だけでなく退会者や購入者、出荷生産者の口座情報なども漏えいした可能性があると発表。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "個人・事業者双方の金融情報流出は被害範囲と実害が大きく、対処や通知の方針が重要。",
+    "published_at": "2026-12-01 07:14:20",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+    "summary": "AnthropicのCEOが次期モデルの事前学習開始を最低6週間延期すると発表。セキュリティ・アライメント強化の自主措置と連邦レベルのAI規制提案を明示した。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "主要AI企業の開発スケジュール変更と自己規律、規制提案は業界のガバナンス動向を示すため注目。",
+    "published_at": "2026-12-01 06:45:54",
+    "created_at": "2026-12-02 22:09:33"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
@@ -2780,17 +2890,6 @@
     "category": "AI",
     "reason": "主要AIベンダーによる共通仕様はデータ利用ポリシーと運用に直接影響し、ウェブ管理者・企業のガバナンス判断に重要。",
     "published_at": "2026-11-01 08:31:07",
-    "created_at": "2026-11-02 04:48:19"
-  },
-  {
-    "source": "＠IT",
-    "title": "「モバイル4社の5G速度、最大9倍の違い」「Wi-Fi 8は“つながらない”を改善へ」――無線通信のいま",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/01/news001.html",
-    "summary": "山手線での実測で同一規格でも5G速度に大きな差、Wi‑Fi 8は最高速度より安定性重視の設計へ。NTTはサブテラヘルツ帯で光に匹敵する超高速伝送を実現する研究を紹介。",
-    "importance": 3,
-    "category": "半導体",
-    "reason": "通信事業者・端末メーカー・インフラ投資に関わる技術トレンドと性能差を示す調査で、現場の判断や製品戦略に有用。",
-    "published_at": "2026-11-01 08:00:00",
     "created_at": "2026-11-02 04:48:19"
   },
   {
@@ -9304,50 +9403,6 @@
     "reason": "州政府による訴訟はAI規制・訴訟リスクの先行事例になり、企業のコンプライアンス戦略に影響する。",
     "published_at": "2026-06-02 07:18:00",
     "created_at": "2026-06-03 08:07:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "市役所のPC83台が盗難被害 中に11万人分の個人情報――委託先社員を逮捕、転売目的か 浦添市",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/01/news086.html",
-    "summary": "浦添市で業務用ノートPC83台が盗難に遭い、うち3台に住民登録者11万5526人分の個人情報が含まれていたと発表。委託先社員が逮捕され、転売目的の疑い。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "地方自治体の大量個人情報が外部に出る可能性があり、委託管理や物理・データ保護の見直しを迫る事案のため。",
-    "published_at": "2026-06-01 16:50:00",
-    "created_at": "2026-06-02 08:08:23"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Intel、データセンター向け新CPU「Xeon 6+」発表 エージェンティックAI基盤を強化",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/01/news103.html",
-    "summary": "Intelがデータセンター向けCPU「Xeon 6+」を発表。Intel 18Aプロセス採用で前世代比最大2.5倍の性能を主張。新イーサネットコントローラや次世代DC GPU情報も公開。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "データセンター・クラウド事業者やサーバー供給に直接影響する世代交代で、業界戦略とAI基盤に大きな意味があるため。",
-    "published_at": "2026-06-01 15:28:00",
-    "created_at": "2026-06-02 08:08:23"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NVIDIA、Windows用プロセッサ「RTX Spark」発表 ノートPCでローカルAIを高速実行",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/01/news088.html",
-    "summary": "NVIDIAがPC向け新チップ「RTX Spark」を発表。ノートPCでのローカルAI実行を想定し、高性能GPU機能と大容量ユニファイドメモリを特徴とする。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "ローカルAI実行を前提としたSoCの登場はデバイス設計・業務端末の在り方やエッジAI導入に影響するため重要。",
-    "published_at": "2026-06-01 14:00:00",
-    "created_at": "2026-06-02 08:08:23"
-  },
-  {
-    "source": "＠IT",
-    "title": "「ゼロトラストの前に既定パスワード変更を」 IPA、重要インフラを守る「最低限のセキュリティ」を刷新",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/01/news048.html",
-    "summary": "IPAがCISAのCross-Sector Cybersecurity Performance Goals Ver.2の日本語訳を公開。重要インフラ事業者向けの最低限のサイバーセキュリティ対策を提示する。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "重要インフラ向けの指針翻訳・提示は国内事業者の実務対応と規制順守に直結するため高い重要度。",
-    "published_at": "2026-06-01 13:00:00",
-    "created_at": "2026-06-02 08:08:23"
   },
   {
     "source": "ITmedia NEWS",
