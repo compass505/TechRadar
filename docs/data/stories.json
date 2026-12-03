@@ -199,373 +199,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "c53ef9513d8f",
-    "title": "6分に1つのペースで悪性パッケージが見つかる オープンソースエコシステムを狙う攻撃の実態",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "Sonatype調査で2026年Q1に2万件超の悪性オープンソースパッケージを検出。サプライチェーン攻撃の頻度とリスクが高まっている。",
-    "reason": "開発者・運用チームが依存管理とセキュリティ対策を見直すべき供給連鎖リスクの深刻な実態報告。",
-    "published_at": "2026-06-02 13:00:00",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/02/news056.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "76688bc98fd5",
-    "title": "Cisco年次イベントの目玉は“超統合”AgenticOps基盤「Cisco Cloud Control」",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "企業IT",
-    "summary": "CiscoがAIエージェントでネットワーク／インフラ運用とセキュリティを自動化する『Cisco Cloud Control』を発表。AgenticOpsを標榜し運用の高度化を狙う。",
-    "reason": "ネットワーク／運用の自動化とセキュリティ統合は大企業IT運用に直接影響する戦略的プロダクトため重要。",
-    "published_at": "2026-06-02 22:00:00",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/02/news126.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 3,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "6564ea676d15",
-    "title": "Google擁するAlphabet、AI基盤増強に向け800億ドルの株式調達へ",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "ビジネス",
-    "summary": "AlphabetがAI向けインフラ拡充のため総額約800億ドルの株式資本調達を発表。設備投資を優先しAI供給能力の拡大を狙う。市場・業界投資に大きな影響を与える動き。",
-    "reason": "AIインフラ向け巨額調達は産業投資・競争力に直結する重要な戦略ニュースのため。",
-    "published_at": "2026-06-02 09:34:00",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/02/news066.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "e898ceab766c",
-    "title": "Microsoft、初の自社推論モデル「MAI-Thinking-1」発表 蒸留なしでゼロから学習",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "Microsoftが自社推論モデルMAI-Thinking-1（350億パラメータ）と独自チップMaia 200を発表。クリーンデータでゼロから学習し高効率を強調。AIインフラと競争軸に影響。",
-    "reason": "大手による独自モデル＋チップの発表はAI基盤競争とオンプレ／クラウド投資に波及するため高評価。",
-    "published_at": "2026-06-02 21:45:55",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/aiplus/article/2606/03/2000000050/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "713704c7049b",
-    "title": "フロリダ州がOpenAIとアルトマンCEOを提訴 ChatGPTを「子供を危険にさらす製品」と非難",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "フロリダ州がOpenAIとCEOを提訴し、ChatGPTが未成年者らを危険に晒す設計だと主張。州レベルでの法的対立が表面化している。",
-    "reason": "州政府による訴訟はAI規制・訴訟リスクの先行事例になり、企業のコンプライアンス戦略に影響する。",
-    "published_at": "2026-06-02 07:18:00",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/02/news063.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 3,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "ba113f4e866d",
-    "title": "マネーフォワードの銀行連携、再開率99％超でも「完全復旧」に至らないワケ",
-    "published_date": "2026-06-02",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "マネーフォワードがGitHub不正アクセスに伴う銀行連携停止からの復旧が遅れる背景に、銀行法上の規制要件が関与。技術復旧と法的要件の差が課題となっている。",
-    "reason": "開発者のセキュリティ事故が金融系サービスの法規制と運用に直結した事例で、情シスと経営判断に重要。",
-    "published_at": "2026-06-02 17:38:00",
-    "created_at": "2026-06-03 08:07:56",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/02/news097.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 1,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "a2630c002f20",
-    "title": "Amazon Bedrockで「GPT-5.5」解禁、Codexでも利用可能 USリージョンのみ、日本リージョンは未定",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "クラウド",
-    "summary": "OpenAIのフロンティアモデルがAmazon Bedrock経由で利用可能に。GPT-5.5を含む提供は当面米国リージョン限定で、日本での対応時期は未定。",
-    "reason": "主要クラウド経由での最先端モデル提供はクラウド戦略と企業利用に直結するため重要。",
-    "published_at": "2026-06-03 05:38:42",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/aiplus/article/2606/03/2000000051/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development"
-    ],
-    "ai_relevance_score": 3,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "6c83b3fbebc0",
-    "title": "Microsoft、AIエージェント用のカスタマイズ可能な分離環境「Microsoft Execution Containers」発表 OpenClawも動作",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "MicrosoftがAIエージェント用の分離環境『Microsoft Execution Containers（MXC）』を発表。エージェントの安全な実行・隔離を目的とした仕組みで拡張性を重視。",
-    "reason": "エージェント運用の安全性・運用性に関わる重要な基盤技術で企業導入に直結するため。",
-    "published_at": "2026-06-03 11:02:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news074.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "bbef3eda32f0",
-    "title": "Microsoft、AndroidベースのAIエージェント基盤「Solara」発表 Snapdragon搭載のバッジ型端末も披露",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "MicrosoftがAIエージェント実行に特化した『Project Solara』を発表。AOSPベースOSとバッジ型端末などリファレンスを公開し、企業でのパイロットを開始。",
-    "reason": "エージェントファーストのプラットフォームと端末の組合せは企業導入・運用モデルを変えうるため重要。",
-    "published_at": "2026-06-03 07:49:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news066.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "713a95f47420",
-    "title": "Microsoft、自社開発した7つのAIモデル発表 画像編集や音声認識も",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "Microsoftが7つの自社AIモデル群『Microsoft AI Models』を発表。生成や認識分野をカバーし、企業向けの選択肢を拡充する狙い。",
-    "reason": "大手プラットフォーマのモデル公開は産業・クラウド戦略に影響し、企業ITの選択肢を変えるため。",
-    "published_at": "2026-06-03 11:03:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news077.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "08e79d658252",
-    "title": "トランプ米大統領、AI安全保障に関する大統領令に署名 最先端モデルを公開30日前に政府が検査可能に",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "トランプ大統領がAIの安全保障を巡る大統領令に署名。政府が最先端モデルを事前検査できる任意枠組みを構築し、CISAや国防省の関与を強化する。",
-    "reason": "米国の政策はグローバルなAI開発・運用に影響を与えるため企業戦略に重要。",
-    "published_at": "2026-06-03 09:42:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news068.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "4ffb8f200026",
-    "title": "気象庁、線状降水帯情報の不具合続く 直近でシステム刷新も関連性は「現時点で不明」",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "その他",
-    "summary": "気象庁の線状降水帯情報で不具合が継続。新たな防災気象情報運用開始直後で、台風接近時に情報発表に支障が出ている可能性が指摘されている。SNSで切替との関連が議論中。",
-    "reason": "防災情報システムの信頼性問題は公共安全に直結し、技術的・運用的な波及効果が大きいため。",
-    "published_at": "2026-06-03 16:59:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news123.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "ecbc2e9e3de6",
-    "title": "阿波銀行の情報漏えい、被害のテスト環境は「本来廃止すべきだった」 システム高度化作業でも利用",
-    "published_date": "2026-06-03",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "阿波銀行が顧客情報漏えいの調査結果を公表。侵害を受けたテスト環境は廃止されるべきだったがAIを用いた作業に転用されていた。管理体制の不備で役員処分が実施。",
-    "reason": "銀行の顧客情報漏えいとガバナンス崩壊は金融機関・情シスに重大な示唆を与えるため。",
-    "published_at": "2026-06-03 20:35:00",
-    "created_at": "2026-06-04 08:10:16",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/03/news138.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "3d3467fcb3fc",
     "title": "Alphabet、AI資本調達で需要超過 公募などで450億ドル確保、総額850億ドル計画へ",
     "published_date": "2026-06-04",
@@ -16803,33 +16436,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "a61cdf37f110",
-    "title": "ChatGPTの「Chat」と「Work」統合へ 利用制限はCodexと共通化",
-    "published_date": "2026-11-02",
-    "importance_score": 3,
-    "category": "AI",
-    "summary": "OpenAIがChatGPTのChatとWorkタブを統合し、Codexと利用枠を共通化する計画を発表。エージェント機能の統合で有料プランの利用規定も見直される。",
-    "reason": "ChatGPTの機能統合は開発者・企業の利用フローと料金管理に影響するため押さえておくべき変更。",
-    "published_at": "2026-11-02 10:50:32",
-    "created_at": "2026-11-03 08:09:24",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/aiplus/article/2611/02/2000002781/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 5,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "b5a7fda97069",
     "title": "FBI、Binanceからの60億ドル超の暗号資産窃盗は北朝鮮「TraderTraitor」の犯行と発表",
     "published_date": "2026-11-02",
@@ -16856,62 +16462,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "5d1e9dbc16ff",
-    "title": "GitHub、「Copilot Fusion」正式リリース。タスクに応じて最適なAIモデル選択で高性能かつ低コストに。GitHub Universe 2026",
-    "published_date": "2026-11-02",
-    "importance_score": 3,
-    "category": "開発",
-    "summary": "GitHubがCopilotの新機能『Copilot Fusion』を正式リリース。タスクに応じ複数モデルを最適選択し、性能とコストのバランスを取る仕組みを提供する。",
-    "reason": "開発者向けAIツールの進化は生産性とコストに直結するため、エンジニア読者に有用なアップデート。",
-    "published_at": "2026-11-02 23:36:38",
-    "created_at": "2026-11-03 08:09:24",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/githubcopilot_fusionaigithub_universe_2026.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "1a0096c6f7e9",
-    "title": "Google、宇宙のTPUから初のAI応答を受信 「Project Suncatcher」試作衛星で「Gemma 4」が俳句を詠む",
-    "published_date": "2026-11-02",
-    "importance_score": 3,
-    "category": "AI",
-    "summary": "GoogleのProject Suncatcherで、軌道上のTPUに送ったプロンプトから初のAI応答を受信。試作衛星による宇宙空間でのAI運用評価を進める段階。",
-    "reason": "宇宙を含む分散型AIインフラの実証は長期的なクラウド/インフラ戦略に示唆を与えるため注目に値する。",
-    "published_at": "2026-11-02 08:59:31",
-    "created_at": "2026-11-03 08:09:24",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/02/2000002779/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
     "has_itmedia_article": true
   },
   {
@@ -17082,34 +16632,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "83ed5762a3fc",
-    "title": "Apple、第4四半期として過去最高の増収増益 ターナスCEO初の決算「Siri AIはずっと望んでいたSiri」",
-    "published_date": "2026-11-03",
-    "importance_score": 3,
-    "category": "ビジネス",
-    "summary": "Appleの7–9月期決算は売上高・純利益ともに同四半期で過去最高を記録。新CEOターナスがSiri AIや折りたたみiPhoneなどの戦略を説明。次期も増収見込みを示す。",
-    "reason": "主要テック企業の業績とAI戦略が明示され、業界動向や製品ロードマップ把握に有用なため。",
-    "published_at": "2026-11-03 09:44:48",
-    "created_at": "2026-11-04 06:08:13",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/03/2000002840/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
     "has_itmedia_article": true
   },
   {
@@ -22426,34 +21948,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "1d56d36afc9f",
-    "title": "AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達",
-    "published_date": "2026-11-25",
-    "importance_score": 2,
-    "category": "クラウド",
-    "summary": "AWSのDynamoDB互換データベースをローカルで動かせるオープンソース「ExtendDB」が1.0に到達。開発・テスト環境での互換検証やオフライン利用を容易にする。",
-    "reason": "開発効率とローカル検証の改善に寄与するが、即時の産業影響は限定的。",
-    "published_at": "2026-11-25 00:19:30",
-    "created_at": "2026-11-26 08:42:32",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "cloud",
-      "development"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
     "id": "ed59d4a5186c",
     "title": "ChatGPT、通常のチャットでも「GPT-6.2」が利用可能に",
     "published_date": "2026-11-25",
@@ -22509,33 +22003,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "7f3c1014afe1",
-    "title": "jQuery 4.1正式版がリリース、内部実装をquerySelectorAllに統一でより高速に。jQuery 3.x系最後となるjQuery 3.8も同時リリース",
-    "published_date": "2026-11-25",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "jQuery開発チームがjQuery 4.1正式版をリリース。内部実装をquerySelectorAllに統一し高速化を図るとともに、3.x系の最終となる3.8も同時公開された。",
-    "reason": "フロントエンド開発に広く影響するライブラリ更新で、移行や互換性の確認が必要だが即時危機ではない。",
-    "published_at": "2026-11-25 00:15:39",
-    "created_at": "2026-11-26 08:42:32",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
     "id": "ee259b936618",
     "title": "“再起動なし”で脆弱性からシステムを守る OpenAIらがLinux向けOSS「Shirudo」を公開",
     "published_date": "2026-11-25",
@@ -22563,33 +22030,6 @@
     "urgency_score": 2,
     "utility_score": 0,
     "has_itmedia_article": false
-  },
-  {
-    "id": "6efd1720f808",
-    "title": "「Claude」で作ったアプリをMac／Windowsにインストール可能に 全プランでβ提供",
-    "published_date": "2026-11-25",
-    "importance_score": 2,
-    "category": "AI",
-    "summary": "AnthropicがClaudeで生成したアーティファクトをデスクトップアプリとしてMac/Windowsに導入できる「Install as app」を全プランでβ提供開始。通知やファイル操作権限に対応する。",
-    "reason": "AIアセットの配布と運用が容易になるが、影響範囲は特定ユーザー向けの新機能に留まるため評価を抑制。",
-    "published_at": "2026-11-25 10:07:59",
-    "created_at": "2026-11-26 08:42:32",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/25/2000003431/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
   },
   {
     "id": "3b2fa0175369",
@@ -24165,6 +23605,403 @@
     "ai_relevance_score": 2,
     "practical_impact_score": 0,
     "dev_cloud_relevance_score": 2,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "af8bf48b39e5",
+    "title": "6割超の本番AI、KPIを達成できていなかった IDC調査",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "企業IT",
+    "summary": "IDC調査で、アジア太平洋地域の本番稼働AIのうちKPI達成は37％に留まると報告。導入組織は領域選定やベンダー選択で苦戦しており、後戻りしにくい技術選択のリスクも指摘される。",
+    "reason": "本番AIの効果が限定的という実証は投資判断・導入戦略の見直しを促すため、情シスや経営層に有用。",
+    "published_at": "2026-12-03 08:00:00",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia AI+",
+    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+    "sources": [
+      "ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "256e150a6024",
+    "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "クラウド",
+    "summary": "AWSとOpenAIが協力し、顧客向けにFDE（現地配置エンジニアリング）を展開する計画を公表。クラウド上での大規模モデル導入支援や最適化が狙いとされる。企業向け導入支援の強化。",
+    "reason": "大手クラウドと主要モデルベンダーの協業は企業導入の障壁低減と技術的依存の深化をもたらすため注目に値する。",
+    "published_at": "2026-12-03 00:55:58",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "Publickey",
+    "representative_url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+    "sources": [
+      "Publickey"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 3,
+    "urgency_score": 0,
+    "utility_score": 2,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "372eae44f33e",
+    "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
+    "published_date": "2026-12-03",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "OpenAIが常駐型エージェント「dots」をPlus（$20/月）ユーザーにも提供拡大。バックグラウンド作業の表示や1Password連携などを追加し、モバイルUIも刷新した。",
+    "reason": "消費者向けの機能拡大だが、常駐エージェントの普及は企業利用とプライバシー運用の議論につながるため注目。",
+    "published_at": "2026-12-03 10:59:29",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 4,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "225952c18497",
+    "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "Googleがリアルタイム音声対話モデル「Gemini 4 Live」と70以上言語対応の同時通訳モデルを発表。応答開始遅延を0.39秒に短縮し、スマートグラスなどへの展開を想定している。",
+    "reason": "リアルタイム音声対話・翻訳の性能向上は音声UXや多言語サービスに直結する技術進展で開発・製品戦略に影響する。",
+    "published_at": "2026-12-03 08:33:22",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "37e4e99a15ea",
+    "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "OpenAIがSpaceX傘下のAIコーディングツール「Grok Build」へのモデル提供継続を発表。以前の終了方針を撤回し、最上位モデル「Astra」も提供する。出力利用の保護策を強化した新契約。",
+    "reason": "主要モデルの提供継続と条件変更は開発者ツールのエコシステムやサプライチェーンに影響するため開発者・企業に重要。",
+    "published_at": "2026-12-03 13:06:27",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "31c636ee20f3",
+    "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "109シネマズのオンラインチケット販売システムが不正アクセスを受け、約9万件の個人情報流出の可能性。Web販売を停止し窓口・券売機での販売に切替中。影響は利用者広範囲に及ぶ。",
+    "reason": "顧客データ大量流出および販売停止は消費者影響と運用対応の観点で注目に値する。",
+    "published_at": "2026-12-03 09:51:39",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "ddf00cef42c6",
+    "title": "「PRの25％はゴミコードだが、生成AIはOSS参加の障壁を下げた」 疲弊するメンテナンス現場に生じた“摩擦”",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "開発",
+    "summary": "Linux Foundationの調査で、生成AIによりOSSへのコントリビューションは増加したが、届くプルリクエストの約25％が低品質でメンテナーの負担が増加している。運用面での摩擦が顕在化。",
+    "reason": "OSS運営や開発ワークフローに対する生成AIの影響は、開発組織の方針やツール選定に関わる重要な実務問題であるため。",
+    "published_at": "2026-12-03 09:00:00",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news034.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 2,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "13c48b909c23",
+    "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "半導体",
+    "summary": "ドーナッツロボティクスがオフラインで自律稼働する独自AIチップ試作を発表。高速・省電力化に加えセキュリティ耐性を重視し、フィジカルAI市場での差別化を図る狙い。",
+    "reason": "ロボット向け独自チップはフィジカルAIの安全性・性能に関わるため産業導入や競争に影響する。",
+    "published_at": "2026-12-03 08:30:00",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "c24becd56d43",
+    "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
+    "published_date": "2026-12-03",
+    "importance_score": 4,
+    "category": "法規制",
+    "summary": "米政府が耐量子暗号（PQC）への移行を急ぐよう勧告。Amazon、Google、Microsoftなど大手8社が共同で支持を表明した。暗号更新の計画と業界対応が加速する見込み。",
+    "reason": "国家勧告と主要テック企業の共同支持は暗号基盤の大規模移行を促し、企業の技術・運用計画に直接影響するため。",
+    "published_at": "2026-12-03 17:34:37",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "f6d1aee75e07",
+    "title": "メルカリ、アカウントやパスキー復旧にスマホのマイナカード利用する新方式",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "企業IT",
+    "summary": "メルカリがDigital Credentials APIを使い、スマホのマイナンバーカードで利用者本人確認する仕組みを導入。アカウントやパスキー復旧時のなりすまし対策に適用する予定。",
+    "reason": "デジタルIDを用いた復旧フローはオンラインサービスの認証・復旧設計に影響する実務的な技術導入事例だから。",
+    "published_at": "2026-12-03 21:31:59",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2161728.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "5aa9de7cec23",
+    "title": "ランサムウェア被害は減るどころか過去最多 不正アクセスが相次ぐ影で1063件を記録",
+    "published_date": "2026-12-03",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "Check Pointの調査で2026年10月のランサムウェア被害公表件数が過去最多となり、商用AIを活用する新興恐喝グループの台頭が確認された。脅威の手口が高度化・商業化しているという分析。",
+    "reason": "ランサムウェアの過去最多報告とAI活用組織の台頭は企業防御戦略と投資判断に直結するトレンドだから。",
+    "published_at": "2026-12-03 12:45:00",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news031.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "51aecb490aa9",
+    "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
+    "published_date": "2026-12-03",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "NTTデータのシステムが不正アクセスを受け、京都銀行のローン申込者約1万人分の個人情報が漏えい。うち26人分は運転免許証やマイナンバー画像も含まれる可能性。外部委託先経由の大規模漏えい事案。",
+    "reason": "金融個人情報の大量流出と委託先経由の侵害は業務継続・監督対応を迫る重大事件であり業界影響が大きい。",
+    "published_at": "2026-12-03 09:10:46",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "906a3a333bbf",
+    "title": "半導体開発サイクルを半減へ アプライドマテリアルズが「EPIC」で挑む革新",
+    "published_date": "2026-12-03",
+    "importance_score": 3,
+    "category": "半導体",
+    "summary": "アプライドマテリアルズがAI増大に伴う電力・製造複雑化に対処する新アプローチ「EPIC」を紹介。半導体開発サイクル短縮と効率化が狙いで、設備・製造面の戦略が焦点に。",
+    "reason": "半導体生産効率化はAIインフラの供給能力に直結するため業界とクラウド事業者にとって重要。",
+    "published_at": "2026-12-03 07:30:00",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "Monoist / ITmedia AI+",
+    "representative_url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
+    "sources": [
+      "Monoist / ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "1c9772cb74c4",
+    "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+    "published_date": "2026-12-03",
+    "importance_score": 4,
+    "category": "クラウド",
+    "summary": "AWSがマルチクラウド対応で動作するAIエージェントの自動検出・管理機能「Continuum for agents」をプレビュー公開。エージェントガバナンスと可視化を狙う。企業のクラウド統制に直結する機能。",
+    "reason": "マルチクラウド上の自律エージェント検出は、企業のガバナンスとセキュリティ運用を大きく変えるインフラ技術だから。",
+    "published_at": "2026-12-03 00:53:35",
+    "created_at": "2026-12-04 02:23:32",
+    "representative_source": "Publickey",
+    "representative_url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+    "sources": [
+      "Publickey"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 4,
     "urgency_score": 0,
     "utility_score": 1,
     "has_itmedia_article": false

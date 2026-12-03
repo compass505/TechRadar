@@ -26,8 +26,7 @@
       "befe1d974cd8",
       "d6737673e453",
       "ed59d4a5186c",
-      "ca8fb867bfcc",
-      "6efd1720f808"
+      "ca8fb867bfcc"
     ],
     "yesterday_enterprise_it": [
       "032467f5fd90",
@@ -39,9 +38,6 @@
       "befe1d974cd8",
       "ca8fb867bfcc"
     ],
-    "yesterday_development": [
-      "1d56d36afc9f",
-      "7f3c1014afe1"
-    ]
+    "yesterday_development": []
   }
 }
