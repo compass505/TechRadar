@@ -5,8 +5,6 @@
       "a51b7bc8b26f",
       "8a3e9d841b10",
       "16fa2cfb8ae5",
-      "b8fcc88ab466",
-      "b6a387b2743e",
       "709b31eb1383"
     ],
     "recent_important": [
@@ -24,25 +22,13 @@
       "b5a7fda97069",
       "78acb8e5c1b1"
     ],
-    "yesterday_ai": [
-      "b8fcc88ab466",
-      "b6a387b2743e",
-      "9560a8df5ec7",
-      "3d4314be38d3",
-      "9dfadf06944b"
-    ],
+    "yesterday_ai": [],
     "yesterday_enterprise_it": [
       "a51b7bc8b26f",
       "709b31eb1383",
       "8a3e9d841b10",
       "16fa2cfb8ae5"
     ],
-    "yesterday_development": [
-      "b8fcc88ab466",
-      "b6a387b2743e",
-      "9560a8df5ec7",
-      "3d4314be38d3",
-      "9dfadf06944b"
-    ]
+    "yesterday_development": []
   }
 }

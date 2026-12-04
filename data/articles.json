@@ -1,5 +1,137 @@
 [
   {
+    "source": "ITmedia NEWS",
+    "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+    "summary": "ZOZOTOWNの開発環境で保管していた取引先や従業員情報などの漏えい、あるいはその可能性を発表。先発表の注文情報漏えいに続く追加判明。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大規模EC事業者での追加漏えいは顧客・取引先の信頼とコンプライアンス対応を要するため掲載価値あり。",
+    "published_at": "2026-12-04 20:17:16",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+    "summary": "楽天証券は顧客情報漏えいの経緯で、マスキングされていない本番データを検証用環境に置き、例外手続きを踏んでいなかったと説明した。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "運用・ガバナンスの失敗事例として情シスと開発組織が学ぶべき教訓を含むため掲載に値する。",
+    "published_at": "2026-12-04 18:19:48",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+    "summary": "NTTデータが関与するローン申し込みシステムの情報漏えいで8金融機関がサービス停止。京都銀行では約1万人分の顧客情報漏えいが判明した。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "金融インフラへの影響と複数行の停止は顧客資産・業務継続に関わる重大事案で、情シスと経営判断に直結する。",
+    "published_at": "2026-12-04 15:59:52",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+    "summary": "Forresterが2027年のセキュリティとリスク予測を発表。AI判断の過失により経営責任が問われ得る点など、企業リスクを3つ提示。",
+    "importance": 3,
+    "category": "ビジネス",
+    "reason": "AI運用に伴う法的・経営リスクの警告は取締役会・経営層が押さえるべき示唆を含むため掲載価値がある。",
+    "published_at": "2026-12-04 15:00:00",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+    "summary": "富士通が自社でスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。国内事業者向けの選択肢を示すモデル。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "国産LLMはデータ主権・規制対応や企業のAI導入戦略に影響するため国内企業・情シスにとって関心度が高い。",
+    "published_at": "2026-12-04 12:49:26",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ITシステムの「暗号破り」、AIで早まる恐れ 米政府とIT大手が勧告 仮想通貨は暴落",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+    "summary": "AIの進展が暗号解読を加速する懸念を受け、米政府とIT大手がサイバーセキュリティ強化の前倒しを促す勧告を発表した。市場では仮想通貨が反応した。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "政府・業界の共同勧告は組織の暗号政策や計画変更を促すため、情シス・経営判断に資する情報。",
+    "published_at": "2026-12-04 12:15:30",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+    "summary": "AWSの「AI Factories」がOpenAIやAnthropicのモデルを顧客データセンターで動かせる対応を追加。オンプレでの商用モデル運用を支援する動き。",
+    "importance": 4,
+    "category": "クラウド",
+    "reason": "クラウド事業者が主要汎用モデルのオンプレ提供を後押しし、エンタープライズの導入選択肢とリスク管理に直接影響。",
+    "published_at": "2026-12-04 10:41:06",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+    "summary": "Cloudflareが全製品と社内インフラの耐量子暗号（PQC）移行を2027年末に前倒し。無償の耐量子証明書発行など移行支援も発表した。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "インターネット基盤を提供する事業者の前倒し宣言は業界全体のスケジュールと実運用に直結するため情シス・開発者に重大影響。",
+    "published_at": "2026-12-04 09:34:36",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "＠IT",
+    "title": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news044.html",
+    "summary": "Postmanの年次調査で、AIエージェント本番運用が進む一方でID管理や専用セキュリティ対策が追いついていない実態が示された。",
+    "importance": 3,
+    "category": "開発",
+    "reason": "API設計・セキュリティの実務課題を示す定量調査で、開発組織と情シス両方に即した示唆があるため有用。",
+    "published_at": "2026-12-04 09:00:00",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+    "summary": "AIエージェントによる実事故108件をオフラインで再現し、原因と防御策の有効性を検証した研究。主要モデルで再発率は最大約30％。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "AIエージェントの実務運用リスクと防御策評価は開発者・情シスの実践的対策に直結するため重要。",
+    "published_at": "2026-12-04 08:00:00",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
+    "summary": "フアンCEOが上院公聴会で自社製AI半導体搭載機器の中国密輸を容認的に認識していると証言。議会からの追及と政界の反応が対照をなした。",
+    "importance": 4,
+    "category": "半導体",
+    "reason": "輸出管理・地政学と産業サプライチェーンに直結する発言で、半導体企業の戦略と規制リスクに影響するため重要。",
+    "published_at": "2026-12-04 07:48:30",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
+    "source": "Publickey",
+    "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+    "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+    "summary": "Amazon Aurora PostgreSQLにデータベースのブランチ作成機能がプレビューで追加。開発・テスト向けに本番コピーを簡単に作れる機能。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "データベース運用とデプロイの効率に寄与する開発者向け新機能で、導入検討に役立つが緊急性は低い。",
+    "published_at": "2026-12-04 00:34:06",
+    "created_at": "2026-12-05 07:38:52"
+  },
+  {
     "source": "Impress Watch",
     "title": "メルカリ、アカウントやパスキー復旧にスマホのマイナカード利用する新方式",
     "url": "https://www.watch.impress.co.jp/docs/news/2161728.html",
@@ -590,17 +722,6 @@
     "importance": 3,
     "category": "開発",
     "reason": "大規模レガシー移行プロジェクトでの実務的な課題とAI適用の限界を示し、プロジェクト計画やリスク管理に直接役立つ内容。",
-    "published_at": "2026-11-27 05:00:00",
-    "created_at": "2026-11-28 08:35:54"
-  },
-  {
-    "source": "＠IT",
-    "title": "【Win11新機能】もうインストールメディアは不要？ Windows 11「クラウドリビルド」のメリットと落とし穴",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news020.html",
-    "summary": "Windows 11の回復機能「クラウドリビルド」はWinREからOSイメージとドライバを取得して再インストール可能にする。復旧や機器廃棄時の注意点、実行条件を解説。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "PC運用・復旧の手順に影響する実務的な機能で、情シス向けの注意点や導入判断に有用だが影響範囲は限定的。",
     "published_at": "2026-11-27 05:00:00",
     "created_at": "2026-11-28 08:35:54"
   },
@@ -2795,17 +2916,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "GitHub、「Copilot Fusion」正式リリース タスクに応じて最適なAIモデル選択、高性能・低コスト両立",
-    "url": "https://www.itmedia.co.jp/news/article/2611/04/2000002869/",
-    "summary": "GitHubはAI支援の新機能『Copilot Fusion』を正式リリース。タスクに応じた最適モデル選択で性能とコストの両立を図り、開発ワークフローへのAI統合が進む。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発者ツールの進化で実務の生産性とコスト感が変わるため、エンジニアや組織の導入判断に有用。",
-    "published_at": "2026-11-04 13:13:20",
-    "created_at": "2026-11-05 06:22:43"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "メルアド7700万件流出か アララメッセージの不正アクセスで続報 共通環境から契約企業のサーバへ侵入 悪用も確認",
     "url": "https://www.itmedia.co.jp/news/article/2611/04/2000002861/",
     "summary": "メール配信サービス『アララメッセージ』への不正アクセスで約7700万件のメールアドレスが外部へ流出、影響は最大約380社に及ぶ可能性。サービスは全面停止中で再開時期未定。",
@@ -2813,50 +2923,6 @@
     "category": "セキュリティ",
     "reason": "多数企業に波及する大規模流出で、顧客対応・通知と業務停止が広範に発生しているため業界影響が大きい。",
     "published_at": "2026-11-04 10:41:58",
-    "created_at": "2026-11-05 06:22:43"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "Anthropic、AIの応答が「本当にそのモデルによるものか」を暗号技術で証明する「FlashProve」を公開",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/04/2000002863/",
-    "summary": "Anthropicが応答が指定モデル由来であることを証明する暗号ベースのシステム『FlashProve』を発表。zkSNARKを活用した研究プロトタイプとしてコード等を公開した。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "出力信頼性やモデルすり替え対策に直結する技術であり、AIサービス運用やセキュリティ設計に示唆を与えるため重要。",
-    "published_at": "2026-11-04 10:40:15",
-    "created_at": "2026-11-05 06:22:43"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Apple、刷新版「Siri AI」を全開発者に開放 アプリ連携で予約や注文などの操作が可能に",
-    "url": "https://www.itmedia.co.jp/news/article/2611/04/2000002855/",
-    "summary": "AppleがSiri AIの新機能を開発者向けに開放。App Intents経由でアプリ連携し、ユーザーはアプリを開かずに予約や注文などをSiri経由で操作可能に。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "プラットフォーム側のAPI開放はアプリ設計やUX、データ・権限設計に影響するため開発者と事業者に重要。",
-    "published_at": "2026-11-04 09:37:42",
-    "created_at": "2026-11-05 06:22:43"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "東北大とアイシンがSTT-MRAM搭載AIチップを開発、16nmプロセスでは世界初",
-    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/04/news046.html",
-    "summary": "東北大学とアイシンがSTT-MRAMを搭載した近メモリコンピューティング型AIチップを開発。OS起動やAI推論の高速化・省電力化を実証し、組込みやエッジ用途での実用化を目指す。",
-    "importance": 3,
-    "category": "半導体",
-    "reason": "メモリ技術と近メモリ演算による省電力・高速化はAIチップ設計とエッジ適用に直接関係するため半導体分野で注目度が高い。",
-    "published_at": "2026-11-04 06:45:00",
-    "created_at": "2026-11-05 06:22:43"
-  },
-  {
-    "source": "Publickey",
-    "title": "GitHubが従来比180倍のスループット性能向上を実現へ、来年初頭に。AIエージェント時代に対応。GitHub Universe 2026",
-    "url": "https://www.publickey1.jp/blog/26/github180aigithub_universe_2026.html",
-    "summary": "GitHubがAIエージェント時代を見据え、来年初頭に従来比で最大180倍のスループット向上を目指す計画を発表。大規模自動化への対応が目的。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発プラットフォームの大幅なスケール改善はCI/CDや自動化、AIエージェント実行環境に影響するため開発組織に重要。",
-    "published_at": "2026-11-04 00:16:22",
     "created_at": "2026-11-05 06:22:43"
   },
   {
@@ -9282,61 +9348,6 @@
     "reason": "国家レベルで先端AIをサイバー防衛に組み込む動きは、政府・インフラ事業者のセキュリティ戦略に影響するため重要。",
     "published_at": "2026-06-05 03:59:22",
     "created_at": "2026-06-06 06:12:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "TSMC、AI活用拡大による成長維持に自信 株主総会、東京エレクトロンとの取引は継続",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/04/news119.html",
-    "summary": "TSMCのCEOは株主総会で、AI活用拡大により最先端技術と製造能力の価値が成長すると述べ、今後の成長維持に強い自信を示した。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "世界最大のファウンドリのAI戦略・市場見通しは半導体サプライチェーンと関連企業に大きな示唆を与える。",
-    "published_at": "2026-06-04 17:55:00",
-    "created_at": "2026-06-05 06:19:53"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "患者1365人分の個人情報漏えいか 看護師が私物PCに情報保存→サポート詐欺被害に 藤田医科大学病院",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/04/news111.html",
-    "summary": "看護師が院内規程に反して患者情報を私物PCに保存し、サポート詐欺被害に遭ったことで1365人分の個人情報が外部に流出した可能性を病院が発表した。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "医療データの大量流出リスクと内部ルール違反による情報管理の脆弱性はコンプライアンス／事業継続に重大な影響。",
-    "published_at": "2026-06-04 16:55:00",
-    "created_at": "2026-06-05 06:19:53"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "東芝や無印良品など、複数の企業で「不審なログイン画面」 各社が注意呼びかけ 「polyfill io」経由か",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/04/news102.html",
-    "summary": "複数企業サイトで不審な認証画面が表示される事象が相次ぎ、共通の起点が外部サービス「polyfill.io」と疑われている。各社は情報漏えいを否定するが、利用者にパスワード変更を促している。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "外部サービス経由のサプライチェーン系フィッシング/乗っ取り懸念で複数大手に波及、企業と情シスに影響の大きい事案。",
-    "published_at": "2026-06-04 16:47:00",
-    "created_at": "2026-06-05 06:19:53"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "Alphabet、AI資本調達で需要超過 公募などで450億ドル確保、総額850億ドル計画へ",
-    "url": "https://www.impress.co.jp/docs/news/2114646.html",
-    "summary": "Alphabetは株式調達で約450億ドルを確保、総額で850億ドルを見込み、AIインフラやデータセンターへの巨額投資に充てる方針を示した。",
-    "importance": 4,
-    "category": "ビジネス",
-    "reason": "主要テック企業による巨額資金調達はクラウド/データセンター市場とAIインフラ投資の方向性を左右する重要ニュース。",
-    "published_at": "2026-06-04 06:39:00",
-    "created_at": "2026-06-05 06:19:53"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "「Gemma 4 12B」登場 メモリ16GBのノートPCでも動作するマルチモーダルモデル",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/04/2000000055/",
-    "summary": "Googleがマルチモーダルのオープンモデル「Gemma 4 12B」を発表。統合アーキテクチャで16GBメモリのノートPCでもローカル動作可能、Apache 2.0での提供。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "ローカルで動く高性能オープン・マルチモーダルモデルは開発者・製品戦略に直結し、検証や商用利用のハードルを下げる。",
-    "published_at": "2026-06-04 01:38:23",
-    "created_at": "2026-06-05 06:19:53"
   },
   {
     "source": "ITmedia NEWS",
