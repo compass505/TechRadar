@@ -1,6 +1,50 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+    "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+    "summary": "YouTubeが完全AI生成楽曲をサブスク収益の分配対象から段階的に除外。歌声のAI模倣を検出する業界初のツールを提供し、人間による高品質な楽曲をおすすめで優先する方針を示した。",
+    "importance": 4,
+    "category": "AI",
+    "reason": "プラットフォームの収益配分・コンテンツポリシーと創作者保護に直結する業界重要案件の動き。",
+    "published_at": "2026-12-05 09:29:59",
+    "created_at": "2026-12-06 07:24:17"
+  },
+  {
+    "source": "＠IT",
+    "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
+    "summary": "＠ITの注目記事ランキング。レガシー技術（COBOLやIE残存）による技術的負債と、その解消やAI活用の現実的なアプローチに関する議論が中心。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "現場の技術負債とAI導入の実態を示し、開発者や情シスの判断に資する内容。",
+    "published_at": "2026-12-05 08:00:00",
+    "created_at": "2026-12-06 07:24:17"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+    "summary": "ローソンが調理ロボット「鍋さばきロボ」によるラーメンを3店舗限定で販売、スマホ注文で店内調理する実証実験を開始した。",
+    "importance": 1,
+    "category": "ガジェット",
+    "reason": "小規模な実証実験で商用化の兆しはあるが影響範囲は限定的。",
+    "published_at": "2026-12-05 08:00:00",
+    "created_at": "2026-12-06 07:24:17"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+    "summary": "Anthropicの対話型AI「Claude」がApple Watchでの音声対話に対応。無料プランを含む全プランで利用可能になり、ウェアラブルでのAI利用が拡大する。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "ウェアラブル上での音声AI普及とUX・プライバシーに影響する新機能アップデート。",
+    "published_at": "2026-12-05 07:00:00",
+    "created_at": "2026-12-06 07:24:17"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
     "summary": "ZOZOTOWNの開発環境で保管していた取引先や従業員情報などの漏えい、あるいはその可能性を発表。先発表の注文情報漏えいに続く追加判明。",
@@ -580,28 +624,6 @@
     "category": "セキュリティ",
     "reason": "企業・個人の認証管理方針や情シスのツール選定に直接影響する実務的な注意喚起のため。",
     "published_at": "2026-11-28 17:15:00",
-    "created_at": "2026-11-29 07:10:57"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？ 8年続いたバースデークラブ終了の理由を社長に聞いた",
-    "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
-    "summary": "ゆで太郎システムが個人情報漏洩リスクを理由に約4000人登録のバースデークラブを廃止。顧客関係を個人情報非保持でどう築くか、社長への取材で方針と運用上の判断を解説。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "中小企業の実務的な個人情報リスク対策と非保持戦略が参考になるため。範囲は業界限定。",
-    "published_at": "2026-11-28 10:00:00",
-    "created_at": "2026-11-29 07:10:57"
-  },
-  {
-    "source": "＠IT",
-    "title": "「会員を識別し終えたクレカ番号、全16桁放置」「レガシーシステム闇仕様」 現場を襲う運用・技術・人の負債",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news007.html",
-    "summary": "レガシーシステムに残る運用・技術・人的負債をテーマに、現場で見られる危険な設計や運用実例を紹介。カード番号扱いや識別情報の放置など実務上の失敗事例を整理。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "開発・運用現場が直面する負債の具体例と改善示唆がまとまっており、技術判断に役立つため。",
-    "published_at": "2026-11-28 08:00:00",
     "created_at": "2026-11-29 07:10:57"
   },
   {
@@ -2750,17 +2772,6 @@
     "created_at": "2026-11-06 06:30:45"
   },
   {
-    "source": "＠IT",
-    "title": "「脆弱性報告数が別次元に」 Mythos一般公開を恐れる前に、推奨される7つの優先対策",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/05/news040.html",
-    "summary": "Anthropicの報告を受け、AIモデルを悪用する脅威が増加する現状を踏まえて、企業のセキュリティチームが優先すべき7つの対策をまとめて提示している。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "AIを悪用した攻撃の加速に対する実務的対策は、情シス・セキュリティ担当者にとって有益な指南。",
-    "published_at": "2026-11-05 17:15:00",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "不正アクセスで停止の「ふるさとチョイス」6日再開 まずWeb版から",
     "url": "https://www.itmedia.co.jp/news/article/2611/05/2000002910/",
@@ -2794,17 +2805,6 @@
     "created_at": "2026-11-06 06:30:45"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "「世界最高水準」の性能うたう翻訳LLMをオープン化、PFN 0.8?31Bの4サイズ オンデバイスにも対応",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/05/2000002900/",
-    "summary": "Preferred Networksが翻訳特化LLM「PLaMo 3 Translate」をオープンウェイトで公開。オフラインでスマホや社内サーバー上で動作可能な点を強調している。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "オープンウェイトかつオンデバイス動作可能な翻訳モデルはプライバシー重視の企業導入で利点が大きい。",
-    "published_at": "2026-11-05 13:24:50",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
     "source": "Impress Watch",
     "title": "Google、警察庁と協力してAndroid TVに仕込まれていたバックドアを無効化",
     "url": "https://www.watch.impress.co.jp/docs/news/2153874.html",
@@ -2813,28 +2813,6 @@
     "category": "セキュリティ",
     "reason": "多数デバイスに仕込まれたバックドアの無効化は供給網・デバイスセキュリティ上の大事件で、運用面の示唆が大きい。",
     "published_at": "2026-11-05 12:49:41",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "人気ゲーム「NIKKE」公式PCランチャーで不正プログラム実行か CDN上でスクリプト改ざん ユーザーは対策を",
-    "url": "https://www.itmedia.co.jp/news/article/2611/05/2000002895/",
-    "summary": "人気ゲームの公式PCランチャーでCDN上のスクリプトが改ざんされ、不正プログラムが配布された可能性。運営はパスワード変更やAPIキー再発行などユーザーに対策を呼びかけ。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "ゲームのランチャー改ざんはサプライチェーン攻撃の一例で、開発者・運用側への注意喚起になるため掲載価値あり。",
-    "published_at": "2026-11-05 11:54:38",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAI、「Images 2.6」発表 生成速度50％向上、GIFアニメの生成も可能に",
-    "url": "https://www.itmedia.co.jp/news/article/2611/05/2000002894/",
-    "summary": "OpenAIが画像生成の新版「Images 2.6」を発表。生成速度の向上、GIFアニメ生成、保存写真の再利用などを追加し、開発者向けAPIや電子透かしなど安全対策も強化。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "生成AIの機能向上とAPI・安全対策の更新はプロダクト開発や規程作りに参考になる技術トレンド。",
-    "published_at": "2026-11-05 10:59:38",
     "created_at": "2026-11-06 06:30:45"
   },
   {
@@ -2857,28 +2835,6 @@
     "category": "セキュリティ",
     "reason": "企業サーバやコンテナ基盤直撃の高危険度カーネル脆弱性で、情シスや開発者は即時対応が必要。",
     "published_at": "2026-11-05 07:45:00",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
-    "source": "Publickey",
-    "title": "クラウドインフラのシェア、AWSが26％に後退、Google Cloudは16％に上昇。クラウドインフラ市場全体は過去最大の高成長率へ。2026年第3四半期、Synergy Research",
-    "url": "https://www.publickey1.jp/blog/26/aws26google_cloud1620263synergy_research.html",
-    "summary": "Synergy Researchの調査で2026年第3四半期のクラウドインフラ市場を分析。AWSが市場シェアをやや低下、Google Cloudが上昇し市場全体は高成長を維持している。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "クラウド事業者のシェア変動は企業のクラウド戦略やベンダー選定に影響するため業界注目の指標。",
-    "published_at": "2026-11-05 00:23:21",
-    "created_at": "2026-11-06 06:30:45"
-  },
-  {
-    "source": "Publickey",
-    "title": "GitHubで最も使われている言語は2年連続TypeScript、プルリクの増加率はRust。急成長したOSSはCC Switch、Omarchyなど。GitHub Octoverse 2026",
-    "url": "https://www.publickey1.jp/blog/26/github2typescriptrustosscc_switchomarchygithub_octoverse_2026.html",
-    "summary": "GitHubが年次レポートOctoverse 2026を発表。TypeScriptがトップ言語を維持、RustのPR増加、急成長OSSなど開発者動向をまとめている。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発者動向レポートは技術選定や採用戦略、OSSのトレンド把握に有用。",
-    "published_at": "2026-11-05 00:18:02",
     "created_at": "2026-11-06 06:30:45"
   },
   {
@@ -9293,61 +9249,6 @@
     "reason": "AIが開発プロセスを主導する実例・主張は開発体制や企業戦略、労働構造に直接影響するため業界注目度が高い。",
     "published_at": "2026-06-06 06:31:00",
     "created_at": "2026-06-07 04:59:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "家庭用PCでも数秒でサーバを“落とせる”、HTTP/2の脆弱性をCodexが発見 さくらインターネットも対策",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/05/news119.html",
-    "summary": "HTTP/2の新たなDoS手法「HTTP/2 Bomb」が報告され、少量の通信でWebサーバに過剰負荷をかけ停止させる可能性。ホスティング事業者が早期対策を実施中。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "実運用サーバに短時間で影響を与え得る脆弱性で、情シス・ホスティング事業者の対応が必須のため掲載価値高い。",
-    "published_at": "2026-06-05 19:40:00",
-    "created_at": "2026-06-06 06:12:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "中国スパイ、求人サイトで募集 報酬はオンライン決済で数百万円も ファイブアイズが警告",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/05/news076.html",
-    "summary": "ファイブアイズが、中国の軍事情報機関による求人サイトやSNSを通じたスパイ募集を警告。企業や人材採用のリスク管理を呼びかけている。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "採用チャネルを悪用したスパイ活動の公表は企業の採用・オンボーディング、サプライチェーンセキュリティに直接影響するため必読。",
-    "published_at": "2026-06-05 10:21:00",
-    "created_at": "2026-06-06 06:12:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "量子コンピュータが暗号を破る「Q-Day」迫る Googleは2029年を期限に対応、セキュリティ各社も警告",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/03/news086.html",
-    "summary": "量子コンピュータによる既存暗号解読（Q-Day）に備え、Googleが2029年を目標に対応を進めると公表。セキュリティ業界や政府への対策呼びかけが強まる。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "暗号基盤への長期的リスクであり、企業・政府の移行計画や調達に大きく影響するため重要度高い。",
-    "published_at": "2026-06-05 08:00:00",
-    "created_at": "2026-06-06 06:12:32"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "AIで「生物兵器を簡単に作れる時代」到来--OpenAIらが米議会に「合成DNA規制」を要請",
-    "url": "https://japan.cnet.com/article/35248471/",
-    "summary": "主要AI企業トップが合成DNAの取り扱い規制強化を米政府に要請。生成AIの進化がバイオリスクを高めるとの懸念が背景。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "AIの進展が公共安全・規制に直結する事案で、技術者・経営層・政策担当者にとって重要な政策議題。",
-    "published_at": "2026-06-05 05:57:00",
-    "created_at": "2026-06-06 06:12:32"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "日本政府、AI「ミュトス」アクセス権獲得 サイバー防衛強化 OpenAIやGoogle、MSとも協議へ",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/04/2000000056/",
-    "summary": "日本政府がAnthropicの最先端モデル『Mythos』へのアクセス権を獲得し、サイバー防衛強化の一環として活用を進める方針を表明。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "国家レベルで先端AIをサイバー防衛に組み込む動きは、政府・インフラ事業者のセキュリティ戦略に影響するため重要。",
-    "published_at": "2026-06-05 03:59:22",
-    "created_at": "2026-06-06 06:12:32"
   },
   {
     "source": "ITmedia NEWS",

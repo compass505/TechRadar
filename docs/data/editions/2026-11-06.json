@@ -28,11 +28,7 @@
       "343f82a1eb37",
       "7418e9897994"
     ],
-    "yesterday_ai": [
-      "0a1cea3d4fbe",
-      "cc2bf4cd543c",
-      "72e695eba08f"
-    ],
+    "yesterday_ai": [],
     "yesterday_enterprise_it": [
       "ebb88ae76098",
       "61c5c283d9da",
@@ -40,17 +36,8 @@
       "53b5c0f64074",
       "ce9e94e8b8d3",
       "33833a84ffd3",
-      "47a490e97f50",
-      "0a1cea3d4fbe",
-      "72e695eba08f",
-      "aafec12576ab",
-      "290a698de1bd"
+      "47a490e97f50"
     ],
-    "yesterday_development": [
-      "24d8ea684f76",
-      "cc2bf4cd543c",
-      "aafec12576ab",
-      "290a698de1bd"
-    ]
+    "yesterday_development": []
   }
 }

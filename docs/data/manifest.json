@@ -1,5 +1,5 @@
 {
-  "default_edition_date": "2026-12-05",
+  "default_edition_date": "2026-12-06",
   "editions": [
     {
       "date": "2026-05-26",
@@ -776,6 +776,10 @@
     {
       "date": "2026-12-05",
       "path": "data/editions/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "data/editions/2026-12-06.json"
     }
   ]
 }
