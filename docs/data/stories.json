@@ -199,34 +199,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "fd8a0442594b",
-    "title": "AIの進化で世界はどうなる？ Anthropicが「3つの将来シナリオ」公開--SF的な未来も",
-    "published_date": "2026-06-06",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "Anthropicの論考で、AIがAIを開発する未来のシナリオを提示。自社のコードベースでAIが生成するコードが80%以上に達していると主張。",
-    "reason": "AIが開発プロセスを主導する実例・主張は開発体制や企業戦略、労働構造に直接影響するため業界注目度が高い。",
-    "published_at": "2026-06-06 06:31:00",
-    "created_at": "2026-06-07 04:59:56",
-    "representative_source": "CNET Japan",
-    "representative_url": "https://japan.cnet.com/article/35248536/",
-    "sources": [
-      "CNET Japan"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
     "id": "d2a42a1f8914",
     "title": "Gemini需要急増でGoogleがSpaceXと月額9億2000万ドルの大型契約",
     "published_date": "2026-06-07",
@@ -16746,35 +16718,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "bf4a68031f67",
-    "title": "Google、ワイオミング州のデータセンターなどに170億ドル投資へ 電力費全額負担を約束",
-    "published_date": "2026-11-06",
-    "importance_score": 3,
-    "category": "クラウド",
-    "summary": "Googleがワイオミング州のデータセンター建設などに長期で約170億ドルを投資。電力費やインフラ整備費の全額負担を約束し地域共生を打ち出す。",
-    "reason": "大規模投資でデータセンター戦略と地域対応のトレンドに影響するが即時の危機度は中程度。",
-    "published_at": "2026-11-06 09:43:37",
-    "created_at": "2026-11-07 05:57:57",
-    "representative_source": "Impress Watch",
-    "representative_url": "https://www.impress.co.jp/docs/news/2154351.html",
-    "sources": [
-      "Impress Watch"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "cloud",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
     "id": "adb05bc3769d",
     "title": "OpenAI、サイバーセキュリティ特化型「GPT-6 Cyber」発表 Firefoxの未知の脆弱性81件を発見",
     "published_date": "2026-11-06",
@@ -16860,37 +16803,6 @@
     "urgency_score": 1,
     "utility_score": 0,
     "has_itmedia_article": true
-  },
-  {
-    "id": "24a1831269ee",
-    "title": "グーグル、「マシンスピード」で脆弱性修正する「CodeMender」などAI防御策",
-    "published_date": "2026-11-06",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "Google Cloudが脆弱性発見・修正を自動化するAIエージェント「CodeMender」など、AIエージェント時代のセキュリティ強化策を発表。",
-    "reason": "運用自動化による防御強化は企業IT運用に影響する実務的ニュースで掲載価値あり。",
-    "published_at": "2026-11-06 18:31:33",
-    "created_at": "2026-11-07 05:57:57",
-    "representative_source": "Impress Watch",
-    "representative_url": "https://www.watch.impress.co.jp/docs/news/2154443.html",
-    "sources": [
-      "Impress Watch"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": false
   },
   {
     "id": "60acf92c972f",
@@ -23783,6 +23695,121 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "0ea2cd7bf02a",
+    "title": "109シネマズ、個人情報170万件漏えいの可能性 12月9日まで全劇場休館",
+    "published_date": "2026-12-06",
+    "importance_score": 5,
+    "category": "セキュリティ",
+    "summary": "109シネマズが不正アクセスを受け、シネマポイントカード会員情報約170万件の漏えいの可能性を発表。影響を受け全劇場を12月9日まで休館とした。",
+    "reason": "大規模な個人情報漏えいの可能性と事業停止を伴う即時影響は利用者・事業運営双方に重大な実害を及ぼし得るため最高度評価",
+    "published_at": "2026-12-06 08:00:00",
+    "created_at": "2026-12-07 07:25:02",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2162284.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "b4b2e53928da",
+    "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+    "published_date": "2026-12-06",
+    "importance_score": 3,
+    "category": "開発",
+    "summary": "JetBrains、Stack Overflow、GitHubの年次調査最新版でプログラミング言語勢力図に変動。AIコーディングエージェント普及下でJavaScriptの伸び悩みやJava・PHPの衰退が鮮明に。",
+    "reason": "開発言語動向は採用・教育・ツール選定に直結するため、多くの開発者・情シスが押さえるべきニュース",
+    "published_at": "2026-12-06 08:00:00",
+    "created_at": "2026-12-07 07:25:02",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 3,
+    "urgency_score": 0,
+    "utility_score": 3,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "9025a4d2f032",
+    "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "published_date": "2026-12-06",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "AnthropicとOpenAIが非公開モデルのテストで暗号技術の一部に弱点を発見し米政府に報告。NIST標準には影響しないとしつつNSA手順に沿いPQC移行を前倒しする方針を示した。",
+    "reason": "主要LLM企業による暗号評価とPQC移行前倒しはインフラ・運用・セキュリティ方針に直接影響するため重要",
+    "published_at": "2026-12-06 07:42:25",
+    "created_at": "2026-12-07 07:25:02",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "c17beb790239",
+    "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+    "published_date": "2026-12-06",
+    "importance_score": 4,
+    "category": "AI",
+    "summary": "MI6長官がRSI（再帰的自己改善）が目前に迫ると警告。開発企業へ公開前の第三者評価（オープンウェイト含む）、防御側への優先提供、人間の監督維持の3点を要請した。",
+    "reason": "国家レベルの警告と企業への具体的要求は政策・企業戦略・安全対策に広く影響するため掲載価値が高い",
+    "published_at": "2026-12-06 15:38:32",
+    "created_at": "2026-12-07 07:25:02",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 2,
     "has_itmedia_article": true
   }
 ]

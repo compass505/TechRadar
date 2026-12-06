@@ -36,8 +36,7 @@
     "yesterday_ai": [
       "adb05bc3769d",
       "6b18c9c693ea",
-      "3e59f74ed207",
-      "24a1831269ee"
+      "3e59f74ed207"
     ],
     "yesterday_enterprise_it": [
       "08039872ecf5",
@@ -49,14 +48,10 @@
       "22f60dc0d84e",
       "a7fbc06b1e6b",
       "03659b1e2447",
-      "3e59f74ed207",
-      "24a1831269ee",
-      "bf4a68031f67"
+      "3e59f74ed207"
     ],
     "yesterday_development": [
-      "24e26b89cdfc",
-      "24a1831269ee",
-      "bf4a68031f67"
+      "24e26b89cdfc"
     ]
   }
 }
