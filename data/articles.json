@@ -1,6 +1,127 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+    "summary": "企業向け調査で、生成AIの工数削減効果は高い一方で売上・利益の増加は限定的。経営陣による定期確認など成果に結び付ける方法を提示。",
+    "importance": 2,
+    "category": "ビジネス",
+    "reason": "経営層や担当者がAI投資の効果とKPI設計を考える上で参考になる調査結果。",
+    "published_at": "2026-12-07 18:46:33",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "＠IT",
+    "title": "「発生確率100万分の1のエラーが1秒で数千回」 AWSがLLMとLean定理証明器で始めた「Project C2」の現状",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news031.html",
+    "summary": "AWSはLLMと数学的自動推論を組み合わせたバグ検出手法「Project C2」を発表。従来のAI単体では見逃す極めて低確率のバグも検出できた事例を解説。",
+    "importance": 3,
+    "category": "開発",
+    "reason": "高度な自動検証手法はソフトウェア品質とセキュリティ改善に寄与し、開発組織の注目対象。",
+    "published_at": "2026-12-07 17:30:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+    "summary": "SAPが語る、企業でのAIエージェント導入におけるマルチベンダー対応の障壁と解決策。業務ソフトの多様性を踏まえた実装課題を提示。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "大企業の業務系システムにAIを組み込む際の実務的障壁と戦略が示され、情シスや経営判断に直結。",
+    "published_at": "2026-12-07 15:30:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "＠IT",
+    "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news027.html",
+    "summary": "Datadog調査で、重大なクラウド脆弱性が短期間で急増。AI推論サービスの長期認証情報依存やサプライチェーン攻撃など、クラウド特有の3大リスクを提示。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "クラウド上の重大脆弱性増加はインフラ運用・セキュリティ戦略に直結する業界全体の懸念材料。",
+    "published_at": "2026-12-07 11:00:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ダークウェブ上に「楽天会員情報」流出か メアドや氏名…トクリュウや詐欺に悪用の懸念",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003764/",
+    "summary": "楽天証券の情報漏えいに関連し、会員情報がダークウェブ上に流出した可能性が報告。年収や資産情報なども含まれ、詐欺利用の懸念あり。",
+    "importance": 4,
+    "category": "その他",
+    "reason": "金融顧客の詳細データ流出は個人被害と信用リスクが大きく、対策と監督対応の観点で重要。",
+    "published_at": "2026-12-07 10:56:04",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+    "summary": "ベアーズの基幹システムが不正アクセスを受け、利用者・従業員合わせて約18.4万人分の個人情報（口座情報や鍵管理情報含む）が漏えい。",
+    "importance": 4,
+    "category": "法規制",
+    "reason": "物理的安全に直結する鍵情報や口座情報の流出は被害の深刻度が高く、広範な注意喚起と対応が必要。",
+    "published_at": "2026-12-07 10:26:54",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+    "summary": "GoogleとMozillaが耐量子暗号（PQC）への移行を加速。Chromeは2027年3月以降、P-256を用いる一部認証局を信頼対象外にする方針を表明。",
+    "importance": 4,
+    "category": "その他",
+    "reason": "ブラウザレベルでの暗号移行はTLS運用や証明書戦略に直接影響し、企業側の対応が急務。",
+    "published_at": "2026-12-07 07:56:22",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+    "summary": "SaaSを一元管理するJosysが不正アクセスを受け、利用企業のアクセスキーなどが窃取された恐れ。2026年6月時点で1000以上の組織が利用。",
+    "importance": 4,
+    "category": "企業IT",
+    "reason": "SaaS統合管理ツールの侵害は多数の企業に波及する二次被害リスクが高く、情シス対応が必須。",
+    "published_at": "2026-12-07 05:00:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "＠IT",
+    "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+    "summary": "AIコーディングエージェントの設定や履歴に残った認証情報が公開リポジトリで検出され、複数の漏えい事例が判明。保存場所や対策を整理。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "開発者ツール絡みの認証情報漏洩はサプライチェーン的リスクが高く、開発現場の運用見直しが必要。",
+    "published_at": "2026-12-07 05:00:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "＠IT",
+    "title": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news008.html",
+    "summary": "攻撃者がAIで脆弱性を解析する中、パッチ適用速度の遅さが被害を招いている現状を分析。即実行できる3つの改善策を提案。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "脆弱性悪用の高度化に対する実務的対策は情シス・セキュリティ担当者に有用。",
+    "published_at": "2026-12-07 05:00:00",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "Publickey",
+    "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+    "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+    "summary": "VercelがNext.js 16.5をリリースし、Go言語を用いたWebアプリ開発をサポート。AI時代のパフォーマンスと生産性のバランスを訴求。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "Webフレームワークの言語サポート拡張は開発者の選択肢に影響し、技術戦略の検討材料となる。",
+    "published_at": "2026-12-07 00:58:21",
+    "created_at": "2026-12-08 13:30:45"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
     "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
     "summary": "MI6長官がRSI（再帰的自己改善）が目前に迫ると警告。開発企業へ公開前の第三者評価（オープンウェイト含む）、防御側への優先提供、人間の監督維持の3点を要請した。",
@@ -484,17 +605,6 @@
     "created_at": "2026-12-02 22:09:33"
   },
   {
-    "source": "ITmedia NEWS",
-    "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
-    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-    "summary": "Natureの報道を受けて『OpenAIやAnthropicがRSAを破るアルゴリズムを発見した』とのうわさが拡散。元デジタル相が政府対応の準備を促す投稿をした件を報告。",
-    "importance": 2,
-    "category": "法規制",
-    "reason": "暗号の破壊という大きな懸念をめぐる噂と政治的反応だが、真偽未確定で冷静な説明が必要な段階。",
-    "published_at": "2026-11-30 14:19:49",
-    "created_at": "2026-12-01 14:55:51"
-  },
-  {
     "source": "＠IT",
     "title": "NTTドコモが進める「9000万超契約レガシーCRMのフロントエンド分離」、“通信制御の基盤”をどう刷新？",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news025.html",
@@ -573,17 +683,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-    "summary": "さくらインターネットが月額固定料金でAIを提供するサービス『シンプルAI』を発表。組み込み用途を想定した料金体系を打ち出す。",
-    "importance": 1,
-    "category": "クラウド",
-    "reason": "クラウドベンダーの料金プラン新設は注目だが製品発表ベースで影響範囲は限定的。",
-    "published_at": "2026-11-30 11:00:49",
-    "created_at": "2026-12-01 14:55:51"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
     "summary": "KARTEへの不正アクセスにより、日経IDのユーザー情報約539万件が流出。氏名や生年月、変換済みメール・電話などが含まれると報告。",
@@ -613,17 +712,6 @@
     "category": "AI",
     "reason": "AIエージェント間の相互運用基準の更新スケジュール確定はエコシステムと開発計画に影響するため開発者目線で重要。",
     "published_at": "2026-11-30 00:08:08",
-    "created_at": "2026-12-01 14:55:51"
-  },
-  {
-    "source": "Publickey",
-    "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
-    "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
-    "summary": "非営利団体が独自のレンダリング/JSエンジンを一から開発するブラウザ『Ladybird』がアルファに到達、Mac/Linuxで試用可能に。",
-    "importance": 1,
-    "category": "開発",
-    "reason": "新規ブラウザエンジンの進捗は技術コミュニティにとって興味深いが当面の業界影響は限定的。",
-    "published_at": "2026-11-30 00:06:36",
     "created_at": "2026-12-01 14:55:51"
   },
   {
@@ -2648,17 +2736,6 @@
     "category": "法規制",
     "reason": "国家レベルでの資金投入と政策決定は企業のセキュリティ投資や規制対応に直接影響するため、業界的に重要。",
     "published_at": "2026-11-07 08:00:00",
-    "created_at": "2026-11-08 04:30:03"
-  },
-  {
-    "source": "＠IT",
-    "title": "AIが見落とす“COBOL解析の盲点”――「探す」では足りない、「たどれる文脈」をどう作る？",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/07/news001.html",
-    "summary": "レガシーCOBOL解析でAIが依存関係や影響範囲を見落とす理由を解説。知識グラフを用いた文脈付与による改善策を提案する。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "金融や官公庁などレガシー維持管理に直結する技術的課題と解決策を示しており、開発者・情シスに有用。",
-    "published_at": "2026-11-07 05:00:00",
     "created_at": "2026-11-08 04:30:03"
   },
   {
@@ -9249,17 +9326,6 @@
     "reason": "主要プラットフォーマーによるAIアシスタント刷新は開発者・事業者の戦略やユーザー体験に広範な影響を与えるため高重要度。",
     "published_at": "2026-06-08 04:15:00",
     "created_at": "2026-06-10 02:33:14"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Gemini需要急増でGoogleがSpaceXと月額9億2000万ドルの大型契約",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/07/news024.html",
-    "summary": "SEC提出で判明：SpaceXがGoogleにAIコンピューティング能力を提供する大型契約を締結。NVIDIA製GPUなどを月額約9億2000万ドルで利用する。5月のAnthropic契約に続く大口インフラ取引。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "AIインフラ需要と主要クラウド・ベンダーの供給体制に直接影響する大規模商談で、業界・市場構造に大きな示唆があるため",
-    "published_at": "2026-06-07 09:46:00",
-    "created_at": "2026-06-08 05:03:08"
   },
   {
     "source": "ITmedia NEWS",
