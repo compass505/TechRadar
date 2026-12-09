@@ -1,6 +1,138 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+    "summary": "NYTがSpaceXのAI部門を著作権侵害で提訴。Grokが有料記事を無断学習・出力したと主張し、モデル破棄や損害賠償を要求している。AIと著作権を巡る重要な法的先例になり得る。",
+    "importance": 4,
+    "category": "法規制",
+    "reason": "大手メディアがAI事業者を著作権で訴訟、AI学習データと法的リスクに直結する業界影響が大きい。",
+    "published_at": "2026-12-08 22:34:50",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "国内で漏えいした情報の件数、1年で13倍超に 約6.7億件、約96％が下半期に集中",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
+    "summary": "MM総研の調査で2026年の国内組織からの情報漏えい可能件数が約6.7億件に急増。特に下半期に集中しているとのこと。業界全体のリスク増大を示す統計だ。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "国内全体の漏えい件数が急増、情シスと経営のリスク評価・対策に直結する重要データ。",
+    "published_at": "2026-12-08 18:07:26",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+    "url": "https://www.watch.impress.co.jp/docs/news/2162925.html",
+    "summary": "パルのECサイト『PAL CLOSET』が不正アクセスを受け、約960万件の会員情報と注文情報が流出。クレジットカード情報は同社非保持で除外と発表しているが影響範囲は大きい。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大規模小売系個人情報流出は消費者影響と法的・運用対応が必須で、企業IT運用への示唆が大きい。",
+    "published_at": "2026-12-08 17:33:32",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "セキュリティ基盤「Josys」で不正アクセス サービス一部再開",
+    "url": "https://www.watch.impress.co.jp/docs/news/2162877.html",
+    "summary": "アイデンティティセキュリティ基盤『Josys』が不正アクセスを受けて停止していたが、機能と接続元を限定して段階的に再開。外部連携用アクセスキーの窃取可能性が指摘されている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "ID／アクセス管理基盤の侵害は多くの企業に連鎖的影響を与えるため、情シス向けの優先対応案件。",
+    "published_at": "2026-12-08 15:32:35",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "＠IT",
+    "title": "Google Cloud「自己進化型AIエージェント」の全貌",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news023.html",
+    "summary": "Google Cloudが安全ガバナンス下での「自己進化型AIエージェント」向けリファレンスアーキテクチャを公開。検証・制御を想定した設計と運用上の留意点を解説している。",
+    "importance": 3,
+    "category": "クラウド",
+    "reason": "自己進化型AIの安全設計はクラウド導入企業や開発者にとって実務的なアーキテクチャ指針を提供するため有用。",
+    "published_at": "2026-12-08 12:45:00",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+    "summary": "MITとMicrosoftの研究で、AIコーディング支援ツール導入企業はITエンジニアの新規採用が大幅に減少。特に若手採用の減少が顕著で、労働需要の構造変化を示す結果となった。",
+    "importance": 4,
+    "category": "ビジネス",
+    "reason": "AI導入が採用と労働需給に与える量的影響を示す研究で、企業の人事・戦略判断に直結するため高評価。",
+    "published_at": "2026-12-08 12:00:00",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+    "summary": "SalesforceとOpenAIが連携を強化し、ChatGPTとSalesforceの統合『ChatGPTforce』を発表。営業業務の自動化や見積作成など企業向けユースケースを想定している。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "主要CRMとAIの統合は業務効率・ツール選定に直接影響し、情シスや経営判断で重要になるため掲載価値あり。",
+    "published_at": "2026-12-08 10:42:11",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か Have I Been Pwnedが報告",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+    "summary": "Have I Been Pwnedが、DoorDashのAI悪用を伴う攻撃で約2.74億件のメールアドレスが流出したと報告。氏名や連絡先が中心で、パスワードやカード情報は含まれないとされる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大手プラットフォームでAIを悪用した攻撃による大規模流出は横展開リスクが高く、対応と検討事項が多い。",
+    "published_at": "2026-12-08 10:39:40",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+    "summary": "主要AI・ツールベンダー4社がAIエージェント間の相互運用性向上に向けたイニシアチブを開始。MCPやAGENTS.mdなど既存標準への対応拡大を目指す。ツール連携の基盤整備に向けた動き。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "異なるAIツール間でコンテキストやスキルを共有する取り組みは、開発者と企業の導入戦略に影響を与えるため注目度が高い。",
+    "published_at": "2026-12-08 09:30:40",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "＠IT",
+    "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+    "summary": "MUFGが『AIネイティブ企業』化を目指しAWSやAmazon Bedrockを活用、業務の大幅削減やクラウド基盤のガバナンス強化に取り組む。IT基盤刷新の具体的施策を紹介している。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "大手金融がAI導入とクラウド基盤を相互に進化させる事例は同業他社の参考になり、IT戦略面で価値が高い。",
+    "published_at": "2026-12-08 09:00:00",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "＠IT",
+    "title": "未読メールを送り付けてCopilotから情報を流出 ゼロクリック攻撃「ReLeak」の仕組みと対策",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news024.html",
+    "summary": "Microsoft 365 Copilotのガードレールを回避するゼロクリック攻撃『ReLeak』を解説。攻撃者は受信だけで情報漏えいを誘発できるとされ、対策の重要性が示されている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "AI統合業務ツールを標的とする新手法の攻撃は実務上の即時対策とガバナンス変更を促すため高い優先度。",
+    "published_at": "2026-12-08 07:45:00",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "Publickey",
+    "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+    "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+    "summary": "CNCFがKubeVirtを卒業プロジェクトに認定。Kubernetes上で仮想マシンを安定運用する技術が成熟したと評価され、今後はGPU対応や機密機能強化を継続する。",
+    "importance": 2,
+    "category": "クラウド",
+    "reason": "クラウド／コンテナ運用に関わる基盤技術の成熟は運用設計やベンダー選定に影響するため開発・運用者向けに有益。",
+    "published_at": "2026-12-08 00:14:26",
+    "created_at": "2026-12-09 10:20:56"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
     "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
     "summary": "企業向け調査で、生成AIの工数削減効果は高い一方で売上・利益の増加は限定的。経営陣による定期確認など成果に結び付ける方法を提示。",
@@ -2693,17 +2825,6 @@
     "reason": "企業のID管理と認証戦略に直結する実務的なリスクで、情シスや開発者に有用な警鐘となるため。",
     "published_at": "2026-11-09 05:00:00",
     "created_at": "2026-11-10 08:49:03"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "【図解あり】マルチエージェント設計「15のパターン」 GitHub、Google、Siemensの知見を一気に整理",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/08/news001.html",
-    "summary": "GitHub、Google、Siemensが示したマルチエージェント設計の15パターンを図解で整理。設計上の課題や具体的な活用場面を解説。エージェント連携の実装指針として開発者・アーキテクト向けに有用。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "主要ベンダーのパターンを体系化した実践的ガイドで、マルチエージェント設計を行う開発者やアーキテクトに価値がある。緊急性や重大リスクはないため中位評価。",
-    "published_at": "2026-11-08 08:00:00",
-    "created_at": "2026-11-09 04:47:37"
   },
   {
     "source": "＠IT",
@@ -9259,72 +9380,6 @@
     "category": "セキュリティ",
     "reason": "EDR前提の防御を揺るがす実装レベルの手法が公開されており、導入企業に即時対応を促す重要性が高い。",
     "published_at": "2026-06-09 13:00:00",
-    "created_at": "2026-06-10 02:33:14"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「サーバ室にあるはずの記憶媒体が行方不明」 九電子会社 最大1090万件分の顧客情報を保存 キャビネット施錠せず",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/08/news135.html",
-    "summary": "九州電力送配電が、最大1090万口分の顧客情報を保存した外部記憶媒体の所在不明を公表。サーバ室のキャビネットが施錠されていなかった。現時点で流出確認はないが大規模インシデントの懸念がある。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "数百万〜千万規模の顧客情報が関与する物理的管理不備は重大リスクで、企業IT・規制対応に直結する。",
-    "published_at": "2026-06-08 20:25:00",
-    "created_at": "2026-06-09 03:10:54"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "日立とIntelが戦略提携 半導体や量子コンピューティングなど5領域で",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/08/news133.html",
-    "summary": "日立製作所とIntelが製造、エネルギー、モビリティ等の5領域で戦略的協業を開始。半導体製造や量子コンピューティングも対象に含む。両社の技術連携が国内外の産業競争力に影響を与える可能性が高い。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "主要企業同士の協業で半導体・量子など重要技術領域に影響、産業戦略ニュースとして掲載優先度高い。",
-    "published_at": "2026-06-08 19:25:00",
-    "created_at": "2026-06-09 03:10:54"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAI、上場前にChatGPTの「スーパーアプリ」化を計画 海外報道",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/08/news094.html",
-    "summary": "英FT報道によればOpenAIはChatGPTをコーディングツールやAIエージェントを備えた“スーパーアプリ”へ刷新し、上場前に収益化を強化する計画。製品戦略の大幅転換が示唆される。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "OpenAIの事業・収益化戦略はAI市場全体と上場観測に直結するため業界影響が大きい。",
-    "published_at": "2026-06-08 12:35:00",
-    "created_at": "2026-06-09 03:10:54"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "Metaのスマートグラス、顔認識で身元を特定可能に？アプリ内にコード発見",
-    "url": "https://japan.cnet.com/article/35248572/",
-    "summary": "Wiredの調査でMetaのスマートグラス向けソフトに顔認識コードが含まれていることが判明。消費者向けには有効化されていないが、アプリ内に該当コードが存在する点が問題視されている。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "ウェアラブルの顔認識機能はプライバシーと規制問題に直結するため、消費者・企業両面で重大な注目事項。",
-    "published_at": "2026-06-08 11:35:00",
-    "created_at": "2026-06-09 03:10:54"
-  },
-  {
-    "source": "＠IT",
-    "title": "パスキー神話崩壊 Google Password Managerの同期機能を狙う新攻撃手法",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/08/news056.html",
-    "summary": "研究者がGoogle Password Managerの同期機能を標的にする新攻撃手法を公表。パスキー普及で注目される認証基盤の脆弱点に着目している。暗号破綻ではなく周辺仕組みの悪用が問題となる。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "パスキー普及に関わる認証安全性を揺るがす研究公表で、企業の認証設計や導入判断に重大な示唆を与える。",
-    "published_at": "2026-06-08 11:00:00",
-    "created_at": "2026-06-09 03:10:54"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Siri、ようやく全面刷新へ Appleが「Siri AI」発表 会話能力向上、今風のAIアシスタントに",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/09/news063.html",
-    "summary": "WWDC26でAppleは会話能力を強化した「Siri AI」を発表。画面内容や文脈理解、Web参照が可能な次世代AIアシスタントを打ち出した。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "主要プラットフォーマーによるAIアシスタント刷新は開発者・事業者の戦略やユーザー体験に広範な影響を与えるため高重要度。",
-    "published_at": "2026-06-08 04:15:00",
     "created_at": "2026-06-10 02:33:14"
   },
   {
