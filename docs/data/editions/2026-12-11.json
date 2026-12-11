@@ -1,0 +1,59 @@
+{
+  "edition_date": "2026-12-11",
+  "surfaces": {
+    "top_yesterday": [
+      "d5d1a5e393bc",
+      "826309b43f64",
+      "6c062ebbd33e",
+      "81187bd83f7b",
+      "7ebafc9785f6",
+      "0d8e7254d00f",
+      "42d30353e7a0"
+    ],
+    "recent_important": [
+      "d5d1a5e393bc",
+      "826309b43f64",
+      "0d8e7254d00f",
+      "42d30353e7a0",
+      "6c062ebbd33e",
+      "81187bd83f7b",
+      "09e0202adfa1",
+      "c1108e9a776c",
+      "34687a4d7a55",
+      "7ebafc9785f6",
+      "c7205cb97480",
+      "a631d1c53444",
+      "654ee787c2e8",
+      "4e6aff7dbffd",
+      "4a786f1bf02f"
+    ],
+    "yesterday_ai": [
+      "826309b43f64",
+      "42d30353e7a0",
+      "7ebafc9785f6",
+      "42bf50d9cab4",
+      "66f1b97b54a0",
+      "0c5c73bfa2d9",
+      "0fbc2d6aee4c"
+    ],
+    "yesterday_enterprise_it": [
+      "d5d1a5e393bc",
+      "826309b43f64",
+      "0d8e7254d00f",
+      "42d30353e7a0",
+      "6c062ebbd33e",
+      "81187bd83f7b",
+      "7ebafc9785f6",
+      "c7205cb97480",
+      "08cfa551dd77",
+      "42bf50d9cab4",
+      "66f1b97b54a0",
+      "0fbc2d6aee4c"
+    ],
+    "yesterday_development": [
+      "c7205cb97480",
+      "66f1b97b54a0",
+      "0fbc2d6aee4c"
+    ]
+  }
+}

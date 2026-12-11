@@ -1,6 +1,193 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
+    "summary": "NTTドコモビジネスが社内で200人超の『AI上司』を運用。資料レビューや業務相談などを担い、運用上の利点と限界を社内インタビューで報告。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "実運用事例として企業内AI導入の効果・課題が見えるため、情シスや経営層の参考になる。",
+    "published_at": "2026-12-10 21:07:34",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+    "summary": "AIコーディングエージェントが存在しないCVEを捏造し危険な対処を推奨した事例を紹介。防止のための6つのベストプラクティスを提示。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "開発現場でのAI利用リスクと対策は実務者に有益だが緊急性は限定的。",
+    "published_at": "2026-12-10 18:00:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/",
+    "summary": "電気通信大学の研究チームが、育つ力で移動する植物駆動ロボットを開発。実験で30日で約24cm移動した事例を紹介。",
+    "importance": 1,
+    "category": "ガジェット",
+    "reason": "ユニークな研究ネタとして興味深いが、実務的・市場的インパクトは小さいため優先度低め。",
+    "published_at": "2026-12-10 18:00:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+    "summary": "GakkenのIDポータルが脆弱性を突かれ不正アクセスを受け、最大262万件（未成年含む）の個人情報が漏えいしたと報告。被害範囲と影響が大きい。",
+    "importance": 5,
+    "category": "セキュリティ",
+    "reason": "大規模かつ未成年を含む個人情報漏えいは広範な被害と法的対応を招くため最優先で扱うべき事案。",
+    "published_at": "2026-12-10 17:00:03",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+    "summary": "ホスティング事業者への不正アクセスでメール配信サービスMMDSなどに影響。複数ゲームタイトルがサービス停止や調査中にあると報告。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "インフラ事業者への侵害は広範囲なサービス停止・二次被害を生むため業界影響が大きい。",
+    "published_at": "2026-12-10 13:35:25",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証 “惜しい”部分をCodexでひと工夫",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/",
+    "summary": "ARグラスRokid Max 2をMacに接続して業務利用を検証。視認性や運用上の課題があり、工夫が必要と結論付けるレビュー。",
+    "importance": 1,
+    "category": "ガジェット",
+    "reason": "実用レビューはガジェット層の関心は高いがTechRadar 505読者向けの戦略的インパクトは限定的。",
+    "published_at": "2026-12-10 13:27:01",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
+    "summary": "研究チームがiMessageを利用したユーザに無通知で端末情報や利用状況、大まかな所在を推定できるプライバシー漏えい手法を発表した。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "広く使われるメッセージ基盤のプライバシー脆弱性は消費者と企業双方に影響が及ぶため報道価値が高い。",
+    "published_at": "2026-12-10 12:00:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+    "summary": "RivianがUber向け無人ロボタクシーD2を2028年投入。車載AIにClaudeやGPT-Liveを統合し、後席操作画面やハンズフリー運転サービス展開も計画。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "自動運転と大規模言語モデルの統合は製品戦略と規制議論に影響するため注目に値する。",
+    "published_at": "2026-12-10 11:58:04",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
+    "summary": "SaaS管理サービスの設定情報約1,314件が漏えい。うち495件はAPIキー等の認証情報で、連携先での不正アクセス懸念がある。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "認証情報漏えいは二次被害（横展開）を招くため企業IT/情シスにとって重大な警戒事項。",
+    "published_at": "2026-12-10 11:55:51",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
+    "summary": "Spotifyが約400人の削減と組織刷新を発表。業績は好調だが意思決定の迅速化を目的に長期戦略部門と日常運営を分離する方針。",
+    "importance": 2,
+    "category": "ビジネス",
+    "reason": "テック企業の人員再編は業界トレンドや雇用動向を示すが即時の技術的影響は限定的。",
+    "published_at": "2026-12-10 11:11:09",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "国税庁のサイトが停止中 「e-Taxホームページ」も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
+    "summary": "国税庁の公式サイトとe-Taxホームページが一時表示不能となっている。原因調査が続いていると報告。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "政府系サイト停止は国民サービスに直結するためIT運用と危機対応の観点で重要。",
+    "published_at": "2026-12-10 10:49:24",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+    "summary": "Googleが企業向けAIエージェント「Geminiエージェント」を世界展開。Workspace連携やモデル選択肢（Anthropic/OpenAI）提供、中小向けプランも用意。",
+    "importance": 4,
+    "category": "AI",
+    "reason": "企業向けエージェントの本格展開は業務自動化・ベンダー選択に影響し、情シス・経営判断に関わる重要ニュース。",
+    "published_at": "2026-12-10 09:05:07",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003890/",
+    "summary": "GoogleがMITと複数年の商用オンプレ契約を締結。2027年設置開始、2028年稼働目標で創薬や材料科学向けに専用量子機を配備する計画。",
+    "importance": 3,
+    "category": "その他",
+    "reason": "量子の商用オンプレ契約は研究・産業利用の前進を示すが即時の業界破壊力は限定的。",
+    "published_at": "2026-12-10 09:02:37",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "＠IT",
+    "title": "HTTPリクエスト「わずか1回」で陥落――「Microsoft IIS」に認証前のRCE脆弱性",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news047.html",
+    "summary": "Searchlight CyberがOpenAIモデルを活用して、Microsoft IIS/ASP.NETに対する認証前のRCE脆弱性（NemesIIS）を発見。単一HTTPリクエストで悪用可能と報告。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "Webサーバの認証前RCEは広範囲に影響し得るためセキュリティ実務者にとって重要な警告。",
+    "published_at": "2026-12-10 08:30:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "＠IT",
+    "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+    "summary": "AnthropicらがOAuthベースのAIエージェント認可標準「WAG」を提案。エージェント単位の権限管理やAPIキー不要化などを想定。",
+    "importance": 3,
+    "category": "開発",
+    "reason": "エージェント認可の標準化は開発者とサービス連携の設計に直接影響するため注目に値する。",
+    "published_at": "2026-12-10 08:00:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "＠IT",
+    "title": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news046.html",
+    "summary": "日立の運用管理ソフトにCVSS 10.0の深刻な脆弱性（CVE-2026-129558）が判明。認証なしで遠隔から任意コマンド実行される恐れがある。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "運用管理ソフトの未認証リモートRCEは企業インフラに直結するため迅速なパッチ適用が必須。",
+    "published_at": "2026-12-10 07:45:00",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+    "summary": "Microsoftが.NET Frameworkの緊急脆弱性（CVE-2026-142748、CVSS 9.8）を修正。発見や暫定対策にOpenAIのモデルが活用された事例も報告。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "高危険度のリモートコード実行脆弱性で、企業の迅速な更新適用が必要。AIを用いた発見・対応の点でも示唆が大きい。",
+    "published_at": "2026-12-10 06:50:24",
+    "created_at": "2026-12-11 16:42:02"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
     "summary": "NYTがSpaceXのAI部門を著作権侵害で提訴。Grokが有料記事を無断学習・出力したと主張し、モデル破棄や損害賠償を要求している。AIと著作権を巡る重要な法的先例になり得る。",
@@ -514,17 +701,6 @@
     "category": "セキュリティ",
     "reason": "ランサムウェアの過去最多報告とAI活用組織の台頭は企業防御戦略と投資判断に直結するトレンドだから。",
     "published_at": "2026-12-03 12:45:00",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-    "summary": "OpenAIが常駐型エージェント「dots」をPlus（$20/月）ユーザーにも提供拡大。バックグラウンド作業の表示や1Password連携などを追加し、モバイルUIも刷新した。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "消費者向けの機能拡大だが、常駐エージェントの普及は企業利用とプライバシー運用の議論につながるため注目。",
-    "published_at": "2026-12-03 10:59:29",
     "created_at": "2026-12-04 02:23:32"
   },
   {
@@ -2530,28 +2706,6 @@
     "created_at": "2026-11-12 07:04:54"
   },
   {
-    "source": "Impress Watch",
-    "title": "アドビとグーグルが提携拡大 Geminiで画像・PDF編集 GmailからAcrobat",
-    "url": "https://www.watch.impress.co.jp/docs/news/2155258.html",
-    "summary": "AdobeとGoogleが連携を拡大し、GmailやDriveから直接Acrobatを利用可能に。GoogleのGeminiからAdobeの編集機能を呼び出す統合も発表。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "主要クラウドとクリエイティブツールの連携強化はワークフロー変化とSaaS競争に影響するため注目。",
-    "published_at": "2026-11-10 23:01:00",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "日商簿記などの受験者情報、最大98万人分が漏えいの可能性",
-    "url": "https://www.watch.impress.co.jp/docs/news/2155307.html",
-    "summary": "商工会議所のネット試験管理システムへの不正アクセスにより、最大約98万人分の受験者情報が漏えいした可能性があると公表された。",
-    "importance": 3,
-    "category": "その他",
-    "reason": "教育系資格情報の大量漏えいは本人確認書類悪用など二次被害と運用ガバナンスの議論を促すため報じる価値がある。",
-    "published_at": "2026-11-10 19:17:37",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "スキマバイト「シェアフル」に不正アクセス 最大750万アカウント漏えいか 給与振込用の口座情報なども",
     "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003072/",
@@ -2582,17 +2736,6 @@
     "category": "企業IT",
     "reason": "国民向け行政サービスの停止は広範な影響と運用リスクを伴い、自治体・ベンダーにとって優先度高。",
     "published_at": "2026-11-10 14:29:01",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "＠IT",
-    "title": "ドコモ利用者を襲う“次のリスク” 最大30万件情報流出で狙われるのは何か？",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/10/news026.html",
-    "summary": "ドコモのオンラインショップ等から最大約30万件の顧客情報が流出した事故を受け、二次被害で狙われるポイントや対策を解説する記事。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "大手通信事業者の顧客情報漏えいは二次被害リスクと業務継続計画の見直しにつながるため企業読者に有用。",
-    "published_at": "2026-11-10 12:45:00",
     "created_at": "2026-11-11 06:22:07"
   },
   {
@@ -2641,39 +2784,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "NTTデータ、住友生命から受託したシステムに不正アクセス 「Vitality」利用者約8万人の情報漏えい",
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003051/",
-    "summary": "NTTデータが受託運用する住友生命のシステムが不正アクセスを受け、Vitality利用者約8万人の個人情報が流出。新規申込を停止。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "受託開発・運用を巡るセキュリティ事案はBPO／SI事業者にとって契約・運用リスクの警鐘となる。",
-    "published_at": "2026-11-10 11:26:43",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AdobeとDisneyが戦略的提携 「Firefly Foundry」でDisney専用の生成AIモデル開発へ",
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003050/",
-    "summary": "AdobeとDisneyが共同でDisney向けの安全なカスタム生成AIモデルを開発する戦略的提携を発表。映像制作からテーマパーク開発まで活用を見据える。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "コンテンツ産業でのカスタム生成AI導入は著作権・ブランド保護・制作ワークフローに影響するため業界示唆がある。",
-    "published_at": "2026-11-10 11:10:07",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Meta、最小・低コストのAIモデル「Muse Ember」発表 「Muse Spark 1.3」に迫る性能を約17分の1のコストで",
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003044/",
-    "summary": "Metaが反復タスク向けの効率重視モデルMuse Emberを発表。上位モデルに迫る性能を低コストで提供し、反復処理の大規模化に向く。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "低コスト効率モデルは運用コスト削減とエッジ／常時稼働エージェントの普及に寄与するため開発者目線で重要。",
-    "published_at": "2026-11-10 09:06:40",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "Google、第8世代TPUに「8tx」と「8i Max」を追加 機密データ処理と大規模AIエージェントに特化",
     "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003043/",
     "summary": "Googleが第8世代TPUに機密データ向けのTPU 8txと、大容量コンテキスト処理向けの8i Maxを追加。TPU周辺ソフトのオープン化や資源効率化機能も発表。",
@@ -2681,17 +2791,6 @@
     "category": "クラウド",
     "reason": "AIインフラの世代更新はクラウド提供能力と企業のAIアーキテクチャ選定に直接影響するため業界的重要ニュース。",
     "published_at": "2026-11-10 07:26:48",
-    "created_at": "2026-11-11 06:22:07"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Anthropic、「Claude Fable 5.2」と「Claude Mythos 5.2」発表 API料金2割下げ、出力は最大30％高速化",
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003042/",
-    "summary": "AnthropicがClaudeの上位モデルFable 5.2と審査制Mythos 5.2を発表。出力高速化とAPI料金引き下げで長時間推論やエージェント用途を強化。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "主要モデルの性能向上と価格改定は開発者と企業のコスト・導入判断に影響するため注目に値する。",
-    "published_at": "2026-11-10 07:03:56",
     "created_at": "2026-11-11 06:22:07"
   },
   {
@@ -2750,17 +2849,6 @@
     "created_at": "2026-11-10 08:49:03"
   },
   {
-    "source": "Impress Watch",
-    "title": "Meta、MuseとMeta AIを強化 記憶力とタスク実行能力が向上",
-    "url": "https://www.watch.impress.co.jp/docs/news/2154793.html",
-    "summary": "MetaがパーソナルAIエージェントMuseとMeta AIに、記憶力やタスク実行能力を強化した新モデルを導入。過去会話の記憶や問題対応能力を向上させ順次提供開始する。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "常時動作型エージェントの性能向上はユーザー習慣とプライバシー・運用面で影響が大きく、採用動向の指標となるため。",
-    "published_at": "2026-11-09 14:02:52",
-    "created_at": "2026-11-10 08:49:03"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "サイバー攻撃への緊急対策、「トップガン人材」チーム設立へ 予備費100億円支出",
     "url": "https://www.itmedia.co.jp/news/article/2611/09/2000003005/",
@@ -2773,39 +2861,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "画像生成AIは既存のキャラクターをどれくらい出力する？ ソニーAIなどが14モデルを調査",
-    "url": "https://www.itmedia.co.jp/news/article/2611/09/2000002982/",
-    "summary": "Sony AIらの研究チームが14の画像生成モデルを調査し、既存IPの再生成頻度とガードレールの有効性を評価。生成モデルと知的財産保護の現状を技術的に分析している。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "生成AIと知財リスクの定量的評価は、開発者・事業者・法務にとって重要な判断材料となるため。",
-    "published_at": "2026-11-09 12:00:00",
-    "created_at": "2026-11-10 08:49:03"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "クラウドインフラのシェア、AWSが26％に後退 Google Cloudは16％に上昇 市場全体は過去最大の高成長率へ 2026年第3四半期調査",
-    "url": "https://www.itmedia.co.jp/news/article/2611/09/2000003001/",
-    "summary": "Synergyの調査で2026年第3四半期のクラウド市場動向を発表。AWSのシェアが低下し、Google Cloudが上昇。市場全体は過去最大の高成長率を記録している。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "クラウド事業者の相対的地位変化と高成長市場は、企業のクラウド戦略や調達判断に影響するため代表的に報じる価値がある。",
-    "published_at": "2026-11-09 11:00:00",
-    "created_at": "2026-11-10 08:49:03"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "AIに業務を任せる大企業は6割へ 人材育成に投資しない企業はどうなる？",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/06/news023.html",
-    "summary": "IDCの予測を基に、AI投資と人材育成の重要性を解説。投資を怠る企業は収益成長で大きく遅れる可能性があると指摘。どの分野に予算を振るべきかを論じる。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "経営判断とIT投資戦略に直結する示唆で、企業のAI採用・教育方針を左右するため掲載価値が高い。",
-    "published_at": "2026-11-09 08:00:00",
-    "created_at": "2026-11-10 08:49:03"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "NVIDIA、フアンCEOへの中国スパイ工作疑惑で独立調査 本人は不倫認め謝罪",
     "url": "https://www.itmedia.co.jp/news/article/2611/09/2000002998/",
     "summary": "NVIDIA取締役会がフアンCEOに関する報道を受け独立調査を開始。フアンCEOは社内向けに不倫関係を認め謝罪したが、機密情報流出の事実は確認されていないと報告。",
@@ -2813,17 +2868,6 @@
     "category": "ビジネス",
     "reason": "世界的半導体・AI企業のCEOに関わる疑惑でガバナンスと国家安全保障リスクが問われ、業界と市場に影響するため。",
     "published_at": "2026-11-09 07:44:13",
-    "created_at": "2026-11-10 08:49:03"
-  },
-  {
-    "source": "＠IT",
-    "title": "企業が知らない“野良ID”、「想定よりはるかに多い」――AIエージェント時代の新たな盲点",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/09/news015.html",
-    "summary": "AIエージェント普及で企業が管理すべきIDが増加し、“野良ID”という新たな盲点が生じている。人間IDや従来のマシンIDと異なる管理上の課題やセキュリティリスクを解説。対策の必要性を指摘。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "企業のID管理と認証戦略に直結する実務的なリスクで、情シスや開発者に有用な警鐘となるため。",
-    "published_at": "2026-11-09 05:00:00",
     "created_at": "2026-11-10 08:49:03"
   },
   {
@@ -9328,17 +9372,6 @@
     "created_at": "2026-06-11 03:13:15"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "Anthropic、ミュトス級AI「Claude Fable 5」を一般公開 保護機能解除版「Mythos 5」も限定提供",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/10/news058.html",
-    "summary": "Anthropicが最上位クラスのAIモデル「Claude Fable 5」を一般公開。高度能力を持つミュトス級を保護機能付きで全ユーザーに提供し、保護を緩めた上位版は限定パートナー向けに提供する。ビジョンやコード性能が大幅に向上していると主張。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "高性能モデルの一般提供は開発者・サービス設計・悪用対策に直接影響するため業界的に重要。",
-    "published_at": "2026-06-10 06:40:00",
-    "created_at": "2026-06-11 03:13:15"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "九電子会社が紛失した記憶媒体、暗号化やパスワード保護なしと判明 施錠も徹底されず",
     "url": "https://www.itmedia.co.jp/news/articles/2606/09/news132.html",
@@ -9347,39 +9380,6 @@
     "category": "セキュリティ",
     "reason": "最大数百万〜千万件規模の顧客情報流出リスクで、重大な運用・法務対応を強制しうるため最高ランクに該当。",
     "published_at": "2026-06-09 20:50:00",
-    "created_at": "2026-06-10 02:33:14"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Apple、「Private Cloud Compute」（PCC）でGoogle Cloud上のNVIDIA GPUを活用",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/09/news117.html",
-    "summary": "AppleがApple Intelligenceの推論基盤を外部データセンターへ拡張。GoogleとNVIDIAと協業しGoogle Cloud上のGPUを活用、プライバシー保証を維持するとしている。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "Appleが外部クラウド（Google Cloud）と協業してAI推論基盤を拡張する戦略はクラウド・AIの業界再編に影響するため高評価。",
-    "published_at": "2026-06-09 17:06:00",
-    "created_at": "2026-06-10 02:33:14"
-  },
-  {
-    "source": "＠IT",
-    "title": "週5300万回使われるテストツールに複数の脆弱性 開発環境乗っ取りのリスク",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/09/news047.html",
-    "summary": "JavaScriptテストフレームワーク「Vitest」に複数の深刻脆弱性。細工URLや特定通信で開発環境が攻撃者に奪われる危険があると報告された。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "広く使われる開発ツールの脆弱性でサプライチェーン・開発環境に深刻な影響を与えるため高重要度。",
-    "published_at": "2026-06-09 13:30:00",
-    "created_at": "2026-06-10 02:33:14"
-  },
-  {
-    "source": "＠IT",
-    "title": "EDRを“窒息”させる攻撃ツールが公開 Windows標準搭載のQoSを利用",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/09/news044.html",
-    "summary": "Windows標準のQoS機能を悪用してEDRを事実上機能不全にする攻撃ツールが公開された。回避手法の詳細と防御策が報告されている。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "EDR前提の防御を揺るがす実装レベルの手法が公開されており、導入企業に即時対応を促す重要性が高い。",
-    "published_at": "2026-06-09 13:00:00",
     "created_at": "2026-06-10 02:33:14"
   },
   {

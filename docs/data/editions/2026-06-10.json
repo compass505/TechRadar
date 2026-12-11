@@ -2,27 +2,15 @@
   "edition_date": "2026-06-10",
   "surfaces": {
     "top_yesterday": [
-      "db9fef691497",
-      "df65b2a7a6f3",
-      "fb393bc24d49",
-      "1d2e86b3de6f"
+      "db9fef691497"
     ],
     "recent_important": [
-      "db9fef691497",
-      "fb393bc24d49",
-      "1d2e86b3de6f",
-      "df65b2a7a6f3"
+      "db9fef691497"
     ],
     "yesterday_ai": [],
     "yesterday_enterprise_it": [
-      "db9fef691497",
-      "fb393bc24d49",
-      "1d2e86b3de6f",
-      "df65b2a7a6f3"
+      "db9fef691497"
     ],
-    "yesterday_development": [
-      "fb393bc24d49",
-      "df65b2a7a6f3"
-    ]
+    "yesterday_development": []
   }
 }

@@ -2,29 +2,21 @@
   "edition_date": "2026-06-11",
   "surfaces": {
     "top_yesterday": [
-      "2de1c154ee76",
       "0e109a85c1ca",
       "3e727785dc2b"
     ],
     "recent_important": [
       "0e109a85c1ca",
       "3e727785dc2b",
-      "db9fef691497",
-      "fb393bc24d49",
-      "1d2e86b3de6f",
-      "2de1c154ee76",
-      "df65b2a7a6f3"
+      "db9fef691497"
     ],
     "yesterday_ai": [
-      "0e109a85c1ca",
-      "2de1c154ee76"
+      "0e109a85c1ca"
     ],
     "yesterday_enterprise_it": [
       "0e109a85c1ca",
       "3e727785dc2b"
     ],
-    "yesterday_development": [
-      "2de1c154ee76"
-    ]
+    "yesterday_development": []
   }
 }
