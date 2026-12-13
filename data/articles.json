@@ -1,6 +1,28 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "summary": "OpenAIが新たな最上位モデル「GPT-6.3 Astra」を発表。動画・音声の直接理解や1日以上の自律稼働に対応し、同料金枠での利用量も前世代から増やした。",
+    "importance": 4,
+    "category": "AI",
+    "reason": "主要AIモデルの能力・料金・自律性の変化は、導入判断や開発業務に広く影響する。",
+    "published_at": "2026-12-12 09:26:31",
+    "created_at": "2026-12-13 15:00:09"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査",
+    "url": "https://www.watch.impress.co.jp/docs/news/2164275.html",
+    "summary": "OpenAIの調査によると、ChatGPTとCodexが1件の回答に使う電力は中央値で0.33ワット時。AI利用の環境負荷を考える際の参考値を示した。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "AIの環境負荷を考える参考になるが、単一企業による調査結果で影響や一般化には限界がある。",
+    "published_at": "2026-12-12 08:30:00",
+    "created_at": "2026-12-13 15:00:09"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
     "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
     "summary": "NTTドコモビジネスが社内で200人超の『AI上司』を運用。資料レビューや業務相談などを担い、運用上の利点と限界を社内インタビューで報告。",
@@ -495,28 +517,6 @@
     "created_at": "2026-12-06 07:24:17"
   },
   {
-    "source": "＠IT",
-    "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
-    "summary": "＠ITの注目記事ランキング。レガシー技術（COBOLやIE残存）による技術的負債と、その解消やAI活用の現実的なアプローチに関する議論が中心。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "現場の技術負債とAI導入の実態を示し、開発者や情シスの判断に資する内容。",
-    "published_at": "2026-12-05 08:00:00",
-    "created_at": "2026-12-06 07:24:17"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-    "summary": "ローソンが調理ロボット「鍋さばきロボ」によるラーメンを3店舗限定で販売、スマホ注文で店内調理する実証実験を開始した。",
-    "importance": 1,
-    "category": "ガジェット",
-    "reason": "小規模な実証実験で商用化の兆しはあるが影響範囲は限定的。",
-    "published_at": "2026-12-05 08:00:00",
-    "created_at": "2026-12-06 07:24:17"
-  },
-  {
     "source": "ITmedia AI+",
     "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
@@ -646,17 +646,6 @@
     "category": "半導体",
     "reason": "輸出管理・地政学と産業サプライチェーンに直結する発言で、半導体企業の戦略と規制リスクに影響するため重要。",
     "published_at": "2026-12-04 07:48:30",
-    "created_at": "2026-12-05 07:38:52"
-  },
-  {
-    "source": "Publickey",
-    "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
-    "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
-    "summary": "Amazon Aurora PostgreSQLにデータベースのブランチ作成機能がプレビューで追加。開発・テスト向けに本番コピーを簡単に作れる機能。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "データベース運用とデプロイの効率に寄与する開発者向け新機能で、導入検討に役立つが緊急性は低い。",
-    "published_at": "2026-12-04 00:34:06",
     "created_at": "2026-12-05 07:38:52"
   },
   {
@@ -2519,61 +2508,6 @@
     "created_at": "2026-11-13 06:52:32"
   },
   {
-    "source": "ITmedia NEWS",
-    "title": "AWS、AIエージェント向けに強力な隔離環境とネイティブなEC2性能を備えた軽量VM「AWS Nitro Sandboxes」提供開始",
-    "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003139/",
-    "summary": "AWSがNitroハードウェアレベルの隔離を備えつつほぼネイティブ性能を出せる軽量VM「AWS Nitro Sandboxes」を提供開始。AIエージェントやセキュアなワークロード向けに設計。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "AIエージェント運用やクラウド隔離戦略に直結する新インフラで、企業導入・運用方針に影響するため重要",
-    "published_at": "2026-11-12 14:10:47",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Google DeepMind、「AlphaGenome 2」発表 細胞の種類ごとにDNA変異の影響を予測するAI",
-    "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003132/",
-    "summary": "DeepMindが細胞種・状態を条件にDNA変異の影響を予測するAI「AlphaGenome 2」を発表。1億以上の細胞データで学習し、疾患関連変異の検出精度を改善。非営利利用のAPI提供あり。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "バイオ領域でのAI適用が進む重要な技術進展で、医療・創薬分野の研究開発や倫理・規制議論に影響する",
-    "published_at": "2026-11-12 11:29:43",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "OpenAI APIで国内推論可能に GPT-6 Lunaのみ",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/12/2000003129/",
-    "summary": "OpenAIのAPIで「GPT-6 Luna」に限り国内推論（データ国内処理）が可能になったと発表。国内利用企業のデータ主権やコンプライアンス対応に関わる変更。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "データ居住性・コンプライアンスに直結する提供変更で、企業のAI調達・運用判断に影響するため重要",
-    "published_at": "2026-11-12 11:25:53",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ 「チェックインには人間の確認が必要」",
-    "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003127/",
-    "summary": "United Airlinesがサードパーティ製AIエージェントによる自社サービス利用を禁止。機密情報漏えい、意図しない操作、規制違反の懸念を理由にチェックイン等は人間の確認を必須とする方針。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "企業側のAI利用制限の実例で、業界横断的に運用ポリシーや第三者AIとの関係を見直すきっかけとなるため重要",
-    "published_at": "2026-11-12 10:49:56",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Amazon、AWSのAPIを手元で再現する「AWS Emulator」を無償公開 コードはすべてAIエージェントが記述",
-    "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003126/",
-    "summary": "ローカルでAWS APIを再現する無償ツール「AWS Emulator」を公開。開発用としてAWSアカウント不要で検証可能だが、公開コードは自律型AIエージェントが自動生成した点が特徴。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発・CI環境に直結するツールで、AI生成コードの信頼性や運用ポリシーの議論を促すため掲載価値あり",
-    "published_at": "2026-11-12 09:56:17",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
     "source": "＠IT",
     "title": "最大32万人の個人情報流出 SMBC系で漏れた「年収」「保証額」の重過ぎる意味",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/12/news022.html",
@@ -2582,17 +2516,6 @@
     "category": "セキュリティ",
     "reason": "金融分野で大規模な個人・与信情報流出という重大事故で、顧客影響・規制対応・二次被害リスクが高いため高評価",
     "published_at": "2026-11-12 07:45:00",
-    "created_at": "2026-11-13 06:52:32"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "Google、選択肢から答えを選ぶことに特化した「Gemini Decisions API」発表 回答を生成せず確率で返す",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/12/2000003123/",
-    "summary": "Googleが選択肢評価に特化した「Gemini Decisions API」を発表。マルチモーダル入力を1回の推論で評価し、確率と信頼度スコアを返すことで判断用途を効率化。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "判断特化型AI市場への本格参入で、意思決定自動化やシステム設計に実務的影響を与えるため掲載価値あり",
-    "published_at": "2026-11-12 07:03:58",
     "created_at": "2026-11-13 06:52:32"
   },
   {
@@ -2692,17 +2615,6 @@
     "category": "AI",
     "reason": "最先端モデルの一般提供とマルチエージェント機能は開発・企業導入の潮流を動かすため、開発者・経営判断に重要。",
     "published_at": "2026-11-11 07:03:30",
-    "created_at": "2026-11-12 07:04:54"
-  },
-  {
-    "source": "Publickey",
-    "title": "マイクロソフト、.NET 11正式リリース。C#に共用型を導入、JITやAOTコンパイラの高速化、コマンドラインツール強化など新機能",
-    "url": "https://www.publickey1.jp/blog/26/net_11cjitaot.html",
-    "summary": ".NET 11が正式リリース。C#の新機能、JIT/AOTの高速化、CLI強化など開発者に影響する変更が含まれる。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "主要フレームワークのメジャーリリースで移行計画やパフォーマンス面の見直しが必要なため、開発チームに有用。",
-    "published_at": "2026-11-11 02:58:43",
     "created_at": "2026-11-12 07:04:54"
   },
   {
@@ -9260,94 +9172,6 @@
     "reason": "政府機関で長期間の業務データ消失・復元困難という重大インシデントで業務・法規対応や信頼に直結するため5評価。",
     "published_at": "2026-06-12 23:14:00",
     "created_at": "2026-06-13 02:44:21"
-  },
-  {
-    "source": "＠IT",
-    "title": "OpenSSLに高危険度の脆弱性 発見にはClaudeが関与",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/12/news055.html",
-    "summary": "OpenSSLのPKCS#7署名検証に高危険度の解放後使用欠陥が見つかり、細工メッセージでクラッシュやメモリ破壊、遠隔コード実行の恐れ。修正版が公開され更新を呼びかけ。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "世界中のシステムに影響する暗号ライブラリの高危険度脆弱性で、速やかな適用が必要なため高評価。",
-    "published_at": "2026-06-12 15:46:00",
-    "created_at": "2026-06-13 02:44:21"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Starlink対抗の衛星ネット「Amazon Leo」 NTTが国内提供へ 災害時や離島でも“つながる回線”に",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/12/news095.html",
-    "summary": "NTTグループ3社がAmazonの衛星ブロードバンド「Amazon Leo」の再販契約を締結。法人・官公庁向けに国内提供に向け技術検証を進める。災害対応や離島接続が想定用途。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "国の通信インフラや官公庁・法人向け回線選択肢に影響する大手による再販体制構築で市場・対災害性に関わるため高めに評価。",
-    "published_at": "2026-06-12 12:15:00",
-    "created_at": "2026-06-13 02:44:21"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AIに買い物を任せる時代へ VisaとOpenAIが提携──“代理決済”を上限設定などで安全に",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/11/news126.html",
-    "summary": "VisaとOpenAIが戦略的提携を発表。AIエージェントによる代理決済をVisaのネットワークや不正監視機能で安全に実装する枠組みを目指す。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "決済インフラと生成AIの統合は商取引・詐欺対策・開発者エコシステムに広範な影響を与えるため掲載価値大。",
-    "published_at": "2026-06-11 19:05:00",
-    "created_at": "2026-06-12 03:29:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NEC・アンソロピック、三井住友FGや明治安田など金融8社と連携 AI活用で新たな価値創出へ",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/11/news128.html",
-    "summary": "NECとAnthropicが三井住友FG、明治安田生命など金融8社とAIの共創検討を開始。業務ノウハウを持ち寄り金融向けAI活用を推進する。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "大手金融機関とAI事業者の連携は金融システム、ガバナンス、業務改革に直結するため業界影響度が高い。",
-    "published_at": "2026-06-11 19:00:00",
-    "created_at": "2026-06-12 03:29:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Google、検索サービスのプライバシー設定を刷新 レンズ画像や音声もデフォルトで保存対象に",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/11/news113.html",
-    "summary": "Googleが検索サービスの履歴・パーソナライズ設定を再編。テキスト履歴に加えレンズ画像や音声も保存対象に拡大し、モデル学習にも利用される方針に変更される。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "ユーザーデータの収集範囲とAI学習利用の変更はプライバシー対応や企業の利用判断に重大な示唆を与える。",
-    "published_at": "2026-06-11 16:11:00",
-    "created_at": "2026-06-12 03:29:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "九大の研究室にランサム被害、病院患者43人の手術動画・氏名流出のおそれ",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/11/news078.html",
-    "summary": "九州大学の研究室端末がランサムウェア被害を受け、九州大学病院の患者43人分の氏名や手術動画データが外部流出の可能性があると発表された。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "医療データの漏えいリスクは個人被害・信頼失墜・法的影響が大きく、組織の対応事例として重要。",
-    "published_at": "2026-06-11 10:36:00",
-    "created_at": "2026-06-12 03:29:56"
-  },
-  {
-    "source": "＠IT",
-    "title": "MythosがN-day攻撃までの時間を大幅短縮 わずか1時間でエクスプロイト生成",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/11/news041.html",
-    "summary": "脆弱性公開からエクスプロイト生成までの時間が短縮される状況をMythosを用いた検証で報告。わずか1時間で攻撃コードが生成される事例が示された。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "攻撃側の自動化・高速化は脆弱性対応の運用を根本から見直す必要があり、情シス・開発者にとって重大な示唆。",
-    "published_at": "2026-06-11 07:30:00",
-    "created_at": "2026-06-12 03:29:56"
-  },
-  {
-    "source": "＠IT",
-    "title": "世界中のWebサーバが影響 Apacheが危険な脆弱性を一斉修正",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/11/news040.html",
-    "summary": "Apache HTTP ServerでHTTP/2やプロキシなど複数箇所の深刻な脆弱性が判明。最新版で広範囲の修正が入っているため早急な対応が必要とされる。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "世界中のWebインフラに影響する脆弱性であり、運用者に対する緊急対応アラート性が高い。",
-    "published_at": "2026-06-11 07:00:00",
-    "created_at": "2026-06-12 03:29:56"
   },
   {
     "source": "CNET Japan",
