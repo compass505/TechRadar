@@ -199,7 +199,7 @@ def select_and_summarize_articles(articles: list[dict]) -> list[dict]:
 
     from openai import OpenAI
 
-    model = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+    model = os.environ.get("OPENAI_MODEL", "gpt-6-luna")
     client = OpenAI(api_key=api_key)
     candidates_json = json.dumps(articles, ensure_ascii=False, indent=2)
     categories = ", ".join(sorted(CATEGORIES))
