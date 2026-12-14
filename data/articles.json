@@ -1,5 +1,27 @@
 [
   {
+    "source": "Impress Watch",
+    "title": "ANA、会員向けサービスを一時停止 不正アクセスの疑い",
+    "url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+    "summary": "ANAは一部システムへの不正アクセスの試みを確認し、会員情報保護のためマイレージクラブの会員ページなどを一時停止した。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大規模な会員サービスの停止を伴う実際のセキュリティ対応で、企業の初動や利用者への影響を把握する価値がある。",
+    "published_at": "2026-12-13 19:27:41",
+    "created_at": "2026-12-14 14:45:40"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "summary": "AnthropicはAI研究開発の自動化に伴うリスク評価を「不確実」に引き上げ、次期最先端モデルの事前学習を延期した。研究者らは、再帰的自己改善によるAI能力の急加速を予測する分析も公開した。",
+    "importance": 4,
+    "category": "AI",
+    "reason": "最先端AIの開発判断と能力進展の見通しに関わり、業界動向を考えるうえで重要。ただし予測・評価であり、直ちに広範な影響が生じる段階ではない。",
+    "published_at": "2026-12-13 07:57:07",
+    "created_at": "2026-12-14 14:45:40"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
     "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
@@ -2365,50 +2387,6 @@
     "created_at": "2026-11-15 04:59:06"
   },
   {
-    "source": "Impress Watch",
-    "title": "マネックス証券、口座開設システムに不正アクセス 一部は本人確認書類画像も",
-    "url": "https://www.watch.impress.co.jp/docs/news/2156455.html",
-    "summary": "外部委託先が運営する口座開設システムに第三者の不正アクセスがあり、個人情報や本人確認書類画像が漏えいした可能性があるとマネックス証券が発表。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "金融分野の顧客データ流出は影響範囲と信頼損失が大きく、金融IT担当や法務への参考になる。",
-    "published_at": "2026-11-13 21:28:23",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「お名前.com」不正アクセス、補償申請約30億円に GMOインターネットが決算説明会で謝罪",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003197/",
-    "summary": "GMOインターネットは「お名前.com デスクトップクラウド」への不正アクセスに伴う直接費用が約30億5000万円に上る見込みと発表。通期予想は未修正だが、被害と対応コストが大きい。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "ドメイン/クラウド系サービスへの不正アクセスが企業決算に影響する事例として、経営判断やリスク管理に有用。",
-    "published_at": "2026-11-13 18:17:23",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「Qoo10」不正アクセス、個人情報漏えい 「住所の地理座標」や「身体的特徴」も対象の可能性",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003186/",
-    "summary": "Qoo10で不正アクセスが発生し、氏名・住所のほか住所の地理座標や任意入力の身体的特徴などが漏えいした可能性があると報告。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "位置情報やセンシティブな任意入力項目を含む個人情報漏えいはプライバシーと業務リスクの観点で重要。",
-    "published_at": "2026-11-13 13:31:03",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "パナHD、AIとロボ組み合わせた「フィジカルAI」研究開発強化 倉庫・物流へ展開視野",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003184/",
-    "summary": "パナソニックHDがAIとロボを組み合わせた「フィジカルAI」の研究開発を強化。倉庫や物流領域への展開を視野に、製品化と事業化を推進する方針を示した。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "製造・物流分野でのAI×ロボの本格導入は業務効率化と投資判断に影響するため、企業戦略面で重要。",
-    "published_at": "2026-11-13 12:55:31",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
     "source": "＠IT",
     "title": "「AI特化“ネオクラウド”の8割が消える」 553兆円の減損リスクが暴く、巨額AI投資の“不都合な真実”",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news032.html",
@@ -2416,17 +2394,6 @@
     "importance": 4,
     "category": "ビジネス",
     "reason": "AIインフラの投資リスクは企業戦略・資本政策に直結するため、経営層や投資判断に重要な示唆を与える。",
-    "published_at": "2026-11-13 12:00:00",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Googleの社内専用コーディングAI「GfG」、その全容 Geminiに社内データ1兆トークン学習させ開発 所要時間半減の業務も",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003110/",
-    "summary": "Googleが社内開発データを大量に学習させた社内コーディングAI「GfG」を構築した研究報告。社内専用モデルの手法と業務効率化の効果を示している。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "企業内データでカスタムLLMを作る実例は、開発プロセスとデータガバナンス方針に示唆を与えるため開発者／情シス向けに有用。",
     "published_at": "2026-11-13 12:00:00",
     "created_at": "2026-11-14 06:28:57"
   },
@@ -2472,17 +2439,6 @@
     "category": "企業IT",
     "reason": "大手クラウドSaaSの広域障害は企業の業務継続とセキュリティに直接影響するため、情シス・経営に必須の報道。",
     "published_at": "2026-11-13 06:41:21",
-    "created_at": "2026-11-14 06:28:57"
-  },
-  {
-    "source": "Publickey",
-    "title": "Google Antigravity、クラウド上でAIエージェントが働く「リモートエージェント」機能を搭載。就業時間外でもAIエージェントは働き続ける",
-    "url": "https://www.publickey1.jp/blog/26/google_antigravityaiai.html",
-    "summary": "Googleの開発向けAI環境Antigravityに、クラウド上で継続実行する「リモートエージェント」機能が追加。エージェントが自動でタスクを継続実行する仕組み。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "エージェント化の進展は運用・セキュリティ上の新たな管理課題を生み、開発現場やSREに影響を与えるため注目に値する。",
-    "published_at": "2026-11-13 00:13:43",
     "created_at": "2026-11-14 06:28:57"
   },
   {
@@ -9139,28 +9095,6 @@
     "reason": "政府によるアクセス制限命令と大手企業の介入で業界・規制に大きな影響が及ぶ可能性があるため掲載価値高し。",
     "published_at": "2026-06-14 18:20:00",
     "created_at": "2026-06-15 01:51:17"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「Claude Fable 5」「Mythos 5」全面停止 米政府の指令により Anthropicは早期復旧を宣言",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/13/news026.html",
-    "summary": "米政府が国家安全保障を理由に輸出管理指令を発出。Anthropicは最上位AIモデル「Claude Fable 5」「Claude Mythos 5」の提供を全ユーザーで停止。復旧を目指すが影響は広範。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "政府指令によるモデル全面停止はアクセス制限と規制リスクを直接顕在化させ、AI事業者・開発者・国際利用に大きな影響を与えるため。",
-    "published_at": "2026-06-13 10:50:00",
-    "created_at": "2026-06-14 01:53:36"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "SpaceX、NASDAQに上場――公開価格135ドル、初日終値は約19％高で約12兆円調達",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/13/news024.html",
-    "summary": "SpaceXがナスダックに上場し、公開価格ベースで約750億ドル（約12兆円）を調達。初日終値で時価総額は約2.1兆ドルに達し史上最大級の新規上場となった。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "巨額IPOは資本市場や宇宙関連産業、パートナー戦略に波及する重大な経済イベントであり読者の注目度が高いため。",
-    "published_at": "2026-06-13 06:34:00",
-    "created_at": "2026-06-14 01:53:36"
   },
   {
     "source": "ITmedia NEWS",
