@@ -312,35 +312,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "a7637bf47e3b",
-    "title": "Amazon、Anthropicの最新AIについて懸念を伝えていた 米政権による停止命令に先立ち 関係筋",
-    "published_date": "2026-06-14",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "Amazonのアンディ・ジャシーCEOがAnthropicの最新モデルのセキュリティリスクを米政府に報告。トランプ政権はAnthropicに対し、Fable 5とMythos 5を外国籍者が利用できないようにするよう命じたと報道。",
-    "reason": "政府によるアクセス制限命令と大手企業の介入で業界・規制に大きな影響が及ぶ可能性があるため掲載価値高し。",
-    "published_at": "2026-06-14 18:20:00",
-    "created_at": "2026-06-15 01:51:17",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/14/news019.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 3,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "d11cfff2a85b",
     "title": "Anthropicのミュトス級AI「Fable 5」、アクセス停止続く",
     "published_date": "2026-06-15",
@@ -22384,36 +22355,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "51efbf29d433",
-    "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-    "published_date": "2026-12-07",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "VercelがNext.js 16.5をリリースし、Go言語を用いたWebアプリ開発をサポート。AI時代のパフォーマンスと生産性のバランスを訴求。",
-    "reason": "Webフレームワークの言語サポート拡張は開発者の選択肢に影響し、技術戦略の検討材料となる。",
-    "published_at": "2026-12-07 00:58:21",
-    "created_at": "2026-12-08 13:30:45",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
     "id": "cbbc612411d0",
     "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
     "published_date": "2026-12-07",
@@ -22549,34 +22490,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "d56e0bc9acb8",
-    "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
-    "published_date": "2026-12-07",
-    "importance_score": 2,
-    "category": "ビジネス",
-    "summary": "企業向け調査で、生成AIの工数削減効果は高い一方で売上・利益の増加は限定的。経営陣による定期確認など成果に結び付ける方法を提示。",
-    "reason": "経営層や担当者がAI投資の効果とKPI設計を考える上で参考になる調査結果。",
-    "published_at": "2026-12-07 18:46:33",
-    "created_at": "2026-12-08 13:30:45",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
     "has_itmedia_article": true
   },
   {
@@ -23506,6 +23419,349 @@
     "ai_relevance_score": 2,
     "practical_impact_score": 0,
     "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "8ffba73a5a1e",
+    "title": "AIがコードを書く時代に、Rubyは必要か？ 人間は必要か？ まつもとゆきひろの答えは「イエス」",
+    "published_date": "2026-12-14",
+    "importance_score": 2,
+    "category": "開発",
+    "summary": "まつもとゆきひろ氏が、AIを使って新しいRuby処理系を開発した経験をもとに、AI時代のプログラミング言語と人間の役割を語る。",
+    "reason": "AIによるコード生成が開発者や言語の役割をどう変えるかを考える実例。",
+    "published_at": "2026-12-14 05:00:00",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news009.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 3,
+    "urgency_score": 0,
+    "utility_score": 3,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "72f53cf8b261",
+    "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+    "published_date": "2026-12-14",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "HashiCorpが、ソフトウェアのビルドやテスト、署名に使う社内CIシステムで悪意ある活動を確認した。Terraform関連サービスにも不正アクセスがあり、ユーザーに設定や監視の強化を呼びかけている。",
+    "reason": "開発・署名基盤への侵害は、ソフトウェア供給網への波及リスクがある。",
+    "published_at": "2026-12-14 00:16:27",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "Publickey",
+    "representative_url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+    "sources": [
+      "Publickey"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "cloud",
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 2,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "3386a169de3a",
+    "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+    "published_date": "2026-12-14",
+    "importance_score": 4,
+    "category": "クラウド",
+    "summary": "Azureで日本を含む世界規模の障害が約11時間続き、VMなど関連サービスにも影響した。Host Agentのメモリ破損が原因の一端とされ、Microsoftは調査を継続している。",
+    "reason": "主要クラウドの広域障害で、利用企業の事業継続や冗長化判断に関わる。",
+    "published_at": "2026-12-14 15:16:05",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "cloud",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "1062a9d77947",
+    "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+    "published_date": "2026-12-14",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "OpenAIが数学上の予想を証明したとする論文原稿12本と、Leanによる形式化資料を公開した。同社は完成論文ではなく、研究データとして位置付けている。",
+    "reason": "AIによる高度な数学研究の可能性と、成果の検証状況を知るうえで注目される。",
+    "published_at": "2026-12-14 11:31:32",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "c58871f03e68",
+    "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+    "published_date": "2026-12-14",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "開発者向けシステムのアカウントが不正取得され、ソースコードや顧客情報が窃取された可能性がある。法人向けAIクラウド「PFCP」は停止している。",
+    "reason": "AI事業者の開発環境と顧客情報に関わる侵害で、サービス停止も発生している。",
+    "published_at": "2026-12-14 13:14:43",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia AI+",
+    "representative_url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+    "sources": [
+      "ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 3,
+    "urgency_score": 1,
+    "utility_score": 2,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "e2bc2d487cd0",
+    "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+    "published_date": "2026-12-14",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "Wantedlyへの不正アクセスで、利用者の氏名や勤務先などに加え、採用管理システムを利用する企業担当者の情報も流出した。複数サービスの停止にもつながっている。",
+    "reason": "企業向けサービスを含む侵害と情報流出で、利用企業にも影響する。",
+    "published_at": "2026-12-14 17:22:37",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "1704d0c068aa",
+    "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+    "published_date": "2026-12-14",
+    "importance_score": 4,
+    "category": "企業IT",
+    "summary": "大学や公的機関などで利用されるサーバ証明書が、告知から短期間で一斉失効する。対象機関には再発行と証明書の入れ替えが急務となる。",
+    "reason": "広範な組織に期限付きの証明書更新対応を迫る運用上の重要情報。",
+    "published_at": "2026-12-14 08:55:41",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "bae4497143e1",
+    "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表",
+    "published_date": "2026-12-14",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "認証なしで外部から利用できる状態だった会員情報APIが悪用され、約2252万件の情報が取得された。パスワードの平文流出も明らかになった。",
+    "reason": "長期間の認証不備による大規模流出で、影響範囲と再発防止の両面で重要。",
+    "published_at": "2026-12-14 11:34:33",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "f8471a5cf0b7",
+    "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+    "published_date": "2026-12-14",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "外部サービスとの連携システムへの不正アクセスにより、顧客のメールアドレス約1043万件が流出した。",
+    "reason": "大規模な顧客情報流出で、個人情報保護と外部連携の管理が問われる。",
+    "published_at": "2026-12-14 13:31:00",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "62bc458e4523",
+    "title": "国の研究開発支援を受けたAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
+    "published_date": "2026-12-14",
+    "importance_score": 2,
+    "category": "ビジネス",
+    "summary": "国の生成AI開発支援事業に採択された企業が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。",
+    "reason": "公的資金で支援したAI技術の海外流出や、支援制度の設計に関わる論点。",
+    "published_at": "2026-12-14 10:25:16",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 2,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "424b80c9c665",
+    "title": "国税庁サイトが3日ぶり再開 「不審な通信」で一時停止、「電子入札システム」は停止続く",
+    "published_date": "2026-12-14",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "不審な通信を受けて停止していた国税庁サイトが3日ぶりに再開した。一方、電子入札システムは停止が続き、個人情報の漏えいも報じられている。",
+    "reason": "公的サービスの停止に加え、電子入札システムの情報漏えいが懸念される。",
+    "published_at": "2026-12-14 07:01:58",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003984/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "eae393e44378",
+    "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+    "published_date": "2026-12-14",
+    "importance_score": 2,
+    "category": "ビジネス",
+    "summary": "研究者らが米国の雇用データを分析し、生成AIの影響を受けやすい職種で、ChatGPT公開後の賃金や転職行動の変化を報告した。",
+    "reason": "生成AIが雇用や賃金に及ぼす影響を考える材料となる研究報告。",
+    "published_at": "2026-12-14 12:00:00",
+    "created_at": "2026-12-15 21:06:12",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 1,
     "has_itmedia_article": true
