@@ -1,5 +1,148 @@
 [
   {
+    "source": "Impress Watch",
+    "title": "ルネサス、シャープから亀山第2工場を取得 AI向けにパワー半導体強化",
+    "url": "https://www.watch.impress.co.jp/docs/news/2165005.html",
+    "summary": "ルネサスがシャープの亀山第2工場を850億円で取得する契約を締結。次世代技術の開発に向けた協業も検討する。",
+    "importance": 3,
+    "category": "半導体",
+    "reason": "AI向け需要を背景にした工場取得で、半導体各社の生産・投資戦略に関わる。",
+    "published_at": "2026-12-15 17:02:57",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+    "summary": "NECは、AI社員が200体を超えた社内の「全員AIの部署」で得た知見をパッケージ化し、外販を目指す。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "AIエージェントの社内運用を外販につなげる企業導入の事例。",
+    "published_at": "2026-12-15 17:00:00",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+    "summary": "HashiCorpが社内の開発システムとクラウドサービスへの不正アクセスを検知。利用者に設定や監視の強化を呼びかけている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "開発基盤への侵入は、利用者やソフトウェア供給網への影響につながる可能性がある。",
+    "published_at": "2026-12-15 11:16:51",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+    "summary": "Gemini Liveが、音声や画面共有を通じて複数の作業を依頼できる機能へ進化。会話終了後や端末ロック後も処理を続け、日本でも無料で順次提供される。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "対話型AIがバックグラウンドで作業を続けるエージェントへ移る動きを示す。",
+    "published_at": "2026-12-15 10:18:52",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "＠IT",
+    "title": "漏えい被害者の情報がまた漏れる？ 全銀協の「本人申告・開示システム」に不正アクセス",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news016.html",
+    "summary": "全国銀行個人信用情報センターの本人申告・開示システムが不正アクセスを受けた。約12万4000人分の個人情報が流出した可能性があり、借入情報も含まれる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "信用情報を扱う仕組みでの情報流出の可能性は、個人や金融機関への影響が大きい。",
+    "published_at": "2026-12-15 08:15:00",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "＠IT",
+    "title": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news033.html",
+    "summary": "AWSはAIエージェントのコードをLean 4でモデル化し、定理を自動証明する仕組みを公開。単体テストでは見つけにくい18件のバグを発見した。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "AIエージェントの品質保証に形式検証を取り入れる手法が、開発者の参考になる。",
+    "published_at": "2026-12-15 08:00:00",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+    "summary": "OpenAIはChatGPTの対話機能と業務向け機能を統合。質問から資料作成、ブラウザ操作までを一つの会話で行えるようにする。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "AIを業務の一連の作業に組み込む製品戦略と、利用枠の変更が利用者の選択に関わる。",
+    "published_at": "2026-12-15 07:25:53",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
+    "summary": "不正アクセスの影響を受けた可能性があるサーバー環境を使わず、新たに構築した環境へデータを復元してサービスを再開する。データ侵害の有無は調査中。",
+    "importance": 4,
+    "category": "クラウド",
+    "reason": "複数のレンタルサーバーサービスに及ぶ停止と、利用者のサイト運営への影響が大きい。",
+    "published_at": "2026-12-15 07:08:49",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+    "summary": "カクヤスの通販サイトが不正アクセスを受け、約129万件分の個人情報が漏えい。セキュリティテストで見つからなかったプログラムの不備が悪用された。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大規模な漏えいに加え、テストをすり抜けた脆弱性への対応が企業の実務に関わる。",
+    "published_at": "2026-12-15 06:06:30",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "＠IT",
+    "title": "楽天証券はなぜ本番データを丸裸で放置したのか？ 「異例申請」という言葉の裏にある「統制不全」の実態",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news017.html",
+    "summary": "約1639万件の情報漏えいを起こした楽天証券について、WAFやEDR、本番データ管理などの不備を記者会見の内容から解説する。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大規模漏えいの背景にある統制上の問題は、企業のセキュリティ運用を見直す材料になる。",
+    "published_at": "2026-12-15 05:00:00",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "＠IT",
+    "title": "8カ月で1万2000件、1日最大520件 AIが生むプルリクエストの洪水を、まつもとゆきひろは止めずにこうさばく",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news009.html",
+    "summary": "AI生成のIssueやプルリクエストが急増するRubyの新処理系Spinelで、1人のコミッターが投稿をさばく仕組みを紹介する。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "AI生成コードの増加がオープンソース開発のレビューや貢献者の負担に与える影響を具体的に示す。",
+    "published_at": "2026-12-15 05:00:00",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "Publickey",
+    "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+    "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+    "summary": "AWS、Microsoft Azure、Google Cloudが、NATOの制限付き機密情報を扱う承認を取得した。",
+    "importance": 3,
+    "category": "クラウド",
+    "reason": "主要クラウド各社の政府・防衛分野への展開と、機密情報向けクラウド利用の動きを示す。",
+    "published_at": "2026-12-15 00:32:13",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
+    "source": "Publickey",
+    "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+    "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
+    "summary": "WebサイトやWebアプリを単体アプリとしてインストールするボタンを実装できるWeb Install APIが、ChromeやEdgeで利用可能になった。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "主要ブラウザーで使えるWeb標準の機能追加で、Webアプリの配布方法に関わる。",
+    "published_at": "2026-12-15 00:29:38",
+    "created_at": "2026-12-16 16:24:38"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
     "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
@@ -481,17 +624,6 @@
     "category": "セキュリティ",
     "reason": "AI統合業務ツールを標的とする新手法の攻撃は実務上の即時対策とガバナンス変更を促すため高い優先度。",
     "published_at": "2026-12-08 07:45:00",
-    "created_at": "2026-12-09 10:20:56"
-  },
-  {
-    "source": "Publickey",
-    "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
-    "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
-    "summary": "CNCFがKubeVirtを卒業プロジェクトに認定。Kubernetes上で仮想マシンを安定運用する技術が成熟したと評価され、今後はGPU対応や機密機能強化を継続する。",
-    "importance": 2,
-    "category": "クラウド",
-    "reason": "クラウド／コンテナ運用に関わる基盤技術の成熟は運用設計やベンダー選定に影響するため開発・運用者向けに有益。",
-    "published_at": "2026-12-08 00:14:26",
     "created_at": "2026-12-09 10:20:56"
   },
   {
@@ -2472,17 +2604,6 @@
     "category": "セキュリティ",
     "reason": "開発者・情シス向けに即時の対策優先度や運用体制の見直しを促す重要な脆弱性報告であるため。",
     "published_at": "2026-11-15 08:00:00",
-    "created_at": "2026-11-16 05:26:35"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NVIDIAフアン前CEOの復帰求める署名が11万人超 マスク氏らも賛同、米議会は追及継続",
-    "url": "https://www.itmedia.co.jp/news/article/2611/15/2000003207/",
-    "summary": "NVIDIAのジェンスン・フアン前CEOの復帰を求める署名が11万人超。 イーロン・マスクらも賛同し、米政府や議会の調査が続く。 取締役会への説明要求が業界で波紋を広げている。",
-    "importance": 3,
-    "category": "ビジネス",
-    "reason": "主要半導体／AI企業の経営・ガバナンス問題が市場や事業戦略に影響するため。情勢注視が必要。",
-    "published_at": "2026-11-15 07:15:24",
     "created_at": "2026-11-16 05:26:35"
   },
   {
@@ -9139,61 +9260,6 @@
     "reason": "Office系の広範囲影響かつ低難度でのコード実行につながるため、企業の情シス対応や緊急パッチ適用の優先度が高い。",
     "published_at": "2026-06-16 07:00:00",
     "created_at": "2026-06-17 04:00:25"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "イギリス、16歳未満のSNS利用を禁止に 「子どもを不幸にしている」",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/15/news120.html",
-    "summary": "英政府が16歳未満のSNS利用を全面的に禁止する方針を発表。ライブ配信やゲームも対象に規制強化を検討している。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "主要市場での大幅な規制変更でプラットフォーム事業者や国際的なコンプライアンスに直接影響するため掲載価値が高い。",
-    "published_at": "2026-06-15 20:20:00",
-    "created_at": "2026-06-16 04:11:26"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NEC、能動的サイバー防御で英防衛大手と協業 政府への導入を共同支援",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/15/news087.html",
-    "summary": "NECとBAE Systemsが能動的サイバー防御（ACD）の導入支援で協業。日英のサイバー戦略連携を受けた取り組みの一環だ。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "政府向けのサイバー防御導入を大手企業が連携して進める動きは、政策・入札・製品ロードマップに広範な影響を与える。",
-    "published_at": "2026-06-15 14:00:00",
-    "created_at": "2026-06-16 04:11:26"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Google、「Gemini」悪用の中国系サイバー犯罪組織を提訴――2週間で250万通の詐欺メッセージ",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/15/news067.html",
-    "summary": "Googleが自社AI「Gemini」を悪用した大規模フィッシングを行った組織を米裁判所に提訴。数百万件の偽URL・詐欺送信が確認されている。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "生成AIの悪用で大規模詐欺が発生し、ベンダーが法的措置に踏み切った点は業界とセキュリティ実務に重大な示唆を与える。",
-    "published_at": "2026-06-15 10:51:00",
-    "created_at": "2026-06-16 04:11:26"
-  },
-  {
-    "source": "＠IT",
-    "title": "BitLockerに“裏口”発見 わずか4時間で見つかった回避手法が波紋",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/15/news037.html",
-    "summary": "Windows Defenderの機能を悪用し、BitLocker暗号化ドライブへアクセス可能にする回避手法のPoCが公開された。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "ディスク暗号化の回避PoCはエンドポイントセキュリティとデータ保護に直結し、迅速な対策や情報共有が必要なため高評価。",
-    "published_at": "2026-06-15 07:30:00",
-    "created_at": "2026-06-16 04:11:26"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "Anthropicのミュトス級AI「Fable 5」、アクセス停止続く",
-    "url": "https://japan.cnet.com/article/35248909/",
-    "summary": "Anthropicの大規模モデル『Fable 5』が米政府の輸出管理指令を受けて提供停止中。影響は世界規模に及ぶ可能性がある。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "主要AIモデルの停止はアクセス・事業戦略・法規制の交差点で大きな波及効果を生むため業界注目度が高い。",
-    "published_at": "2026-06-15 06:27:00",
-    "created_at": "2026-06-16 04:11:26"
   },
   {
     "source": "ITmedia NEWS",

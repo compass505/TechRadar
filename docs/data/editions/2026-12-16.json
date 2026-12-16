@@ -1,0 +1,52 @@
+{
+  "edition_date": "2026-12-16",
+  "surfaces": {
+    "top_yesterday": [
+      "d07feeb1139b",
+      "84c8dfab7e8f",
+      "53992c809e5a",
+      "5fceb682364c",
+      "0f01e47c63c8",
+      "231cc41a96a7",
+      "62a0e7228cbc"
+    ],
+    "recent_important": [
+      "d07feeb1139b",
+      "3386a169de3a",
+      "1704d0c068aa",
+      "84c8dfab7e8f",
+      "231cc41a96a7",
+      "62a0e7228cbc",
+      "72f53cf8b261",
+      "bae4497143e1",
+      "f8471a5cf0b7",
+      "4c4fcd027a50"
+    ],
+    "yesterday_ai": [
+      "53992c809e5a",
+      "5fceb682364c",
+      "6c181efbdbab",
+      "2459fcb9f3d5",
+      "0219b3902858",
+      "707c6179f4b7"
+    ],
+    "yesterday_enterprise_it": [
+      "d07feeb1139b",
+      "84c8dfab7e8f",
+      "231cc41a96a7",
+      "62a0e7228cbc",
+      "5fceb682364c",
+      "0f01e47c63c8",
+      "0219b3902858"
+    ],
+    "yesterday_development": [
+      "d07feeb1139b",
+      "84c8dfab7e8f",
+      "cc343ac8642c",
+      "6c181efbdbab",
+      "2459fcb9f3d5",
+      "8dbe6c13bc2a",
+      "707c6179f4b7"
+    ]
+  }
+}

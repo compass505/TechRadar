@@ -2,7 +2,6 @@
   "edition_date": "2026-11-16",
   "surfaces": {
     "top_yesterday": [
-      "c44732841c22",
       "c2ea1e3e162f"
     ],
     "recent_important": [
@@ -18,8 +17,7 @@
       "c2ea1e3e162f"
     ],
     "yesterday_enterprise_it": [
-      "c2ea1e3e162f",
-      "c44732841c22"
+      "c2ea1e3e162f"
     ],
     "yesterday_development": []
   }
