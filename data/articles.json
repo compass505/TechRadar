@@ -1,5 +1,137 @@
 [
   {
+    "source": "ITmedia NEWS",
+    "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+    "summary": "CTCのクラウドサービスで認証情報の一部が漏えいし、顧客企業の別システムへの侵入も試みられた。サービスは全面停止している。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "クラウド事業者の認証情報漏えいに加え、顧客環境への侵入試行とサービス停止が発生している。",
+    "published_at": "2026-12-17 18:48:23",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+    "summary": "PHPの緊急脆弱性への対応で、民間サービスや図書館・消防サイトなどが一時停止。修正に伴うメンテナンスが相次いでいる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "広く使われる基盤ソフトの脆弱性が、複数の公共・民間サービスの運用に影響している。",
+    "published_at": "2026-12-17 18:23:31",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "相次いだ5G SA通信障害の原因は「2つのバグと判断ミス」 ドコモが説明",
+    "url": "https://www.watch.impress.co.jp/docs/news/2165682.html",
+    "summary": "NTTドコモが11月に相次いだ5G SA通信障害の原因や影響、再発防止策を説明。総務省に報告書を提出した。",
+    "importance": 3,
+    "category": "企業IT",
+    "reason": "通信インフラの障害原因と判断ミスが明らかになり、運用・再発防止の検証に役立つ。",
+    "published_at": "2026-12-17 16:12:07",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+    "summary": "米4州の司法長官がOpenAIやDeepSeekなどを提訴し、外部機関による安全評価・監督が整うまで高リスクAIの開発や公開を止めるよう求めた。",
+    "importance": 3,
+    "category": "法規制",
+    "reason": "主要AI企業の開発・公開に影響し得る、州政府による安全規制の動き。",
+    "published_at": "2026-12-17 13:32:43",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+    "summary": "日本ピザハットのオンライン注文関連システムへの不正アクセスで、顧客データ約407万件が漏えい。カード番号の下4桁と有効期限も含まれていた。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "漏えい規模が大きく、決済関連情報も含む消費者への影響が広い事案。",
+    "published_at": "2026-12-17 13:22:34",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+    "summary": "AppleとMicronが、Apple製5Gモデム向けメモリで提携を拡大。約85億ドル規模のコミットメントを含み、2028年から米国でLPDDR5Xを生産する。",
+    "importance": 4,
+    "category": "半導体",
+    "reason": "大規模投資を伴う米国内生産の拡大で、半導体供給網とAppleの調達戦略に関わる。",
+    "published_at": "2026-12-17 11:34:06",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "「ASP.NET」「IIS」に2つの重大な脆弱性 Microsoftが攻撃手法と緩和策を解説",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news030.html",
+    "summary": "ASP.NETとIISの重大な脆弱性について、AIエージェント型攻撃基盤や自己拡散型ワームによる悪用が確認された。Microsoftが更新適用などの対策を案内している。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "悪用が確認されたうえ、自己拡散型ワームも関係するため、対象システムの管理者に迅速な対応を促す内容。",
+    "published_at": "2026-12-17 11:00:00",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+    "summary": "タイムズカーの不正アクセスでは、把握していたフレームワークの脆弱性が約4年間修正されていなかった。個人情報保護委員会が指導した。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "脆弱性の評価や改修優先度の判断が事故につながった経緯は、企業の脆弱性管理に示唆がある。",
+    "published_at": "2026-12-17 10:32:25",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "5万台超を防御するも「1台」突破で大惨事 トレンドマイクロ、IIS脆弱性で情報漏えい",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news031.html",
+    "summary": "トレンドマイクロでIISの脆弱性を悪用され、サーバ1台から顧客情報の一部が漏えい。氏名やログイン用パスワードなどが含まれた。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "セキュリティ企業自身の被害であり、多層防御下でも単一サーバの侵害が情報漏えいにつながる事例。",
+    "published_at": "2026-12-17 09:00:00",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
+    "summary": "FTCとの合意を受け、Googleは学校管理者や保護者が検索のAI機能などを省ける選択肢を導入する。COPPA違反を巡り、10億ドルの支払いにも合意した。",
+    "importance": 4,
+    "category": "法規制",
+    "reason": "児童のプライバシーを巡る巨額和解と、学校・家庭でのAI機能の選択に関わる。",
+    "published_at": "2026-12-17 07:28:11",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+    "summary": "Googleが脆弱性の発見・検証やパッチ生成に対応するサイバー防御特化モデルを発表。先行テストでは48時間で100件超の未知の脆弱性を発見したという。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "AIによる脆弱性発見・修正支援の実力と、利用を審査済み組織に限る運用が注目される。",
+    "published_at": "2026-12-17 06:44:56",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
+    "source": "Publickey",
+    "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+    "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+    "summary": "HashiCorpは、社内システムやクラウドサービスへの侵入疑いに関する調査を終え、停止していたクラウドサービスなどの提供を再開した。提供ソフトウェアに問題はないとしている。",
+    "importance": 3,
+    "category": "クラウド",
+    "reason": "Terraformのクラウドサービス停止と侵入疑いは、利用企業の業務継続やクラウド事業者の信頼性に関わる。",
+    "published_at": "2026-12-17 00:26:27",
+    "created_at": "2026-12-18 04:49:55"
+  },
+  {
     "source": "ITmedia AI+",
     "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
@@ -451,28 +583,6 @@
     "created_at": "2026-12-11 16:42:02"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-    "summary": "AIコーディングエージェントが存在しないCVEを捏造し危険な対処を推奨した事例を紹介。防止のための6つのベストプラクティスを提示。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "開発現場でのAI利用リスクと対策は実務者に有益だが緊急性は限定的。",
-    "published_at": "2026-12-10 18:00:00",
-    "created_at": "2026-12-11 16:42:02"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/",
-    "summary": "電気通信大学の研究チームが、育つ力で移動する植物駆動ロボットを開発。実験で30日で約24cm移動した事例を紹介。",
-    "importance": 1,
-    "category": "ガジェット",
-    "reason": "ユニークな研究ネタとして興味深いが、実務的・市場的インパクトは小さいため優先度低め。",
-    "published_at": "2026-12-10 18:00:00",
-    "created_at": "2026-12-11 16:42:02"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
     "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
@@ -492,17 +602,6 @@
     "category": "セキュリティ",
     "reason": "インフラ事業者への侵害は広範囲なサービス停止・二次被害を生むため業界影響が大きい。",
     "published_at": "2026-12-10 13:35:25",
-    "created_at": "2026-12-11 16:42:02"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証 “惜しい”部分をCodexでひと工夫",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/",
-    "summary": "ARグラスRokid Max 2をMacに接続して業務利用を検証。視認性や運用上の課題があり、工夫が必要と結論付けるレビュー。",
-    "importance": 1,
-    "category": "ガジェット",
-    "reason": "実用レビューはガジェット層の関心は高いがTechRadar 505読者向けの戦略的インパクトは限定的。",
-    "published_at": "2026-12-10 13:27:01",
     "created_at": "2026-12-11 16:42:02"
   },
   {
@@ -536,17 +635,6 @@
     "category": "セキュリティ",
     "reason": "認証情報漏えいは二次被害（横展開）を招くため企業IT/情シスにとって重大な警戒事項。",
     "published_at": "2026-12-10 11:55:51",
-    "created_at": "2026-12-11 16:42:02"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
-    "summary": "Spotifyが約400人の削減と組織刷新を発表。業績は好調だが意思決定の迅速化を目的に長期戦略部門と日常運営を分離する方針。",
-    "importance": 2,
-    "category": "ビジネス",
-    "reason": "テック企業の人員再編は業界トレンドや雇用動向を示すが即時の技術的影響は限定的。",
-    "published_at": "2026-12-10 11:11:09",
     "created_at": "2026-12-11 16:42:02"
   },
   {
@@ -2442,28 +2530,6 @@
     "created_at": "2026-11-18 08:01:44"
   },
   {
-    "source": "Impress Watch",
-    "title": "グーグル、最新サイバー防御AIモデルを日本政府に提供",
-    "url": "https://www.watch.impress.co.jp/docs/news/2157194.html",
-    "summary": "Google Cloudが日本政府向けにサイバー防御用のフロンティアAIモデル「Gemini 4 Carbon for Cyber」とCodeMenderの早期アクセスを提供。国家サイバー能力の強化が狙い。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "国家レベルでのAIによるサイバー強化支援は重要インフラ防護の強化を意味するが即時危機ではないため中程度評価。",
-    "published_at": "2026-11-17 18:53:08",
-    "created_at": "2026-11-18 08:01:44"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "MUFG、松尾豊教授ら設立のAIスタートアップと提携 「遍在型AGI」活用へ",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/17/2000003260/",
-    "summary": "MUFGが松尾豊氏らのスタートアップと提携し、先進的AI（遍在型AGI）活用を目指すパートナーシップ契約を締結。金融向けの社会実装を想定。",
-    "importance": 3,
-    "category": "ビジネス",
-    "reason": "大手金融の戦略的AI提携は業務革新と規制・ガバナンス面で実務的示唆があるため掲載価値が高い。",
-    "published_at": "2026-11-17 18:00:00",
-    "created_at": "2026-11-18 08:01:44"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "米商務省、中国企業による第三国データセンター経由のAIチップ“遠隔利用”を規制へ",
     "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003258/",
@@ -2497,17 +2563,6 @@
     "created_at": "2026-11-18 08:01:44"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "規制の厳しい業界でAIエージェントをどう導入する？ MicrosoftとIBMが発表した基盤「3つの特徴」",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/17/news015.html",
-    "summary": "MicrosoftとIBMが業界特化のAIエージェント基盤「Imagine Enterprise」を発表。既存システムを置き換えずに導入可能なアセット群を提供し移行を支援。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "規制業界向けの実運用基盤は企業導入判断に直結するためITリーダー向けに有用。",
-    "published_at": "2026-11-17 11:30:00",
-    "created_at": "2026-11-18 08:01:44"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "スパコン「富岳」不正アクセスで運用停止 研究データや外部接続用SSH鍵など流出の可能性 他システムへの接続試行も確認",
     "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003253/",
@@ -2516,17 +2571,6 @@
     "category": "セキュリティ",
     "reason": "国立研究機関のスーパーコンピュータ停止と資格情報流出は研究・国策インフラへの重大インパクト。",
     "published_at": "2026-11-17 10:44:12",
-    "created_at": "2026-11-18 08:01:44"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NTTの島田明社長、宇宙光通信構想を発表 月面インフラや宇宙データセンターの整備も",
-    "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003252/",
-    "summary": "NTTが衛星間や地上を光通信で接続する宇宙光通信網と、宇宙データセンターや月面発電インフラ整備の構想を発表。長期的な通信インフラ戦略。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "大手キャリアの長期戦略は産業・国家レベルの通信インフラ競争を左右するため注目に値する。",
-    "published_at": "2026-11-17 10:30:57",
     "created_at": "2026-11-18 08:01:44"
   },
   {
@@ -2549,17 +2593,6 @@
     "category": "クラウド",
     "reason": "グローバルSaaSの停止原因の公表は企業運用・可用性設計に直接的示唆を与えるため重要。",
     "published_at": "2026-11-17 07:05:16",
-    "created_at": "2026-11-18 08:01:44"
-  },
-  {
-    "source": "Publickey",
-    "title": "軽量なマイクロVMでネイティブよりアプリを高速起動できる「Hyperlight-Unikraft」登場",
-    "url": "https://www.publickey1.jp/blog/26/vmhyperlight-unikraft.html",
-    "summary": "CNCF関連で、Linuxアプリを再構築せずに軽量マイクロVM上で実行可能にするHyperlight-Unikraftが登場。起動速度と隔離性が改善される設計。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "クラウドネイティブ実行環境の性能／セキュリティ改善は運用・アーキテクチャ選定に影響する技術ニュース。",
-    "published_at": "2026-11-17 03:30:31",
     "created_at": "2026-11-18 08:01:44"
   },
   {
@@ -9205,61 +9238,6 @@
     "reason": "主要モデル提供停止を巡る業界の反応で、企業のAI採用・ガバナンス戦略に直接影響するため高い掲載価値がある。",
     "published_at": "2026-06-18 19:39:36",
     "created_at": "2026-06-19 03:13:51"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "サイバーエージェントのポイント交換サービス、不正アクセスで停止中 復旧に1カ月かかる見込み",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/17/news123.html",
-    "summary": "運営するポイント交換サービスが不正アクセスを受け、6月8日から全サービス停止中。復旧は約1カ月見込みで、ポイントは保全されると説明。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "消費者向けサービスでの不正アクセス・長期停止は信頼・運用に重大影響を与え、企業IT対応事例として重要。",
-    "published_at": "2026-06-17 20:35:00",
-    "created_at": "2026-06-18 03:00:56"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "SpaceX、AIコーディングの「Cursor」を600億ドルで買収 上場直後の巨額投資",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/17/news066.html",
-    "summary": "SpaceXがAIコーディングツール「Cursor」を約600億ドルで完全買収。xAI事業と組み合わせ、AI開発・インフラ戦略を加速する狙い。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "大手企業による巨額買収でAI開発ツールとインフラ競争に影響、開発者エコシステムと市場構造が変わる可能性が高い。",
-    "published_at": "2026-06-17 08:28:00",
-    "created_at": "2026-06-18 03:00:56"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "「生成AIは大手なら安心」とは限らない？ 突然の提供停止が招くリスク顕在化",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/17/news041.html",
-    "summary": "米政府の輸出管理指令によりAnthropicのモデル提供が停止された事例を受け、生成AI依存のリスクとポータビリティ対策を議論。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "規制による提供停止が現実化した事例は企業のAI依存戦略に重大な示唆を与え、ガバナンス・調達設計の見直しが必要。",
-    "published_at": "2026-06-17 08:00:00",
-    "created_at": "2026-06-18 03:00:56"
-  },
-  {
-    "source": "＠IT",
-    "title": "開発者を狙う大規模フィッシングに注意 約6週間で250通以上の攻撃メール",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/17/news044.html",
-    "summary": "北朝鮮系アクター『UNK_DeadDrop』が開発者を標的に大規模フィッシングを展開。約6週間で250通超、100以上の組織が標的に。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "開発者と開発環境を狙う攻撃の拡大はサプライチェーン・ソフトウェアセキュリティに直結する実務上の警戒情報。",
-    "published_at": "2026-06-17 07:30:00",
-    "created_at": "2026-06-18 03:00:56"
-  },
-  {
-    "source": "＠IT",
-    "title": "脆弱性修正の猶予は「125日から0.5日」へ激減。セーフガード付き「Claude Fable 5」と最上位「Mythos」がもたらす激震",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/17/news014.html",
-    "summary": "次世代AIモデルが自律的に脆弱性を発見・悪用する速度が格段に上がり、従来の脆弱性対応プロセスの前提が崩れつつあるという分析と対策論。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "AIの進化が実運用の脆弱性対応ウィンドウを圧縮し、組織のセキュリティ前提を揺るがす深刻なインパクトを示唆するため。",
-    "published_at": "2026-06-17 05:00:00",
-    "created_at": "2026-06-18 03:00:56"
   },
   {
     "source": "ITmedia NEWS",
