@@ -1,6 +1,149 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+    "summary": "JPRSは予定していたサーバ証明書の失効の一部を延期。医療・交通・行政などで重大な影響が生じる可能性を踏まえ、利用状況を精査する。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "証明書失効が重要インフラのサービスに及ぼす影響と、組織側の緊急確認事項が大きい。",
+    "published_at": "2026-12-18 19:08:51",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+    "summary": "メルカリグループの社内システムでAPIの設定不備があり、顧客7216人分の氏名や住所、電話番号などが流出した可能性がある。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "個人情報流出の実例として重要だが、対象人数と影響範囲は限定的。",
+    "published_at": "2026-12-18 18:36:06",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止",
+    "url": "https://www.watch.impress.co.jp/docs/news/2166154.html",
+    "summary": "JR東日本は、えきねっとへの不正アクセスにより一部利用者のJRE IDが漏えいしたと発表。把握している対象は1万3336人で、ログインを一時停止した。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "交通関連サービスのアカウント漏えいで、利用者への影響と事業者の対応が発生している。",
+    "published_at": "2026-12-18 17:32:27",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "＠IT",
+    "title": "トヨタが「6カ月もかかっていた高性能PCの調達」を不要に 何を変えたのか？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news040.html",
+    "summary": "トヨタ自動車が、ソフトウェアエンジニア向け研修で生じていた高性能PCの調達や初期設定の遅れを解消した仕組みを紹介する。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "大規模な開発者育成を支える端末調達・セットアップの改善事例として情シスや開発組織に参考になる。",
+    "published_at": "2026-12-18 17:30:00",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+    "summary": "国内大手が出資するNoetraが、大規模言語モデル2種類を開発し、国内の法人・団体向けに非商用で無償提供する。国産AI開発プロジェクトの初の成果となる。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "国産基盤モデル開発の進展として注目されるが、提供対象と用途は限られる。",
+    "published_at": "2026-12-18 12:32:46",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ 今すぐ更新を",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
+    "summary": "Node.js 26系に、認証なしの遠隔攻撃でプロセス停止や任意コード実行につながる脆弱性が見つかった。対象環境では早急な更新が求められる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "サーバ侵害に直結し得る緊急の脆弱性で、開発・運用担当者への即時対応を促す。",
+    "published_at": "2026-12-18 12:15:47",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "子供のSNS、年齢制限見送り 事業者に確認義務付け 「ガチャ課金」も規制へ こども庁",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004176/",
+    "summary": "こども家庭庁の有識者会議が、SNS事業者にリスク評価や安全対策の公表を求める報告書案を提示。重大な違反には罰則を設ける案も含む。",
+    "importance": 3,
+    "category": "法規制",
+    "reason": "子どものSNS利用や課金を巡る事業者の義務・規制の方向性を示す。",
+    "published_at": "2026-12-18 12:02:38",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "＠IT",
+    "title": "「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news051.html",
+    "summary": "パーク24とタイムズモビリティで約679万人分の個人データが漏えい。サポート終了フレームワークの脆弱性を把握しながら4年間放置していた実態などが明らかになった。",
+    "importance": 5,
+    "category": "セキュリティ",
+    "reason": "約679万人分の漏えいが現実化し、既知の脆弱性を長期間放置した重大事案。",
+    "published_at": "2026-12-18 08:30:00",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "＠IT",
+    "title": "「侵入気付けず約4週間」 『マルセイバターサンド』の六花亭、クレカ情報全桁4897件流出のいきさつ",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news034.html",
+    "summary": "六花亭のオンラインショップでクレジットカード情報4897件が流出。情報を外部送信する不正プログラムが仕込まれてから発覚するまで約4週間かかった。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "決済情報流出と検知遅延の経緯が、EC事業者の防御・監視体制を考えるうえで参考になる。",
+    "published_at": "2026-12-18 08:15:00",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+    "summary": "銀行アプリの脆弱性を突く不正アクセスが発生し、修正が未適用だった5行で口座番号やトークンなどが漏えいした可能性がある。脆弱性は10月に認識されていた。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "脆弱性の認識後も修正が間に合わず金融機関で侵害が発生した、運用上の重要な教訓となる事案。",
+    "published_at": "2026-12-18 07:58:58",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "＠IT",
+    "title": "「SAP S/4HANA」がついに逆転、それでも「ECC 6.0を使い続ける」は増加傾向に",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news033.html",
+    "summary": "調査でSAP S/4HANA利用企業の比率が51.4％となり、ECC 6.0を初めて上回った。一方、ECC 6.0を使い続ける企業も増加傾向にある。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "基幹システムの移行状況と旧環境を維持する企業の動向は、SAP利用企業の計画判断に役立つ。",
+    "published_at": "2026-12-18 07:45:00",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+    "summary": "コナミの通販サイトで、2003年以降の顧客・配送情報が最大224万件流出した可能性がある。販売済みを含むゲームのデジタルコードも対象となり得る。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "長期間にわたる大規模な顧客情報流出の可能性があり、影響範囲が広い。",
+    "published_at": "2026-12-18 07:15:28",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "＠IT",
+    "title": "第318回 ASML一強の半導体露光装置市場、キヤノンが24年ぶりに最先端ではないArFドライを投入した狙いとは",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news019.html",
+    "summary": "ASMLが強い露光装置市場で、キヤノンがArFドライ装置を投入。先端以外の半導体製造装置の需要や、成熟世代・後工程の役割を解説する。",
+    "importance": 2,
+    "category": "半導体",
+    "reason": "先端プロセス以外の装置需要や市場構造を把握でき、半導体業界の投資動向を考える材料になる。",
+    "published_at": "2026-12-18 05:00:00",
+    "created_at": "2026-12-19 04:52:47"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
     "summary": "CTCのクラウドサービスで認証情報の一部が漏えいし、顧客企業の別システムへの侵入も試みられた。サービスは全面停止している。",
@@ -2332,28 +2475,6 @@
     "created_at": "2026-11-19 07:39:18"
   },
   {
-    "source": "＠IT",
-    "title": "API、VPN、SaaSが侵入口に――止まらない情報漏えい、その実態と3つの対策",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/18/news036.html",
-    "summary": "最近の大規模漏えい事例を分析し、侵入経路（API/VPN/SaaS）とAIを使った攻撃の変化を整理、対策を解説する。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "事例分析と対策提示により情シス・セキュリティ担当が即実行できる知見を提供するため有用。",
-    "published_at": "2026-11-18 19:45:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "＠IT",
-    "title": "日本のCISOが経験した情報漏えいの約9割に「退職した従業員」が関与",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/18/news048.html",
-    "summary": "Proofpointの調査で日本のCISOの多くが内部不正や生成AIのガバナンス課題に直面。69％が1年内の重大攻撃を予想している。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "組織リスクやガバナンスの現状把握に役立つ調査で、経営・情シスの意思決定参考になるため。",
-    "published_at": "2026-11-18 17:15:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "NewsPicks漏えい、Metabase脆弱性が原因 パッチ適用前日にデータ窃取、JPCERT/CC公表「不審IPアドレス」で攻撃発覚",
     "url": "https://www.itmedia.co.jp/news/article/2611/18/2000003300/",
@@ -2362,50 +2483,6 @@
     "category": "セキュリティ",
     "reason": "既知脆弱性の「公表→悪用→窃取」という典型的リスク事例で、早急な検出・パッチ管理の教訓になるため重要。",
     "published_at": "2026-11-18 16:59:01",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "NotionのAIチャット流出おそれ、幹部が日本での対応状況明かす 「心よりおわび」",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/18/2000003299/",
-    "summary": "NotionのAI機能であるNotion AIのチャット記録が漏えいした可能性について、CISOが日本での対応状況を説明し謝罪した。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "主要SaaSのAI機能でチャット記録流出の懸念が生じ、企業のデータガバナンスと利用制限判断に直接影響するため。",
-    "published_at": "2026-11-18 16:56:42",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AI脅威対処へ新枠組み 重要鉱物やエネルギーで連携 首相、ASEANとの首脳会議出席",
-    "url": "https://www.itmedia.co.jp/news/article/2611/18/2000003294/",
-    "summary": "訪問先のASEAN首脳会議で、日本はAIの脅威対処のための新たな連携枠組みや重要鉱物・エネルギー分野での協力を確認した。",
-    "importance": 3,
-    "category": "法規制",
-    "reason": "地域的なAI安全保障・資源連携は法規制やサプライチェーン政策に影響し、企業戦略にも関連するため。",
-    "published_at": "2026-11-18 15:10:28",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "Copilotを「仕事の新しいOS」に MicrosoftがAI・セキュリティ強化",
-    "url": "https://www.watch.impress.co.jp/docs/news/2157470.html",
-    "summary": "MicrosoftがCopilotの機能拡充やWindowsのセキュリティ強化、AIエージェント向け実行環境などを発表。企業利用を前提にした強化が中心。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "Copilotの企業向け進化は業務プロセスとセキュリティ方針に直結するため、情シスや経営判断で押さえるべき事項。",
-    "published_at": "2026-11-18 15:00:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "Gemini、タスクの依頼・遂行が可能に 電話や買い物代行も",
-    "url": "https://www.watch.impress.co.jp/docs/news/2157422.html",
-    "summary": "GoogleのGeminiが電話発信や請求支払いなどの“タスク遂行”機能を提供開始。日本でも利用可能で、実行型AIの範囲が拡大。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "AIが外部アクションを実行可能になることで運用・セキュリティ・規約面での検討が必要になるため掲載価値が高い。",
-    "published_at": "2026-11-18 13:06:17",
     "created_at": "2026-11-19 07:39:18"
   },
   {
@@ -2431,17 +2508,6 @@
     "created_at": "2026-11-19 07:39:18"
   },
   {
-    "source": "＠IT",
-    "title": "paizaで90万件超の個人データにアクセス可能、“13年間認証情報変更なし” マズ過ぎる運用実態",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/19/news012.html",
-    "summary": "paizaの開発環境で最大90万件超の個人データに第三者がアクセス可能な状態が発覚。原因は13年間放置された認証情報と権限管理の不備。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "開発・ステージング環境の運用不備が現実的な漏えいを招く典型例。情シス・開発向けの即時対策情報価値が高い。",
-    "published_at": "2026-11-18 08:00:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "OpenAI、「GPT-6.2」の「Astra」と「Sol」を公開 AI自己改善能力は初の「High」に",
     "url": "https://www.itmedia.co.jp/news/article/2611/18/2000003279/",
@@ -2453,28 +2519,6 @@
     "created_at": "2026-11-19 07:39:18"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "GAS×Geminiが一般提供開始 IT管理者が確認すべき権限設定は？",
-    "url": "https://kn.itmedia.co.jp/kn/article/2611/18/2000003256/",
-    "summary": "GASとGeminiの連携でノーコードに近い形でスクリプト作成・デバッグが可能に。管理者は権限設定の見直しが必要と警告。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "業務自動化の敷居が下がる一方で権限誤設定やデータ漏えいリスクが高まるため、開発・IT管理者向けに重要。",
-    "published_at": "2026-11-18 07:00:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "Publickey",
-    "title": "［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表",
-    "url": "https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html",
-    "summary": "Microsoftが開発者向けの高性能かつ低コストを謳うコーディングAIモデル「MAI Code 2」と廉価版「MAI Code 2 Flash」を発表。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "開発ツールの基盤となるAIモデルの更新は開発生産性とツール選定に直接関わる実務的ニュース。",
-    "published_at": "2026-11-18 06:48:15",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
     "source": "Publickey",
     "title": "［速報］マイクロソフト、PostgreSQL互換のミッションクリティカル向けデータベースサービス「Azure HorizonDB」正式リリース",
     "url": "https://www.publickey1.jp/blog/26/postgresqlazure_horizondb.html",
@@ -2483,39 +2527,6 @@
     "category": "クラウド",
     "reason": "エンタープライズDB戦略に直結するクラウドサービスの本格提供で、企業のDB選定やクラウド移行に影響するため。",
     "published_at": "2026-11-18 06:45:41",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "Publickey",
-    "title": "［速報］AIがOracle DBからPostgreSQLへの移行を支援、「Azure Database Migration Service」プレビュー",
-    "url": "https://www.publickey1.jp/blog/26/aioracle_dbpostgresqlazure_database_migration_service.html",
-    "summary": "Azure Database Migration ServiceにOracle→PostgreSQL移行を支援するAI機能がプレビューで追加され、移行作業の工数削減を狙う。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "大規模DB移行の自動化はクラウド移行計画に影響する実務的な発表のため掲載価値が高い。",
-    "published_at": "2026-11-18 06:40:32",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "＠IT",
-    "title": "フロント側の“隠す”努力はもう徒労 AI時代の「A2B攻撃」が突く、APIと認可の落とし穴",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/18/news015.html",
-    "summary": "クライアント側で情報を隠す対策は通用せず、A2B攻撃に対抗するにはサーバ側の認可設計が不可欠と解説する。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "開発者・アーキテクト向けに具体的な設計上の注意点を示す実務的記事で、事故防止に直結するため。",
-    "published_at": "2026-11-18 05:00:00",
-    "created_at": "2026-11-19 07:39:18"
-  },
-  {
-    "source": "＠IT",
-    "title": "AIエージェントは増えるが「守れている企業はほとんどない」――“権限と責任”はどうあるべきか",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/18/news018.html",
-    "summary": "自律的に行動するAIエージェントの増加を受け、アクセス権限と責任の所在の明確化、ID管理のあり方を論じる。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "企業にとってAIエージェント導入時のガバナンスと権限設計は喫緊の課題で、情シス・経営に直接関係するため掲載価値が高い。",
-    "published_at": "2026-11-18 05:00:00",
     "created_at": "2026-11-19 07:39:18"
   },
   {
@@ -9227,17 +9238,6 @@
     "reason": "大規模・持続的な攻撃で多数のネットワーク機器が標的になっており、即時対応が必要な実害リスクが高い",
     "published_at": "2026-06-19 07:00:00",
     "created_at": "2026-06-20 02:29:36"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "チームみらい安野氏「牧歌的なAI開発の時代が終わった」 “ミュトス停止騒動”受け",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/18/2000000105/",
-    "summary": "Anthropicのモデル提供停止を受け、AI開発のリスク管理やガバナンス強化が必要だとする業界関係者の見解を紹介。公的制御や運用責任の議論が加速している。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "主要モデル提供停止を巡る業界の反応で、企業のAI採用・ガバナンス戦略に直接影響するため高い掲載価値がある。",
-    "published_at": "2026-06-18 19:39:36",
-    "created_at": "2026-06-19 03:13:51"
   },
   {
     "source": "ITmedia NEWS",

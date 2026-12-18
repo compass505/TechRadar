@@ -1,20 +1,10 @@
 {
   "edition_date": "2026-06-19",
   "surfaces": {
-    "top_yesterday": [
-      "bcd652523204"
-    ],
-    "recent_important": [
-      "bcd652523204"
-    ],
-    "yesterday_ai": [
-      "bcd652523204"
-    ],
-    "yesterday_enterprise_it": [
-      "bcd652523204"
-    ],
-    "yesterday_development": [
-      "bcd652523204"
-    ]
+    "top_yesterday": [],
+    "recent_important": [],
+    "yesterday_ai": [],
+    "yesterday_enterprise_it": [],
+    "yesterday_development": []
   }
 }
