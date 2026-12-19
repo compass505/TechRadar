@@ -1,6 +1,83 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+    "summary": "偽の採用面接を装う攻撃を起点に、GitHubトークンが悪用され顧客情報が流出。暗号化された保管庫やパスワードへの影響はない。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "認証情報を狙う巧妙な攻撃手法は参考になるが、流出範囲と影響は限定的。",
+    "published_at": "2026-12-19 18:56:09",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "summary": "映像認識と聞き取り、発話を同時に処理する全二重音声AIモデルを発表。ChatGPTの有料プランやAPIなどに順次展開する。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "映像を見ながら自然に対話できる機能は、AIの利用形態や製品競争の変化を示す。",
+    "published_at": "2026-12-19 18:13:57",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+    "summary": "社内のデータ分析用システムへの不正アクセスにより、最大1848万件の会員情報が漏えい。メールアドレスや生年月日、住所などが含まれる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "漏えい件数が非常に多く、企業のデータ管理と顧客への影響が大きい。",
+    "published_at": "2026-12-19 17:02:16",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい クレカ番号や銀行口座番号、パスポート番号も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+    "summary": "majicaへの不正アクセスで約75万件の顧客情報が漏えい。氏名などに加え、一部の銀行口座・クレジットカード・パスポート情報も含まれる。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "件数に加えて金融・身分証情報の流出があり、利用者が取るべき対応にも関わる。",
+    "published_at": "2026-12-19 16:41:45",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "＠IT",
+    "title": "Node.js 26に「致命的」な脆弱性 プロジェクトが異例の即時更新を要求",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news005.html",
+    "summary": "Node.js 26系に、認証なしでリモートコード実行が可能な脆弱性。プロジェクトは修正版への即時更新を求めている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "広く使われる実行環境の重大な脆弱性で、対象バージョンを使う開発・運用現場に迅速な対応が必要。",
+    "published_at": "2026-12-19 09:00:00",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "summary": "Googleが高速・低コストを重視した新AIモデルを発表。複雑なタスクや並列エージェント処理に対応し、無料版アプリにも提供する。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "無料提供を含む広い展開と、モデルの高速化・低コスト化はAI活用の判断材料になる。",
+    "published_at": "2026-12-19 07:33:36",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "ファミマの「ネットワークプリント」に不正アクセス サムネ36万件漏えい",
+    "url": "https://www.watch.impress.co.jp/docs/news/2166253.html",
+    "summary": "ファミマのネットワークプリントで不正アクセスが発生し、アップロードされた印刷情報のサムネイル約36万件が漏えいした可能性がある。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "利用者がアップロードした情報に関わる漏えいで、サービスのデータ保護状況を確認する価値がある。",
+    "published_at": "2026-12-19 07:30:00",
+    "created_at": "2026-12-20 04:11:12"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
     "summary": "JPRSは予定していたサーバ証明書の失効の一部を延期。医療・交通・行政などで重大な影響が生じる可能性を踏まえ、利用状況を精査する。",
@@ -701,17 +778,6 @@
     "category": "AI",
     "reason": "主要AIモデルの能力・料金・自律性の変化は、導入判断や開発業務に広く影響する。",
     "published_at": "2026-12-12 09:26:31",
-    "created_at": "2026-12-13 15:00:09"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査",
-    "url": "https://www.watch.impress.co.jp/docs/news/2164275.html",
-    "summary": "OpenAIの調査によると、ChatGPTとCodexが1件の回答に使う電力は中央値で0.33ワット時。AI利用の環境負荷を考える際の参考値を示した。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "AIの環境負荷を考える参考になるが、単一企業による調査結果で影響や一般化には限界がある。",
-    "published_at": "2026-12-12 08:30:00",
     "created_at": "2026-12-13 15:00:09"
   },
   {
@@ -2406,39 +2472,6 @@
     "category": "セキュリティ",
     "reason": "数百万〜千万人規模の顧客情報漏えいの可能性がある重大インシデントで、即時の対策と社会的影響が極めて大きい。",
     "published_at": "2026-11-19 12:00:00",
-    "created_at": "2026-11-20 07:42:52"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AIモデルとAIエージェントをつなぐ「APIルーター」に注意？ 428件を調べてわかった乗っ取り手口 暗号資産を盗む例も",
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003310/",
-    "summary": "UCSBなどの研究で、エージェントとAIモデルを仲介するAPIルーター経由の悪用手口を調査。中間者が応答を改ざんし資産盗難につなげる具体例を示し、仲介層のリスクを指摘している。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "AIサプライチェーンに潜む新たな攻撃経路を示す研究で、AIサービス設計や運用に参考になるため掲載価値が高い。",
-    "published_at": "2026-11-19 12:00:00",
-    "created_at": "2026-11-20 07:42:52"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ちまたの“格安GPT”、中身は偽物？ 非公式APIのモデル偽装を調査した結果……",
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003309/",
-    "summary": "研究論文『Real Money, Fake Models』を基に、非公式のシャドーAPIが公式モデルを偽装している実態を報告。信頼性/精度や課金・課題の扱いでリスクがあると指摘される。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "LLMサービスの信頼性と供給チェーンの透明性に関わる調査で、開発者・導入担当者が留意すべき情報を提供する。",
-    "published_at": "2026-11-19 12:00:00",
-    "created_at": "2026-11-20 07:42:52"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAIのAIモデル、AMDのGPU回路設計を最大14％改善 独自チップ「ハラペーニョ」でも成果",
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003321/",
-    "summary": "OpenAIがAIモデルで半導体回路設計を最適化し、AMDの次世代GPUの一部で最大14％のPPA改善を達成。自社推論チップでも回路面積削減の成果を報告、EDA連携の拡大を計画。",
-    "importance": 3,
-    "category": "半導体",
-    "reason": "AIが半導体設計に与える技術的・戦略的影響を示す実例で、半導体メーカーやEDAベンダーにとって重要なトレンド情報。",
-    "published_at": "2026-11-19 11:09:22",
     "created_at": "2026-11-20 07:42:52"
   },
   {
@@ -9172,61 +9205,6 @@
     "reason": "インフラ・調達コストと市場構造の変化は情シス・経営の判断に直接関わる重要な分析のため掲載に値する。",
     "published_at": "2026-06-21 08:00:00",
     "created_at": "2026-06-22 01:58:03"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "moomoo証券に3カ月の一部業務停止命令、NISA対象外を「対象」と虚偽説明 金融庁",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/19/news137.html",
-    "summary": "金融庁がmoomoo証券に対し新規口座開設の勧誘・受付停止などの行政処分を発表。NISA対象外商品の誤説明やシステム管理態勢の不備など複数問題を指摘した。業務改善命令付き。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "金融当局の行政処分はフィンテック／証券業界の信頼・ガバナンスに直結するため、業界全体の対応が問われる",
-    "published_at": "2026-06-19 20:30:00",
-    "created_at": "2026-06-20 02:29:36"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "Gartnerが警鐘 プライバシー法執行が本格化、CISOは何を見直すべきか？",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/19/news077.html",
-    "summary": "米国で2025年に科されたプライバシー罰金が過去最大に達したとして、今後の執行強化が続くとの警鐘。企業はデータガバナンスとコンプライアンス体制の見直しが必要と指摘されている。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "プライバシー法の執行強化は多国籍・国内企業のコンプライアンス負荷と罰則リスクを高め、経営判断に直結する",
-    "published_at": "2026-06-19 13:00:00",
-    "created_at": "2026-06-20 02:29:36"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "東北大、4月の不正アクセスに続報 連絡取れない元入院患者・治験医師に申し出呼びかけ",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/19/news092.html",
-    "summary": "東北大学のサーバ不正アクセスで、病院の治験業務関連資料を保管するNASから患者等の個人情報が流出した可能性を発表。連絡が取れない元患者や治験関係者に専用窓口への申し出を呼びかけている。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "医療関連の個人情報漏えいは被害範囲が広く、事業継続・信頼回復・法的対応を各組織が検討する必要がある",
-    "published_at": "2026-06-19 13:00:00",
-    "created_at": "2026-06-20 02:29:36"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Waymo、ロボタクシーの高速道路走行を制限 工事区間に進入する不具合でリコール届け出",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/19/news082.html",
-    "summary": "Waymoは高速道路の工事区間に誤進入する恐れがあるとして約3871台のロボタクシーをリコール登録。恒久対策を開発中は高速道路走行を制限する暫定措置を実施する。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "自動運転の安全性・リコールは業界の規制対応と商用展開に直接影響する重大な運用課題",
-    "published_at": "2026-06-19 10:36:00",
-    "created_at": "2026-06-20 02:29:36"
-  },
-  {
-    "source": "＠IT",
-    "title": "「ログを取っているから安心」が危ない 攻撃者はクラウドログを“監視ツール”に変える",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/19/news046.html",
-    "summary": "Palo Alto NetworksがAWS/GCPのログ管理機能を悪用する攻撃手法を分析。攻撃者はログを隠すだけでなく、クラウドログを使って被害環境を監視し続ける事例が示された。ログ運用の再設計が必要。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "クラウド運用の前提（ログで可視化できている）が崩れる攻撃は多くの組織の検出・対応戦略に影響する",
-    "published_at": "2026-06-19 07:30:00",
-    "created_at": "2026-06-20 02:29:36"
   },
   {
     "source": "＠IT",
