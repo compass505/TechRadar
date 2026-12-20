@@ -17574,63 +17574,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "f3051ec940ad",
-    "title": "AIが脆弱性を探し、ランサムウェア構築を支援 5つのAI悪用手口と対策リスト",
-    "published_date": "2026-11-20",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "ESETの分析を基に、生成AIが悪用される主要手口（脆弱性探索、ランサムウェア支援、プロンプトインジェクション等）と具体的対策を整理している。",
-    "reason": "攻撃手法の高度化を踏まえた対策リストは、SOC/開発チームの脅威理解と防御設計に役立つため採用。",
-    "published_at": "2026-11-20 17:15:00",
-    "created_at": "2026-11-21 07:17:01",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/20/news061.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "a56cc1b6fa50",
-    "title": "AnthropicがNasdaq上場、IPO調達額は史上最大の813億ドル 初値は公開価格を34％上回る",
-    "published_date": "2026-11-20",
-    "importance_score": 3,
-    "category": "ビジネス",
-    "summary": "AI企業AnthropicがNASDAQに上場（ANT）。公開価格から初値が大幅上昇し、IPO調達額は史上最大級に。経営は安全性重視の姿勢を改めて表明した。",
-    "reason": "AI企業の大型上場は資金調達面と市場構造に影響するためビジネス面で注目に値する。",
-    "published_at": "2026-11-20 06:38:41",
-    "created_at": "2026-11-21 07:17:01",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/20/2000003354/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": true
-  },
-  {
     "id": "e0de00fd3b08",
     "title": "Google、宇宙AIデータセンター構想「Project Suncatcher」でベゾス氏のBlue Originと提携 2029年に衛星打ち上げへ",
     "published_date": "2026-11-20",
@@ -17747,35 +17690,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "3c6419a10126",
-    "title": "SlackやTeamsで情シス問い合わせを自動化 Salesforceの新AI「Paige」とは",
-    "published_date": "2026-11-20",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "Salesforceが実務対応済みのAIエージェント群を国内提供へ。PaigeはSlackやTeams上で情シスへの問い合わせ対応を自動化し、カスタマイズ不要で導入可能とする。",
-    "reason": "情シス業務の自動化は現場負荷削減と運用効率化に直結するため、企業ITの導入検討に有益。",
-    "published_at": "2026-11-20 07:00:00",
-    "created_at": "2026-11-21 07:17:01",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://kn.itmedia.co.jp/kn/article/2611/20/2000003331/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "a422dd983c04",
     "title": "テスト環境に本番データを置く危うさ 楽天証券、最大約1125万口座の情報漏えいを報告 どうすれば防げたのか？",
     "published_date": "2026-11-20",
@@ -17830,36 +17744,6 @@
     "urgency_score": 0,
     "utility_score": 1,
     "has_itmedia_article": true
-  },
-  {
-    "id": "81c7859cb3e0",
-    "title": "マイクロソフト、クラウドやオンプレミスのデータベースを一元管理する「Database Hub」正式リリース。AIエージェントによる運用監視の自動化も",
-    "published_date": "2026-11-20",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "MicrosoftがAzureやオンプレ、他社クラウドのデータベースを自動検出・一覧化し、AIで運用監視や推奨対策を行う「Database Hub」を正式リリース。",
-    "reason": "DB管理の自動化は運用負荷削減とセキュリティ管理に直結するため、情シス/DBAに有用な発表。",
-    "published_at": "2026-11-20 00:19:21",
-    "created_at": "2026-11-21 07:17:01",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/database_hubai.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
   },
   {
     "id": "292e5b324dc3",
@@ -23815,6 +23699,90 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "2d3f9cf97772",
+    "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+    "published_date": "2026-12-20",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "Anthropicは次期Claude Opusで、事前学習に関する研究や公開モデルの研究開発能力を制限する方針を発表。安全性を理由とする一方、競争阻害や開発の集中化を懸念する声も出ている。",
+    "reason": "AIの安全対策と研究公開、競争環境のバランスに関わる企業戦略上の動き。",
+    "published_at": "2026-12-20 07:32:15",
+    "created_at": "2026-12-21 04:25:24",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "fc3c4c4c90da",
+    "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "published_date": "2026-12-20",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "Google DeepMindでAIの内部動作解明チームを率いた研究責任者が退社し、安全性研究がAIの高度化に追い付いていないと警告。業界全体に開発ペースの減速を求めた。",
+    "reason": "主要AI企業の安全性研究を担った人物の警告として、開発リスクを考える材料になる。",
+    "published_at": "2026-12-20 08:17:45",
+    "created_at": "2026-12-21 04:25:24",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "085cffb938c5",
+    "title": "ドンキの電子マネー「majica」で顧客情報約75万件漏えい",
+    "published_date": "2026-12-20",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "majicaのサーバーへの不正アクセスにより、会員情報や問い合わせ記録、取引先情報の一部が漏えい。対象は約75万件に上る。",
+    "reason": "大規模な顧客情報漏えいで、利用者や企業の情報管理に関わる重要な事案。",
+    "published_at": "2026-12-20 18:53:23",
+    "created_at": "2026-12-21 04:25:24",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2166345.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 1,
     "has_itmedia_article": false
   }
 ]
