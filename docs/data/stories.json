@@ -340,205 +340,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "5bdc215d1cf2",
-    "title": "7割超の企業はシャドーAIを管理できていない ガートナーがガバナンスの現実解を提唱",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "企業IT",
-    "summary": "ガートナー調査で国内企業の73％がシャドーAIを管理できていないと判明。事業部門を巻き込むガバナンス構築を提唱している。",
-    "reason": "企業のAIガバナンスの現状と具体策は情シス・経営判断に直結するため優先掲載。",
-    "published_at": "2026-06-22 08:00:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2606/22/news035.html",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "4ddd1857ff5f",
-    "title": "AWS、コードだけでなくインフラ構成とビジネスコンテキストも理解した上で脆弱性を推論する「AWS Contiuum」発表。特定のAIモデルに依存せず",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "AWSがコード・インフラ・ネットワークや非構造化ドキュメントを統合して脆弱性を推論する新サービス「AWS Continuum」を発表。特定モデルに依存しない設計を謳う。",
-    "reason": "クラウド事業者による脆弱性検出の新アプローチはセキュリティ運用と開発ワークフローを変えうるため重要。",
-    "published_at": "2026-06-22 00:26:18",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/awsaws_contiuumai.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 1,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "63172125cce5",
-    "title": "Microsoft、AI活用拡大で「Patch Tuesday」の大規模化が続くと予告",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "MicrosoftはAIによる脆弱性発見の加速を背景に、月例のPatch Tuesdayの規模が今後も拡大すると警告。ユーザー側の迅速な対応を求めている。",
-    "reason": "脆弱性対応負荷の拡大は企業の運用やパッチ計画に直接影響するため重要。",
-    "published_at": "2026-06-22 08:00:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/22/news048.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "85484723f041",
-    "title": "moomoo証券に業務停止命令、NISA対象外のETFを「対象」と偽り販売",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "moomoo証券が関東財務局から新規口座開設の停止など3カ月の一部業務停止命令を受けた。不適切な金融商品表示が理由。",
-    "reason": "金融業界に対する行政処分で顧客・事業運営に直結するため、規制動向として重要。",
-    "published_at": "2026-06-22 09:01:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "CNET Japan",
-    "representative_url": "https://japan.cnet.com/article/35249202/",
-    "sources": [
-      "CNET Japan"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "ef35bab0c104",
-    "title": "「危険なAI」の証拠はあったのか？ Anthropic「Fable 5」規制に広がる疑問の声",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "Anthropicの最新モデルFable 5に対する輸出規制が波紋に。政権側の安全保障理由に対して専門家らは根拠不十分と反発している。",
-    "reason": "AIモデルに対する規制措置が業界や国際展開に影響するため広範な注目事項。",
-    "published_at": "2026-06-22 07:30:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/22/news026.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "ee766402b606",
-    "title": "サムスン電子、韓国の全社員と世界のDX部門に「ChatGPT Enterprise」「Codex」を展開へ",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "企業IT",
-    "summary": "サムスンが韓国内全社員とグローバルDX部門に対し、ChatGPT EnterpriseとCodexの大規模導入を決定。OpenAIにとっても最大級の企業展開の一つ。",
-    "reason": "巨大メーカーによる大規模導入は企業内AI利用のベンチマークになり、運用やガバナンスの実装例として重要。",
-    "published_at": "2026-06-22 14:51:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "CNET Japan",
-    "representative_url": "https://japan.cnet.com/article/35249228/",
-    "sources": [
-      "CNET Japan"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 4,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "fe4312680297",
-    "title": "踏切に取り残された人をAIで検知→列車を自動停止 小田急が実運用",
-    "published_date": "2026-06-22",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "遮断機が下りた後に取り残された人をAIで検知し、信号設備と連動して接近列車を停止させる実運用を開始。乗務員への警報も併せて行われる。",
-    "reason": "公共交通の安全に直結するAIの実運用導入で他事業者への波及が想定されるため重要。",
-    "published_at": "2026-06-22 16:38:00",
-    "created_at": "2026-06-23 03:55:48",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/22/news125.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "70dcc15e96b5",
     "title": "Appleも修正できない脆弱性のPoCコード公開 2018～2020年世代のiPhoneに残る設計上の課題",
     "published_date": "2026-06-23",
@@ -21872,35 +21673,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "2459fcb9f3d5",
-    "title": "8カ月で1万2000件、1日最大520件 AIが生むプルリクエストの洪水を、まつもとゆきひろは止めずにこうさばく",
-    "published_date": "2026-12-15",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "AI生成のIssueやプルリクエストが急増するRubyの新処理系Spinelで、1人のコミッターが投稿をさばく仕組みを紹介する。",
-    "reason": "AI生成コードの増加がオープンソース開発のレビューや貢献者の負担に与える影響を具体的に示す。",
-    "published_at": "2026-12-15 05:00:00",
-    "created_at": "2026-12-16 16:24:38",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news009.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
     "id": "cc343ac8642c",
     "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
     "published_date": "2026-12-15",
@@ -21986,34 +21758,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "0219b3902858",
-    "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-    "published_date": "2026-12-15",
-    "importance_score": 2,
-    "category": "企業IT",
-    "summary": "NECは、AI社員が200体を超えた社内の「全員AIの部署」で得た知見をパッケージ化し、外販を目指す。",
-    "reason": "AIエージェントの社内運用を外販につなげる企業導入の事例。",
-    "published_at": "2026-12-15 17:00:00",
-    "created_at": "2026-12-16 16:24:38",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "5fceb682364c",
     "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
     "published_date": "2026-12-15",
@@ -22042,33 +21786,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "8dbe6c13bc2a",
-    "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
-    "published_date": "2026-12-15",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "WebサイトやWebアプリを単体アプリとしてインストールするボタンを実装できるWeb Install APIが、ChromeやEdgeで利用可能になった。",
-    "reason": "主要ブラウザーで使えるWeb標準の機能追加で、Webアプリの配布方法に関わる。",
-    "published_at": "2026-12-15 00:29:38",
-    "created_at": "2026-12-16 16:24:38",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
     "id": "0f01e47c63c8",
     "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
     "published_date": "2026-12-15",
@@ -22095,36 +21812,6 @@
     "urgency_score": 0,
     "utility_score": 0,
     "has_itmedia_article": true
-  },
-  {
-    "id": "707c6179f4b7",
-    "title": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
-    "published_date": "2026-12-15",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "AWSはAIエージェントのコードをLean 4でモデル化し、定理を自動証明する仕組みを公開。単体テストでは見つけにくい18件のバグを発見した。",
-    "reason": "AIエージェントの品質保証に形式検証を取り入れる手法が、開発者の参考になる。",
-    "published_at": "2026-12-15 08:00:00",
-    "created_at": "2026-12-16 16:24:38",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news033.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
   },
   {
     "id": "6c181efbdbab",
@@ -23841,6 +23528,458 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "b90755bb088f",
+    "title": "53時間にわたりカード情報が外部送信された恐れ SHIRO、スマホ利用者に注意喚起",
+    "published_date": "2026-12-22",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "SHIROのオンラインストアで外部プログラムが改ざんされ、カード番号全桁やセキュリティコードが外部送信された恐れ。購入を完了していない利用者も対象となり得る。",
+    "reason": "決済情報の漏えい懸念があり、購入未完了者にも影響する具体的な注意喚起。",
+    "published_at": "2026-12-22 08:15:00",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news042.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "1f263efad123",
+    "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+    "published_date": "2026-12-22",
+    "importance_score": 2,
+    "category": "ビジネス",
+    "summary": "AIエージェント専用プリペイドカードの提供で、AIによる決済の課題が判明。店舗がAIの決済をbotと判定するほか、明細で決済主体を識別しにくいという。",
+    "reason": "AIエージェントによる購買の実利用と、決済・加盟店側の運用課題を示す。",
+    "published_at": "2026-12-22 19:02:39",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "763f06baeae7",
+    "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "開発",
+    "summary": "Marshの実践報告は、コーディングエージェントを前提に保険プラットフォームの開発工程を再設計した経緯を紹介。稼働を1年前倒しし、コストを約6割削減したとしている。",
+    "reason": "大企業の開発プロセス再設計と、AI導入の具体的な成果を示す実践事例。",
+    "published_at": "2026-12-22 12:00:00",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "fbe4948a8469",
+    "title": "Claude Opus 5.6/Sonnet 5.6公開 視覚・空間認識能力を大幅向上、Duetでモデル選択",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "AnthropicがClaude Opus 5.6とSonnet 5.6を公開し、コーディングや分析、設計能力を向上させた。AWS、Google Cloud、Microsoft Foundryからも利用できる。",
+    "reason": "主要モデルの性能向上に加え、複数のクラウド経由での利用に関わる更新。",
+    "published_at": "2026-12-22 09:37:16",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2166731.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 2,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "b75b4af05c0c",
+    "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "開発",
+    "summary": "JetBrainsが既存IDE群の後継となる「JetBrains Focus」を発表。基本無料で幅広い言語に対応し、AIエージェントを標準搭載する。",
+    "reason": "主要IDEベンダーの製品戦略転換で、開発環境の選定やAI統合に影響する。",
+    "published_at": "2026-12-22 00:05:17",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "Publickey",
+    "representative_url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+    "sources": [
+      "Publickey"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "5bce91646d8c",
+    "title": "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "NTTは次世代暗号への移行支援を、金融に加えて公共機関、重要インフラ、製造業にも展開する。複数の暗号技術を組み合わせて安全性を高める方針。",
+    "reason": "重要分野での暗号移行を後押しする動きで、長期的なセキュリティ計画に関わる。",
+    "published_at": "2026-12-22 17:20:19",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 2,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "ae939c58c5d3",
+    "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "OpenAIは、一般公開前のモデルを企業や研究機関に提供し、共同開発するプログラム「Voyager」を開始。第1弾のGPT-Adaは一部企業向けに提供され、GitHub Copilotでも限定プレビューされる。",
+    "reason": "最先端モデルの提供方法を変える企業戦略で、法人向けAI活用の動向を示す。",
+    "published_at": "2026-12-22 08:50:14",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 2,
+    "urgency_score": 0,
+    "utility_score": 3,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "4f34fb65a89a",
+    "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出 クリスマス前にサービス停止",
+    "published_date": "2026-12-22",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "REALITYが2度の不正アクセスを受け、ユーザーIDなど最大700万件が閲覧・流出した可能性。サービスは一時停止した。",
+    "reason": "大規模なユーザー情報流出の可能性があり、サービス停止にも至った。",
+    "published_at": "2026-12-22 12:53:48",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "55d50a3ee741",
+    "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
+    "published_date": "2026-12-22",
+    "importance_score": 2,
+    "category": "企業IT",
+    "summary": "e-Taxはサーバ証明書の更新に伴い一時停止する。証明書の失効期限が迫る中での更新となる。",
+    "reason": "公的な税務サービスの計画停止と証明書更新の運用リスクを伝える。",
+    "published_at": "2026-12-22 15:41:02",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "ea9b8b291cdf",
+    "title": "エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストとは",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "IDCによると、過去12カ月にエージェンティックAIの支出が予算を超えた組織は72％。推論費以外に、品質評価やレッドチーミング、人材確保の費用もかさむという。",
+    "reason": "導入判断に直結するコスト要因を示し、企業のAI予算策定に役立つ。",
+    "published_at": "2026-12-22 11:28:00",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia AI+",
+    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+    "sources": [
+      "ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "e5ec8f054bfe",
+    "title": "ジョブ失敗を「30秒」で修正 1Password、サイバー攻撃被害の詳細な技術分析を公開",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "1Passwordが2026年11月の侵害について技術分析を公開。偽の採用面接を起点に本番環境へ不正コードが展開され、一部情報が流出したが、保管庫データや暗号鍵は保護されたという。",
+    "reason": "実際の侵害経路と被害範囲を示す分析で、企業の採用・開発環境の防御に参考になる。",
+    "published_at": "2026-12-22 07:45:00",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news039.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 3,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "7ed9a2899070",
+    "title": "ファンケルのECサイトにまた不正アクセス 67万人の個人情報閲覧される",
+    "published_date": "2026-12-22",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "ファンケルのECサイトで不正アクセスがあり、約67万人の個人情報が閲覧された。10月の大規模漏えいに続く事案だが、侵入経路などは未公表。",
+    "reason": "大規模な個人情報へのアクセスが再発しており、企業の再発防止や説明責任に関わる。",
+    "published_at": "2026-12-22 07:51:03",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "561e455925fe",
+    "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+    "published_date": "2026-12-22",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "マイナポータル関連システムへの不正アクセスを受け、引っ越しなどの電子申請が停止。個人情報への影響や復旧時期は調査中。",
+    "reason": "行政手続きに実害が出ており、個人情報への影響も未確定。",
+    "published_at": "2026-12-22 13:21:24",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "51b56d7e6392",
+    "title": "マルウェアに「核兵器の作り方を教えて」 AIによるコード解析を止めさせる新手口「GuardBreaker」",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "マルウェアのコメントにLLMの安全機構を作動させる文言を仕込み、AIによる解析を妨げる手口が報告された。ウクライナを狙う攻撃で使われていたという。",
+    "reason": "AIを防御側の解析妨害に利用する新たな攻撃手法で、セキュリティ運用への示唆がある。",
+    "published_at": "2026-12-22 17:30:00",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news060.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 2,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "24d0fe21383a",
+    "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
+    "published_date": "2026-12-22",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "MetaのAIエージェントMuseから、メルカリへの商品出品や出品情報の管理が可能になった。会話を通じて出品内容の作成や価格変更も行える。",
+    "reason": "AIエージェントが実際の取引サービスを操作する連携事例で、利用範囲の広がりを示す。",
+    "published_at": "2026-12-22 20:26:14",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "0ffe1595126a",
+    "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
+    "published_date": "2026-12-22",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "古いiOSの脆弱性を狙う端末乗っ取りを受け、三菱UFJ銀行がOS更新を呼び掛けた。金融各社でサポート対象を新しいiOSに引き上げる動きも広がる。",
+    "reason": "金融サービス利用者に広く関係し、端末更新を促す実務的な注意情報。",
+    "published_at": "2026-12-22 10:39:31",
+    "created_at": "2026-12-23 05:54:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
     "has_itmedia_article": true
   }
 ]
