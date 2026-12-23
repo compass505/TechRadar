@@ -3,30 +3,19 @@
   "surfaces": {
     "top_yesterday": [
       "627c03c01dcd",
-      "c050fd303768",
-      "ac2422c64475",
-      "70dcc15e96b5",
-      "43ec872be3d2"
+      "70dcc15e96b5"
     ],
     "recent_important": [
       "70dcc15e96b5",
-      "627c03c01dcd",
-      "c050fd303768",
-      "ac2422c64475",
-      "43ec872be3d2"
+      "627c03c01dcd"
     ],
-    "yesterday_ai": [
-      "43ec872be3d2"
-    ],
+    "yesterday_ai": [],
     "yesterday_enterprise_it": [
       "70dcc15e96b5",
-      "627c03c01dcd",
-      "c050fd303768",
-      "43ec872be3d2"
+      "627c03c01dcd"
     ],
     "yesterday_development": [
-      "70dcc15e96b5",
-      "ac2422c64475"
+      "70dcc15e96b5"
     ]
   }
 }

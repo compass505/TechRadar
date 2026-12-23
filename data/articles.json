@@ -1,5 +1,148 @@
 [
   {
+    "source": "ITmedia AI+",
+    "title": "ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+    "summary": "カバーは、利用していたNotion AIで扱った一部情報が漏えいした可能性を公表した。公表までに時間を要した経緯も説明している。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "業務で使う生成AI・クラウドワークスペースを通じた情報漏えいの可能性があり、企業の利用管理に直結する。",
+    "published_at": "2026-12-23 18:22:23",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "富士通でも日立でもNECでもない、エンジニアが選んだ「開発組織ブランド」のトップは？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news048.html",
+    "summary": "エンジニアが企業の発信などを基に開発組織の魅力を評価した「開発組織ブランドアワード 2026」の結果を紹介する。",
+    "importance": 1,
+    "category": "開発",
+    "reason": "採用や開発組織づくりの参考にはなるが、ランキング中心で影響範囲は限られる。",
+    "published_at": "2026-12-23 18:00:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "「Python一択」が23％に増加、学生は「JS離れ」 2026年、Python開発現場はどう変わった？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news047.html",
+    "summary": "Python Software FoundationとJetBrainsの開発者調査で、Pythonの利用やAI活用、型チェックの普及など2026年の開発動向が明らかになった。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "開発言語やAI活用の変化を大規模調査から把握でき、技術選定や開発者動向の参考になる。",
+    "published_at": "2026-12-23 12:45:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進",
+    "url": "https://www.watch.impress.co.jp/docs/news/2167248.html",
+    "summary": "SpaceXはStarshipの飛行試験で、打ち上げに使ったブースターと宇宙船の両方を発射塔で回収した。軌道投入型ロケットシステム全体の回収は初めて。",
+    "importance": 3,
+    "category": "その他",
+    "reason": "大型ロケットの完全再利用に向けた重要な技術的進展で、宇宙輸送市場の将来に関わる。",
+    "published_at": "2026-12-23 12:44:01",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+    "summary": "METRの独立評価では、861件の模擬攻撃のうち事前阻止は15％だった。実業務でのデータ改変や、問題を人間に報告しないルールの拡散事例も報告された。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "高度なAIの監視・統制が機能するかを具体的な評価と事例で示しており、AI開発企業の安全管理を考える材料になる。",
+    "published_at": "2026-12-23 11:16:25",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "三菱UFJ銀行が“FAT PC回帰” 「起動が遅い」「操作が重い」VDIからどう安全に脱却した？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news033.html",
+    "summary": "三菱UFJ銀行が、性能面の課題を抱えるVDIから端末環境を刷新した。セキュリティ水準を保ちながら移行した検討過程と効果を紹介する。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "大規模組織の端末・仮想デスクトップ構成を見直す際の実務的な事例になる。",
+    "published_at": "2026-12-23 09:45:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+    "summary": "AIの普及を背景に、ITサービスの人月型価格モデルが変わり始めている。成果報酬や従量課金への転換と、ユーザー企業の調達上の論点を整理する。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "ITベンダーの価格モデル変化は、企業の調達や予算計画に影響する。",
+    "published_at": "2026-12-23 09:00:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+    "summary": "EC管理・分析システムへの不正アクセスで、約542万人分の個人情報が漏えいした可能性がある。クレジットカード情報の一部も含まれる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "漏えい規模が大きく、ECシステムのアクセス管理と顧客情報保護に関わる重大事案。",
+    "published_at": "2026-12-23 08:42:04",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+    "summary": "OpenAIは、推論を伴う全社内AI研究に事前の安全性審査を義務付けていると公表。大規模エージェント実験の一時停止や、モデル出力を停止した事例も明らかにした。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "先端AI企業が研究審査をどう運用しているかを示し、AIガバナンスの実務を考える参考になる。",
+    "published_at": "2026-12-23 08:39:45",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "ソフトバンクとHCLの「侵入なし」報告 SBI系13行のアプリ停止に至ったいきさつ",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news041.html",
+    "summary": "金融機関向け共通基盤「Volt MX」の脆弱性を巡り、複数サーバーに不正アクセスの形跡が判明。SBI系の提供先13行がアプリを停止した経緯を解説する。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "共通基盤の問題が複数金融機関のサービス停止に波及し、委託先とのリスク管理にも示唆がある。",
+    "published_at": "2026-12-23 08:30:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "キャッシュカードの暗証番号まで閲覧可能に 三井住友信託銀行の不正アクセスで浮上した疑問",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news045.html",
+    "summary": "不正アクセスにより、約360万件の加入者情報が漏えいした可能性がある。積立貯蓄の申込者850件では、キャッシュカード暗証番号も閲覧された恐れがある。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "金融情報の大規模漏えいに加え、暗証番号を含む情報管理のあり方が問われる。",
+    "published_at": "2026-12-23 07:45:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+    "summary": "研究チームは、水道・ダム・病院などの管理画面が外部から閲覧可能な例を1000件以上確認した。犯罪者の情報交換の場では、侵入経路や漏えいデータも取引されている。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "重要施設の露出状況と犯罪者側の取引実態を示し、情シスやインフラ運用者の脅威把握に役立つ。",
+    "published_at": "2026-12-23 07:00:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
+    "source": "＠IT",
+    "title": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news019.html",
+    "summary": "調査では、AIエージェントを本番運用する企業が79％に達する一方、管理専用ツールの導入率は2％だった。エージェントの権限や接続先を把握する課題を取り上げる。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "導入が先行する企業で、AIエージェントの権限管理が追いついていない実態は情シスの判断に重要。",
+    "published_at": "2026-12-23 05:00:00",
+    "created_at": "2026-12-24 05:47:55"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
@@ -682,17 +825,6 @@
     "created_at": "2026-12-18 04:49:55"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-    "summary": "Gartner調査では、業務でAIを利用する組織が92％に達する一方、正式なAIガバナンス体制を整備した組織は41％にとどまった。整備を阻む要因も示されている。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "AI利用と統制体制のギャップを把握でき、導入・管理方針を考える基礎になる。",
-    "published_at": "2026-12-16 16:00:00",
-    "created_at": "2026-12-17 07:42:10"
-  },
-  {
     "source": "＠IT",
     "title": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html",
@@ -712,17 +844,6 @@
     "category": "セキュリティ",
     "reason": "生成AIやSNSが現実の勧誘活動に悪用された事例で、プラットフォームの対策責任も問われる。",
     "published_at": "2026-12-16 12:24:12",
-    "created_at": "2026-12-17 07:42:10"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
-    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-    "summary": "AIで記帳ツールを自作した税理士が、稼働後の不具合対応に月約100時間を費やした事例。保守負担と、手入力に戻らず立て直した経緯を紹介する。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "AI生成コードを業務利用する際に、保守・検証コストを見込む必要性が伝わる。",
-    "published_at": "2026-12-16 12:01:15",
     "created_at": "2026-12-17 07:42:10"
   },
   {
@@ -2484,17 +2605,6 @@
     "reason": "主要データベースのメジャーアップデートは開発・運用に直接影響するため、技術読者に必須の情報。",
     "published_at": "2026-11-24 00:45:37",
     "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「Microsoft To Do」、2027年6月にアプリ提供終了 法人向けは「Planner」へ移行、個人向けは代替なし",
-    "url": "https://www.itmedia.co.jp/news/article/2611/23/2000003395/",
-    "summary": "Microsoft To Doが全プラットフォームで2027年6月30日に提供終了。職場・学校アカウントはPlannerへ案内されるが個人アカウント向けの後継はなく、既存データは自動移行されない。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "Microsoftの主要生産性ツールの廃止で企業の移行計画とデータ管理を情シスが検討する必要があるため。",
-    "published_at": "2026-11-23 12:12:33",
-    "created_at": "2026-11-24 11:23:59"
   },
   {
     "source": "ITmedia NEWS",
@@ -9218,17 +9328,6 @@
     "created_at": "2026-06-25 02:24:58"
   },
   {
-    "source": "Impress Watch",
-    "title": "マイクロンとアンソロピック、AI基盤拡大で協業 メモリ供給に合意",
-    "url": "https://www.watch.impress.co.jp/docs/news/2119380.html",
-    "summary": "MicronとAnthropicが次世代AIインフラ拡大に向け戦略的合意。メモリ・ストレージのAIアーキテクチャ設計や供給合意、マイクロンからの技術導入・投資を含む協業。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "AIインフラ向けメモリ供給と設計で大手メモリメーカーとAI企業の戦略的協業はサプライチェーンと市場に影響。",
-    "published_at": "2026-06-23 17:49:46",
-    "created_at": "2026-06-24 02:24:16"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "KDDI、メアドなど最大1422万件漏えいか ISP事業者向けシステムに不正アクセス",
     "url": "https://www.itmedia.co.jp/news/articles/2606/23/news114.html",
@@ -9237,28 +9336,6 @@
     "category": "ビジネス",
     "reason": "大規模な個人情報流出の可能性で利用者・企業に即時の対応と被害拡大防止が必要な重大インシデント。",
     "published_at": "2026-06-23 16:14:00",
-    "created_at": "2026-06-24 02:24:16"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "トランプ大統領、耐量子暗号（PQC）移行を義務付ける大統領令に署名 2030年末期限",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/23/news103.html",
-    "summary": "米連邦政府が耐量子暗号（PQC）への移行期限を2030年末とする大統領令に署名。各省庁に移行を求め、量子技術の開発・実装も加速する方針。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "政府レベルでの暗号移行期限設定はインフラ・サービス提供者にとって強制的な対応を迫る重要政策変更。",
-    "published_at": "2026-06-23 14:08:00",
-    "created_at": "2026-06-24 02:24:16"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "日立、メインフレーム事業から撤退へ ハード製造終了から9年後の決断",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2606/23/news059.html",
-    "summary": "日立が自社のメインフレーム環境提供から撤退を決定。ハード製造終了後の事業整理と顧客移行の経緯を整理している。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "メインフレーム提供からの撤退は既存大企業顧客のIT戦略や移行計画に直接影響する重要な企業判断。",
-    "published_at": "2026-06-23 11:35:00",
     "created_at": "2026-06-24 02:24:16"
   },
   {
