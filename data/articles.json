@@ -1,5 +1,93 @@
 [
   {
+    "source": "＠IT",
+    "title": "暗号が破られる日は想定より早い？ Microsoftが「耐量子暗号」への移行を加速",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
+    "summary": "Microsoftは、重要な製品・サービスの耐量子暗号への移行目標を2029年から2027年末に前倒しする。量子コンピュータの進化などを踏まえ、暗号移行の準備を急ぐ。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大手IT企業の移行期限前倒しは、長期利用システムを抱える企業の暗号資産棚卸しや移行計画に関わる。",
+    "published_at": "2026-12-24 12:45:00",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "競輪の基幹システムに不正アクセス、24日の全レース中止 「競輪公式投票CTC」会員情報流出か",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+    "summary": "競輪の基幹システムへの不正アクセスを受け、24日の全レースが中止された。競輪公式投票サービスの会員情報が流出した可能性があり、影響範囲を調査している。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "基幹システムの侵害が実際の開催停止に直結しており、業務継続と個人情報保護の両面で重要。",
+    "published_at": "2026-12-24 12:05:07",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+    "summary": "ドスパラへの不正アクセスで、727万人超の顧客情報が漏えいした可能性がある。氏名や住所、銀行口座情報、購入情報などが対象とされる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "漏えいの可能性がある情報の規模が大きく、利用者への注意喚起と企業の情報管理の両面で影響が大きい。",
+    "published_at": "2026-12-24 11:21:00",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+    "summary": "Cloudflareは、AIエージェントを使った攻撃に関するインシデント対応依頼が12月に入り急増したと報告。開発用サイトやエラー情報を足掛かりにする手口も紹介した。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "開発・検証環境が侵入口となる攻撃の実例は、企業の攻撃面管理や対応体制の見直しに役立つ。",
+    "published_at": "2026-12-24 09:23:21",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "＠IT",
+    "title": "「応用情報」が消えて情報処理技術者試験はどう変わる？ 2027年度からデータ・AI関連など新設で全8区分へ",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news029.html",
+    "summary": "IPAは2027年度から情報処理技術者試験の制度を刷新する。現行の応用情報や高度試験を再編し、データマネジメント試験などを含む全8区分とする。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "IT人材の学習・資格取得計画や、企業の人材育成方針に影響する制度変更。",
+    "published_at": "2026-12-24 08:00:00",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+    "summary": "外部のデータ分析サービスへの不正アクセスにより、KFCアプリ会員の情報が最大約1745万人分流出した可能性がある。アプリ注文などのサービスへの影響はないという。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大規模な顧客情報流出の可能性があり、外部委託先・クラウドサービスを含む管理体制が問われる。",
+    "published_at": "2026-12-24 07:43:19",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
+    "summary": "SpaceXは、ウクライナでのStarlink通信制限について、契約外のドローン軍事利用を防ぐ措置だったと説明した。米政府運用の通信システムが稼働すれば、暫定措置を解消する見通しだという。",
+    "importance": 3,
+    "category": "ビジネス",
+    "reason": "衛星通信の提供企業が紛争下の利用を制限した事例で、通信インフラの契約条件と事業者の影響力を示す。",
+    "published_at": "2026-12-24 07:18:36",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+    "summary": "日経平均構成225社の調査では、生成AIを本番運用する企業は149社だった一方、AIエージェントを本番運用する企業は18社にとどまった。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "大企業の導入状況を示す調査で、AIエージェント導入の実態や投資判断を考える材料になる。",
+    "published_at": "2026-12-24 07:00:00",
+    "created_at": "2026-12-25 05:44:35"
+  },
+  {
     "source": "ITmedia AI+",
     "title": "ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
@@ -2486,61 +2574,6 @@
     "created_at": "2026-11-25 08:58:32"
   },
   {
-    "source": "ITmedia AI+",
-    "title": "アンソロピックはなぜ、OpenAIを差し置いて「史上最大IPO」できたのか “事業展開のうまさ“を識者が語る",
-    "url": "https://www.itmedia.co.jp/business/articles/2611/24/news035.html",
-    "summary": "Anthropicの大型上場成功を受け、同社の事業戦略や市場での強みを識者が解説。資金調達・事業化の巧みさが取り上げられている。",
-    "importance": 3,
-    "category": "ビジネス",
-    "reason": "AI業界の資本市場動向と事業戦略を理解する上で示唆のある分析記事。",
-    "published_at": "2026-11-24 17:00:00",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "＠IT",
-    "title": "国産衛星コンステにも参画 NTTが「宇宙空間を光化」する狙いとは",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/24/news062.html",
-    "summary": "NTTが地上・衛星・月面を光通信で繋ぐ「Space AIOWN」を提唱。国産メガ衛星コンステレーション参画を含め、宇宙を含む単一ネットワーク化を狙う戦略を示した。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "衛星光通信によるネットワーク統合はクラウドと通信インフラの中長期戦略に影響するため注目に値する。",
-    "published_at": "2026-11-24 16:15:00",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "爆増するサイバー攻撃、魔の手はITだけでなく「OT」にも 元米軍のセキュリティ専門家が警鐘",
-    "url": "https://www.itmedia.co.jp/news/article/2611/24/2000003408/",
-    "summary": "工場や上下水道などのOT（制御システム）を狙う攻撃が増加。米DragosのCEOがAIを使った攻撃の実例を挙げ、ITからOTへ標的が移るリスクを警告した。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "OT侵害は物理インフラへの影響を伴い、情シス・経営にとって重要な警鐘となる。",
-    "published_at": "2026-11-24 15:06:51",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "パッチ適用前にLinuxシステムを一時保護する「Shirudo」 OpenAIとCiscoが開発",
-    "url": "https://www.watch.impress.co.jp/docs/news/2158698.html",
-    "summary": "OpenAIとCiscoがオープンソースのランタイム「Shirudo」を発表。パッチ展開前でもLinuxシステムを一時的に保護する仕組みを提供し、ソースはGitHub公開済み。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "パッチ適用のタイムラグ対策として実用的で、運用・インシデント対応に直結する技術リリース。",
-    "published_at": "2026-11-24 13:30:00",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "グーグル、AIモードとウォレット・ドライブの連携を拡大 支出や文書を踏まえ回答",
-    "url": "https://www.watch.impress.co.jp/docs/news/2158661.html",
-    "summary": "Googleの検索「AI Mode」が個人情報を踏まえた回答を生成するPersonal Intelligenceの連携先を拡大。Google WalletやGoogle ドライブ、Geminiアプリとの統合を順次実施する。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "個人データを用いるAI回答の拡大はプライバシー・企業利用双方で影響が大きく、監査・導入判断に関わる。",
-    "published_at": "2026-11-24 12:42:14",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "SpaceXをオレゴン州とバージニア州が提訴 Grokの性的画像生成で",
     "url": "https://www.itmedia.co.jp/news/article/2611/24/2000003399/",
@@ -2549,28 +2582,6 @@
     "category": "法規制",
     "reason": "州政府による法的措置はAIサービスの安全対策・規制議論に直接影響する重大案件。",
     "published_at": "2026-11-24 08:39:38",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "2028年までに「サービス中断」に見舞われるIT部門の共通点は？ Gartner予測",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/24/news023.html",
-    "summary": "GartnerはAI利用拡大に伴い、IT部門の約4割が2028年までに事業に不可欠なサービスの中断を経験すると予測。中断に陥りやすい共通点を分析している。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "AI導入が増える中での運用リスクを示す調査結果で、情シスや経営の意思決定に有用。",
-    "published_at": "2026-11-24 08:00:00",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "＠IT",
-    "title": "1年以内に他社も「もうGitは限界」 1日3万マージに激増のAnthropicが明かす「AIエージェント規模」開発インフラ構築の裏側",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/24/news020.html",
-    "summary": "AnthropicがモノレポをGitから独自のバージョン管理システム「Scion」に移行した経緯と設計思想を解説。大規模AI開発で既存ツールの限界に直面した事例を紹介する。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "大規模AI開発に伴う開発基盤の再設計は開発組織やツール選定に示唆を与えるため有益。",
-    "published_at": "2026-11-24 07:45:00",
     "created_at": "2026-11-25 08:58:32"
   },
   {
@@ -2593,17 +2604,6 @@
     "category": "半導体",
     "reason": "NVIDIAの経営トップ交代は半導体・AI業界に直結する重大な企業統治・市場インパクトを持つ。",
     "published_at": "2026-11-24 06:32:46",
-    "created_at": "2026-11-25 08:58:32"
-  },
-  {
-    "source": "Publickey",
-    "title": "PostgreSQL 19正式リリース。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能",
-    "url": "https://www.publickey1.jp/blog/26/postgresql_19repackio.html",
-    "summary": "PostgreSQL 19が正式リリース。ノンブロッキングREPACKやI/Oワーカーのオートスケール等、運用性と性能改善に直結する新機能が導入された。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "主要データベースのメジャーアップデートは開発・運用に直接影響するため、技術読者に必須の情報。",
-    "published_at": "2026-11-24 00:45:37",
     "created_at": "2026-11-25 08:58:32"
   },
   {
@@ -9284,28 +9284,6 @@
     "created_at": "2026-06-26 02:27:49"
   },
   {
-    "source": "Impress Watch",
-    "title": "OpenAI、LLMのための新チップ「ハラペーニョ」を自社開発 年内にGW級",
-    "url": "https://www.watch.impress.co.jp/docs/news/2119811.html",
-    "summary": "OpenAIがLLM向け推論プラットフォーム用の自社チップ「Jalapeño」を発表。Broadcomと共同で年内にギガワット級のデータセンター展開を開始予定。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "OpenAIによる自社AIアクセラレータの大規模導入計画はAIインフラの競争構造に直接影響するため",
-    "published_at": "2026-06-24 23:43:34",
-    "created_at": "2026-06-25 02:24:58"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "「Transformerの最大475倍」 富士通、GPUを効率的に使うLLMアーキテクチャ「PHOTON」開発",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/24/2000000125/",
-    "summary": "富士通が少ないGPUでLLMを動かせる新アーキテクチャ「PHOTON」を開発。Transformer比でGPU当たりスループットが最大475倍になるとする。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "GPU資源・コストに直結するアーキテクチャ改善はクラウド運用・データセンター戦略に重大な示唆を与えるため",
-    "published_at": "2026-06-24 19:54:58",
-    "created_at": "2026-06-25 02:24:58"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "NTTPC「WebARENA」ファイル転送サービスに不正アクセス 業務ファイル4400件超に漏えいの恐れ 再構築へ今後半年間停止",
     "url": "https://www.itmedia.co.jp/news/articles/2606/24/news068.html",
@@ -9314,17 +9292,6 @@
     "category": "セキュリティ",
     "reason": "大規模な顧客データ漏えいの恐れと長期サービス停止が確定しており、業務影響と緊急対応が必要なため",
     "published_at": "2026-06-24 09:49:00",
-    "created_at": "2026-06-25 02:24:58"
-  },
-  {
-    "source": "＠IT",
-    "title": "FortiBleedはなぜ止まらない？ Fortinetが示した“次に確認すべきこと”",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/24/news055.html",
-    "summary": "FortiGateに関連する認証情報流出疑惑「FortiBleed」について、Fortinetの見解と管理者が優先すべき対策を整理。パッチ適用後も残るリスクに言及。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "多数の機器に関わる認証情報流出疑惑で、組織側に即時の確認・対応を要求する業界インパクトがあるため",
-    "published_at": "2026-06-24 07:30:00",
     "created_at": "2026-06-25 02:24:58"
   },
   {
