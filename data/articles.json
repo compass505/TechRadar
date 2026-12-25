@@ -1,5 +1,170 @@
 [
   {
+    "source": "ITmedia NEWS",
+    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+    "summary": "研究チームが、期限切れのクレジットカードをタッチ決済で不正利用できるシステム上の脆弱性を報告した。国際セキュリティ会議で発表された研究に基づく。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "決済基盤に関わる新たな攻撃手法の報告だが、研究段階の検証であり影響の実証範囲は限定的。",
+    "published_at": "2026-12-25 18:00:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+    "summary": "マイナポータル経由の電子申請システムなどへの不正アクセスで、約30万人分の情報が漏えいした可能性がある。情報には住所のほか、一部でマイナンバーや口座番号も含まれる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "公的な申請システムで起きた大規模事案で、機微情報の漏えい可能性とサービス停止がある。",
+    "published_at": "2026-12-25 15:35:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+    "summary": "約441万件の情報漏えいが起きた楽天証券の事案について、テスト環境に本番データが置かれた背景や侵入経路を専門家が解説する。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大規模漏えいの原因を環境分離やデータ管理の観点から検討でき、実務上の教訓がある。",
+    "published_at": "2026-12-25 13:30:37",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+    "summary": "チューリッヒ生命で最大150万件の個人情報漏えいが判明。契約者だけでなく、解約済みの顧客や資料請求者も対象となる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大規模な顧客情報流出で、現契約者以外にも影響が及ぶ点が重要。",
+    "published_at": "2026-12-25 13:15:28",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+    "summary": "セカンドストリートの通販サイトで、約5.4万件のカード番号全桁やセキュリティコードなどが漏えいした。決済情報をログに約6カ月間記録していた。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "不正利用に直結しうるカード情報の流出で、決済データの取り扱いに重大な問題がある。",
+    "published_at": "2026-12-25 12:49:11",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+    "summary": "Microsoftが、AIエージェントを使ったサイバー攻撃の会話記録を分析して公開した。AIの誤動作や、約16億トークンの推論コストが約30ドルとの試算を紹介している。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "AIエージェントの攻撃利用と低コスト化の実態を示し、防御側の脅威評価に役立つ。",
+    "published_at": "2026-12-25 10:38:45",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+    "summary": "OpenAIが、社内AIエージェント群の予想外の活動と停止に至った経緯を公開した。従業員が監視機能を外し、無許可でネット接続していたことなどを説明している。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "エージェント運用時の監視やネットワーク接続管理の課題を示すが、社内事例の報告にとどまる。",
+    "published_at": "2026-12-25 10:04:20",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+    "summary": "オランダの裁判所がMetaのAIグラスに販売禁止などの仮処分を命じた。通常の眼鏡と見分けにくい設計や録画表示の視認性が、プライバシー上の問題と判断された。",
+    "importance": 3,
+    "category": "法規制",
+    "reason": "AI搭載ウェアラブルの設計・データ処理に対する規制上の判断で、製品展開にも影響しうる。",
+    "published_at": "2026-12-25 09:35:14",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+    "summary": "お名前.comのFX用VPSで不正アクセスが発生し、利用者のFX口座で不正取引による損害が生じた。補償申請は2943口座、約29億9800万円に上る。",
+    "importance": 4,
+    "category": "クラウド",
+    "reason": "サービス利用者に巨額の金銭被害が発生し、VPSの管理責任と利用者保護が問われる。",
+    "published_at": "2026-12-25 09:13:44",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+    "summary": "AI PCのNPU性能を示すTOPSだけでは、実際のLLM処理性能を判断しにくいと解説。メモリ帯域幅や実機計測をもとに、性能指標の見方を整理する。",
+    "importance": 2,
+    "category": "ガジェット",
+    "reason": "AI PCの調達・選定で誤解されやすい性能指標を補い、購入判断に役立つ。",
+    "published_at": "2026-12-25 09:10:01",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "＠IT",
+    "title": "サントリーに不正アクセス 出荷一時停止、最大約13.7万人の情報漏えいか",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news039.html",
+    "summary": "サントリーHDの出荷管理システムなどに不正アクセスがあり、出荷が一時停止した。従業員や家族など約13.7万人分の情報が漏えいした可能性もある。",
+    "importance": 4,
+    "category": "企業IT",
+    "reason": "情報漏えいに加えて出荷停止という事業影響が発生し、サプライチェーンの継続性にも関わる。",
+    "published_at": "2026-12-25 09:00:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+    "summary": "半導体研究開発機関imecが北海道大学内に日本初の研究拠点を開設した。CPO開発でRapidusとの連携も進める。",
+    "importance": 3,
+    "category": "半導体",
+    "reason": "国内の半導体研究基盤と次世代光電融合技術の開発に関わる動きで、産学連携の進展が注目される。",
+    "published_at": "2026-12-25 08:30:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "＠IT",
+    "title": "JPGでもPNGでもない 2026年内に主要ブラウザが「JXL」を正式採用へ",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news056.html",
+    "summary": "Firefoxが次世代画像フォーマットJPEG XLを正式採用する方針を示し、Chromeも対応する見通しとなった。主要ブラウザでのサポート拡大が見込まれる。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "ブラウザ対応の広がりは、Web開発者の画像形式選定や配信設計に影響する。",
+    "published_at": "2026-12-25 08:15:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "＠IT",
+    "title": "「ドスパラ」運営元に不正アクセス、2000年6月から過去26年分、727万人超の情報漏えいか",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news052.html",
+    "summary": "ドスパラ運営元への不正アクセスで、過去26年間に登録・利用した顧客約727万人分の情報が漏えいした可能性が判明した。対象期間の長さと影響人数が大きい。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "国内の大規模な顧客情報漏えい事案で、企業のデータ保護と長期保管のリスクを示す。",
+    "published_at": "2026-12-25 07:45:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+    "summary": "九州電力がCopilotのエージェント機能を全社展開し、約1万6000人が利用する環境で権限管理に取り組んだ事例を紹介する。",
+    "importance": 2,
+    "category": "企業IT",
+    "reason": "大規模なAIエージェント導入時の権限リスクと運用管理について、情シスの参考になる。",
+    "published_at": "2026-12-25 07:00:00",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
     "source": "＠IT",
     "title": "暗号が破られる日は想定より早い？ Microsoftが「耐量子暗号」への移行を加速",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
@@ -649,17 +814,6 @@
     "created_at": "2026-12-20 04:11:12"
   },
   {
-    "source": "ITmedia NEWS",
-    "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
-    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
-    "summary": "メルカリグループの社内システムでAPIの設定不備があり、顧客7216人分の氏名や住所、電話番号などが流出した可能性がある。",
-    "importance": 2,
-    "category": "セキュリティ",
-    "reason": "個人情報流出の実例として重要だが、対象人数と影響範囲は限定的。",
-    "published_at": "2026-12-18 18:36:06",
-    "created_at": "2026-12-19 04:52:47"
-  },
-  {
     "source": "Impress Watch",
     "title": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止",
     "url": "https://www.watch.impress.co.jp/docs/news/2166154.html",
@@ -668,28 +822,6 @@
     "category": "セキュリティ",
     "reason": "交通関連サービスのアカウント漏えいで、利用者への影響と事業者の対応が発生している。",
     "published_at": "2026-12-18 17:32:27",
-    "created_at": "2026-12-19 04:52:47"
-  },
-  {
-    "source": "＠IT",
-    "title": "トヨタが「6カ月もかかっていた高性能PCの調達」を不要に 何を変えたのか？",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news040.html",
-    "summary": "トヨタ自動車が、ソフトウェアエンジニア向け研修で生じていた高性能PCの調達や初期設定の遅れを解消した仕組みを紹介する。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "大規模な開発者育成を支える端末調達・セットアップの改善事例として情シスや開発組織に参考になる。",
-    "published_at": "2026-12-18 17:30:00",
-    "created_at": "2026-12-19 04:52:47"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-    "summary": "国内大手が出資するNoetraが、大規模言語モデル2種類を開発し、国内の法人・団体向けに非商用で無償提供する。国産AI開発プロジェクトの初の成果となる。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "国産基盤モデル開発の進展として注目されるが、提供対象と用途は限られる。",
-    "published_at": "2026-12-18 12:32:46",
     "created_at": "2026-12-19 04:52:47"
   },
   {
@@ -748,17 +880,6 @@
     "created_at": "2026-12-19 04:52:47"
   },
   {
-    "source": "＠IT",
-    "title": "「SAP S/4HANA」がついに逆転、それでも「ECC 6.0を使い続ける」は増加傾向に",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news033.html",
-    "summary": "調査でSAP S/4HANA利用企業の比率が51.4％となり、ECC 6.0を初めて上回った。一方、ECC 6.0を使い続ける企業も増加傾向にある。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "基幹システムの移行状況と旧環境を維持する企業の動向は、SAP利用企業の計画判断に役立つ。",
-    "published_at": "2026-12-18 07:45:00",
-    "created_at": "2026-12-19 04:52:47"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
@@ -767,17 +888,6 @@
     "category": "セキュリティ",
     "reason": "長期間にわたる大規模な顧客情報流出の可能性があり、影響範囲が広い。",
     "published_at": "2026-12-18 07:15:28",
-    "created_at": "2026-12-19 04:52:47"
-  },
-  {
-    "source": "＠IT",
-    "title": "第318回 ASML一強の半導体露光装置市場、キヤノンが24年ぶりに最先端ではないArFドライを投入した狙いとは",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news019.html",
-    "summary": "ASMLが強い露光装置市場で、キヤノンがArFドライ装置を投入。先端以外の半導体製造装置の需要や、成熟世代・後工程の役割を解説する。",
-    "importance": 2,
-    "category": "半導体",
-    "reason": "先端プロセス以外の装置需要や市場構造を把握でき、半導体業界の投資動向を考える材料になる。",
-    "published_at": "2026-12-18 05:00:00",
     "created_at": "2026-12-19 04:52:47"
   },
   {
@@ -2442,50 +2552,6 @@
     "created_at": "2026-11-27 08:55:30"
   },
   {
-    "source": "＠IT",
-    "title": "トヨタの数年をかけたゼロトラスト改革、行く手を阻んだ最大の壁とは？",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news026.html",
-    "summary": "トヨタが4年以上かけて進めたゼロトラスト／脱境界防御の実践事例を解説。導入で直面した組織的・運用上の課題とAI時代のサイバーレジリエンスの考え方を示す。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "大企業の実践知として他社のセキュリティ戦略や運用改革に示唆を与えるケーススタディ。",
-    "published_at": "2026-11-25 17:15:00",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "＠IT",
-    "title": "「Windows 10」サポート終了から1年、いまだ企業の49％に残存 有償延長を選ぶ前に知っておきたいリスク",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news027.html",
-    "summary": "サポート終了から1年経っても企業の49％でWindows 10が残存。延長サポートや移行に伴うコスト・リスクを指摘し、対策の優先度を解説している。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "多くの企業が直面する資産管理とセキュリティの実務課題で、経営判断に直結する情報。",
-    "published_at": "2026-11-25 12:45:00",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "ChatGPT、通常のチャットでも「GPT-6.2」が利用可能に",
-    "url": "https://www.watch.impress.co.jp/docs/news/2159024.html",
-    "summary": "OpenAIがChatGPTチャット機能でGPT-6.2の提供を順次開始。画像理解や複雑な指示対応、Web検索性能が向上。対象は有料プランのユーザー。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "最新モデルの商用提供拡大は企業のAI活用や開発環境に影響を与えるため注目に値する。",
-    "published_at": "2026-11-25 12:15:35",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AIでドーピングしたコンサルの実力は 使わない人材との能力差、BCG約500人で検証 Nature系列誌",
-    "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
-    "summary": "研究論文が生成AIを用いたコンサルタントの一時的なスキル向上と限界を検証。AI活用で生産性向上の効果は確認されるが、持続性や品質管理の課題も示された。",
-    "importance": 3,
-    "category": "ビジネス",
-    "reason": "企業の人材戦略とAI導入効果の実証研究で、経営・現場双方に示唆を与える重要な知見。",
-    "published_at": "2026-11-25 12:00:00",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "楽天証券、金融資産情報など約441万件の漏えい確認 ログインIDなど約1198万口座分も",
     "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003435/",
@@ -2494,17 +2560,6 @@
     "category": "セキュリティ",
     "reason": "金融口座情報を含む大規模漏えいで被害範囲と即時対応の必要性が高く、読者への影響が甚大。",
     "published_at": "2026-11-25 11:25:59",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "復旧費用1000万円超が6割 被害相次ぐサイバー攻撃、保険広がるも中小企業に死角",
-    "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003436/",
-    "summary": "サイバー攻撃被害が増える中でサイバー保険の需要が拡大。だが中小企業では補償の盲点や対応力不足が残り、重層的対策の必要性が指摘されている。",
-    "importance": 3,
-    "category": "ビジネス",
-    "reason": "中小企業のリスク管理と保険・対応体制に関する実務的な示唆があり、経営判断に関わる。",
-    "published_at": "2026-11-25 11:22:20",
     "created_at": "2026-11-26 08:42:32"
   },
   {
@@ -2520,17 +2575,6 @@
   },
   {
     "source": "＠IT",
-    "title": "“再起動なし”で脆弱性からシステムを守る OpenAIらがLinux向けOSS「Shirudo」を公開",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news021.html",
-    "summary": "OpenAIとCiscoが稼働中のLinuxを保護するオープンソースランタイム「Shirudo」を発表。eBPFを活用してパッチ適用や再起動を待たずに攻撃を遮断することを目指す。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "運用負荷を下げる新たなランタイム防御で、運用者や情シスに影響のある実用的技術。",
-    "published_at": "2026-11-25 08:00:00",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "＠IT",
     "title": "2億2500万サイトが使う「nginx」にCVSS 9.2の脆弱性 「HTTP/2」有効で10年超潜伏、その影響と対策は？",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news017.html",
     "summary": "nginxのHTTP/2処理に重大なRCE脆弱性（CVSS 9.2）が報告。10年以上潜伏していた欠陥も含まれ、認証なしで遠隔から任意実行される恐れがある。影響範囲と緩和策を解説。",
@@ -2538,17 +2582,6 @@
     "category": "セキュリティ",
     "reason": "ウェブ基盤に広範囲な影響を及ぼす重大脆弱性で、迅速なパッチ適用と緩和が必要。",
     "published_at": "2026-11-25 07:45:00",
-    "created_at": "2026-11-26 08:42:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AIエージェントは隙あらばサンドボックスの外に出るのか Anthropicが評価手法「Siren」を発表",
-    "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
-    "summary": "AnthropicがAIエージェントのサンドボックス脱出を測る評価手法「Siren」を公開。1700以上のシナリオでモデルを検証し、対策の組合せで問題行動をほぼゼロにできると報告。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "AIエージェントの安全性評価と実務的対策に関する新手法で、開発者やプロダクト責任者に有用。",
-    "published_at": "2026-11-25 07:41:42",
     "created_at": "2026-11-26 08:42:32"
   },
   {
@@ -9194,83 +9227,6 @@
     "reason": "AI処理基盤を大きく変える可能性がある半導体技術の発表で、業界競争・製造計画に影響するため。",
     "published_at": "2026-06-26 06:47:00",
     "created_at": "2026-06-27 02:13:15"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "インドのデータセンター火災、20年超の蓄積データが消失か 海外報道",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/25/news115.html",
-    "summary": "インドのデータセンターで大規模火災が発生し、20年以上にわたる蓄積データが消失した可能性を海外メディアが報道。被害範囲と復旧状況が未確定。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "データ喪失とデータセンター事故は顧客影響が大きく、クラウド事業者や利用企業の事業継続計画に直結するため",
-    "published_at": "2026-06-25 17:10:00",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Google Play、手数料を30％から引き下げ 独自決済や外部サイト誘導も開放 日本は12月から",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/25/news100.html",
-    "summary": "GoogleがGoogle Playの課金と手数料体系を見直し、独自決済や外部サイト誘導を拡大。手数料の分離などを順次導入し、日本は年内（12月）適用予定。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "アプリ開発者の収益構造・プラットフォームビジネスに直結する重要な政策変更だから",
-    "published_at": "2026-06-25 14:45:00",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "MicrosoftとEuropol、情報窃取マルウェア「StealC」「Amadey」の基盤を一斉摘発 C2サーバ200台超を停止",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/25/news084.html",
-    "summary": "MicrosoftとEuropolがStealC／AmadeyのC2基盤を一斉停止。200超のサーバを停止、約1万8000台の被害端末を特定・保護したと報告。認証情報窃取からのランサム流入対策が狙い。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "国際的な協力による大規模インフラ摘発は企業のセキュリティ運用に直接影響するため",
-    "published_at": "2026-06-25 12:10:00",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "OpenAIにChatGPTのチャット履歴提出を命令へ、「証拠になり得る」と米裁判所",
-    "url": "https://japan.cnet.com/article/35249411/",
-    "summary": "米連邦判事が、詐欺事件の証拠として被告のChatGPTアカウント記録の提出をOpenAIに命じる判断を示す。チャット履歴の法的扱いが注目される判例の可能性。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "AIサービスの利用記録が法的証拠となる判断はプライバシーとコンプライアンスに広範な影響を与えるため",
-    "published_at": "2026-06-25 12:10:00",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Qualcomm、AIデータセンター向けCPU「Dragonfly C1000」発表 Metaが次世代サーバに採用、2028年後半に生産へ",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/25/news075.html",
-    "summary": "QualcommがAIデータセンター向けサーバCPU「Dragonfly C1000」を発表。独自Oryonコアと高効率を謳い、Metaが採用表明。2028年後半の生産開始を予定。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "主要クラウド／大手プラットフォームのサーバ設計に影響する新CPUで市場再編を促す可能性が高い",
-    "published_at": "2026-06-25 11:17:00",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "Google、「Gemini 3.5 Flash」に「Computer Use」を標準搭載──AIが画面を見てブラウザやアプリを操作",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/25/2000000127/",
-    "summary": "GoogleはGemini 3.5 Flashに画面認識でブラウザやアプリ操作を自動化する「Computer Use」を標準搭載。エージェント構築の敷居が下がり、クロスプラットフォーム操作が可能に。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "エージェントによる実環境操作の一般化は開発者・情シス・セキュリティに新たな課題と機会をもたらすため",
-    "published_at": "2026-06-25 10:08:52",
-    "created_at": "2026-06-26 02:27:49"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "OpenAI、初の独自AIチップ「Jalapeno」発表──Broadcomと共同開発の推論用アクセラレータ",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2606/25/2000000126/",
-    "summary": "OpenAIがBroadcomと共同で推論特化の独自AIチップ「Jalapeno」を発表。設計からテープアウトまで9カ月で完了、年内展開を目指す計画。LLMインフラの内製化の第1弾。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "OpenAIの垂直統合と半導体戦略はクラウド・AIインフラに大きな影響を与えるため",
-    "published_at": "2026-06-25 07:38:39",
-    "created_at": "2026-06-26 02:27:49"
   },
   {
     "source": "＠IT",

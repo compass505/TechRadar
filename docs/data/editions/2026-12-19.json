@@ -24,24 +24,18 @@
       "eccc81f32e9d",
       "5a25d49a69a7"
     ],
-    "yesterday_ai": [
-      "128d875782bc"
-    ],
+    "yesterday_ai": [],
     "yesterday_enterprise_it": [
       "00be2719a860",
       "e85fa2b62825",
       "45123f8a0dfa",
       "a85041c83fa7",
       "0cc3fa6d059b",
-      "f4e0ee6fe16c",
-      "8f5984569678"
+      "f4e0ee6fe16c"
     ],
     "yesterday_development": [
       "e85fa2b62825",
-      "a85041c83fa7",
-      "a78f2e9a16df",
-      "fdc2a97182b5",
-      "128d875782bc"
+      "a85041c83fa7"
     ]
   }
 }

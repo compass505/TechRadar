@@ -4,9 +4,6 @@
     "top_yesterday": [
       "032467f5fd90",
       "37cbc3024a5b",
-      "25936595f96e",
-      "befe1d974cd8",
-      "d6737673e453",
       "5966dfbfdba3"
     ],
     "recent_important": [
@@ -21,22 +18,11 @@
       "f2217bddf3be",
       "9df5b52c2a89"
     ],
-    "yesterday_ai": [
-      "ee259b936618",
-      "befe1d974cd8",
-      "d6737673e453",
-      "ed59d4a5186c",
-      "ca8fb867bfcc"
-    ],
+    "yesterday_ai": [],
     "yesterday_enterprise_it": [
       "032467f5fd90",
       "5966dfbfdba3",
-      "37cbc3024a5b",
-      "ee259b936618",
-      "3b2fa0175369",
-      "25936595f96e",
-      "befe1d974cd8",
-      "ca8fb867bfcc"
+      "37cbc3024a5b"
     ],
     "yesterday_development": []
   }
