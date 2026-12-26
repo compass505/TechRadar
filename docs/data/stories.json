@@ -452,116 +452,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "98f1fcc5fb7a",
-    "title": "IBM、世界初の「1nm未満」チップ技術を発表――3D構造「ナノスタック」でAIの処理を高速化",
-    "published_date": "2026-06-26",
-    "importance_score": 4,
-    "category": "半導体",
-    "summary": "IBMがsub-1nm（1ナノ未満）の3Dトランジスタ構造「nanostack」を発表。2nm比で性能最大50％向上、電力効率70％改善を謳い、5年以内の量産を目指す。",
-    "reason": "AI処理基盤を大きく変える可能性がある半導体技術の発表で、業界競争・製造計画に影響するため。",
-    "published_at": "2026-06-26 06:47:00",
-    "created_at": "2026-06-27 02:13:15",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/26/news059.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "ec80de71035b",
-    "title": "「漏えい確認なし」でもサーバ廃止へ NTTPCが下した異例の判断、その背景は",
-    "published_date": "2026-06-26",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "NTTPCのWebARENAサービスで不正アクセスの痕跡が確認され、一部サーバを廃止して顧客移行を決定。情報漏えいの有無に関わらず踏み込んだ対応を実施した。",
-    "reason": "事業者が漏えい確認前にサーバ廃止を決断した点は運用・インシデント対応の新基準につながり得るため重要。",
-    "published_at": "2026-06-26 07:30:00",
-    "created_at": "2026-06-27 02:13:15",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/25/news134.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "26b8fd92605c",
-    "title": "欧州委、AWSやAzureをデジタル規制対象に DMAをクラウド適用",
-    "published_date": "2026-06-26",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "欧州委がAWSとMicrosoft AzureをDMAのゲートキーパー指定対象とする暫定見解を通知。クラウド事業への規制適用を示唆している。",
-    "reason": "欧州で主要クラウド事業者に対するデジタル規制適用の動きは、クラウド事業者と顧客双方に広範な影響を与えるため。",
-    "published_at": "2026-06-26 11:17:14",
-    "created_at": "2026-06-27 02:13:15",
-    "representative_source": "Impress Watch",
-    "representative_url": "https://www.watch.impress.co.jp/docs/news/2120254.html",
-    "sources": [
-      "Impress Watch"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "cloud",
-      "development"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 3,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "517585cb5cee",
-    "title": "防衛省は“認知戦”にどう挑む ウクライナ脅かすAIフェイク、偽アカウントへの対応は 分析資料を公開",
-    "published_date": "2026-06-26",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "防衛省が認知戦対策としてAI活用や情報関連機能の強化、戦略的発信強化などを盛り込んだ資料を公開した。",
-    "reason": "国家安全と情報戦に関するAI対策は政策・法制度、民間の情報対策にも波及するため優先度が高い。",
-    "published_at": "2026-06-26 13:35:00",
-    "created_at": "2026-06-27 02:13:15",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/26/news091.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "5ba9c200484b",
     "title": "AIモデル「ミュトス」、米国の一部組織に再提供へ 米政府が許可",
     "published_date": "2026-06-27",
@@ -17464,35 +17354,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "bedec19bc382",
-    "title": "1Password、一部顧客の氏名やメールアドレスが流出 保管庫内のデータに「影響なし」",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "1Passwordを提供するAgileBitsが従業員のGitHubアカウント悪用による不正アクセスを公表。一部顧客の氏名やメールが流出したが、Vault内のパスワードや暗号鍵には影響ないと説明。",
-    "reason": "パスワード管理サービスでの流出はフィッシング等二次被害のリスクが高く、企業・ユーザー双方で警戒すべき事案。",
-    "published_at": "2026-11-26 07:01:52",
-    "created_at": "2026-11-27 08:55:30",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/26/2000003466/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "3551a1f83817",
     "title": "Character.AIのチャット履歴競売に41州とワシントンD.C.が異議 未成年者の約210万アカウント分も対象",
     "published_date": "2026-11-26",
@@ -17517,120 +17378,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "145bf5562307",
-    "title": "GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "研究チームがGitHub上のコードやドキュメントに埋め込まれたAI向けの隠しテキストを分析。小型AIエージェントを誘導・操作する目的の手法や攻撃者像を報告している。",
-    "reason": "開発リポジトリ経由でAIを悪用する新たな攻撃ベクトルで、開発者・セキュリティ担当が対策を検討すべき研究成果。",
-    "published_at": "2026-11-26 12:00:00",
-    "created_at": "2026-11-27 08:55:30",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 1,
-    "utility_score": 2,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "4e2f8b2d1a1c",
-    "title": "KDDI、Xのデータ利用で包括契約 通信品質向上や法人向けサービスに活用へ",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "KDDIとXがデータ連携の包括契約を締結。XのリアルタイムデータとKDDIの人流・属性データを組み合わせて分析し、通信品質や法人向けサービスに活用する方針だと説明。",
-    "reason": "通信事業者と大規模SNSのデータ連携は企業向けサービスやマーケティングに影響し、データ利活用方針の参考になる。",
-    "published_at": "2026-11-26 14:11:44",
-    "created_at": "2026-11-27 08:55:30",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/26/2000003480/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "adf69af5f76c",
-    "title": "M&A検討資料など最大数千社分漏えいか ミロク情報子会社に不正アクセス 役職員の認証情報取得される",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "ミロク情報サービスの子会社でファイアウォール設定改ざんや役職員の認証情報取得を伴う不正アクセスが確認され、M&A検討資料など多数の企業データが漏えいした可能性があると発表した。",
-    "reason": "委託先経由での機密ビジネスデータ流出はサプライチェーンリスクとして多くの企業が参考にすべき事案。",
-    "published_at": "2026-11-26 08:35:38",
-    "created_at": "2026-11-27 08:55:30",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/26/2000003467/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "3840429a7cca",
-    "title": "MCPに新機能「Skills over MCP」登場 ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "AI",
-    "summary": "AIエージェントと外部ツール接続の業界標準MCPに、スキル提供を行う「Skills over MCP」がβ追加。エージェントの行動やユーザー指示をスキルとして配布・共有できる仕組みを目指す。",
-    "reason": "AIエージェント連携の標準プロトコルに機能追加は開発者やSIerに影響。エコシステム形成に資する技術動向として重要。",
-    "published_at": "2026-11-27 13:33:51",
-    "created_at": "2026-11-28 08:35:54",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/27/2000003513/",
-    "sources": [
-      "ITmedia NEWS",
-      "Publickey"
-    ],
-    "source_count": 2,
-    "article_count": 2,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
     "has_itmedia_article": true
   },
   {
@@ -17719,34 +17466,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "10f09fca0f0e",
-    "title": "管理職の約7割が黙認するシャドーAIの現実 「相談すると禁止されそう」「承認が遅い」",
-    "published_date": "2026-11-26",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "現場で非公式なAIツール利用（シャドーAI）がまん延し、管理職の約7割が黙認している実態を調査。承認遅延や業務スピード重視が背景で、IT統制の課題が浮き彫りに。",
-    "reason": "企業のAIガバナンス構築が急務であり、情シス・経営層の意思決定に役立つ実務知見を示す。",
-    "published_at": "2026-11-26 07:00:00",
-    "created_at": "2026-11-27 08:55:30",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://kn.itmedia.co.jp/kn/article/2611/26/2000003428/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "2365c0a38e51",
     "title": "脆弱性の発見数、1年で2倍超 Microsoft製品も月100件から1000件超に……AIで一変",
     "published_date": "2026-11-26",
@@ -17830,6 +17549,33 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "18584d59814d",
+    "title": "MCPに新機能「Skills over MCP」登場 ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+    "published_date": "2026-11-27",
+    "importance_score": 3,
+    "category": "AI",
+    "summary": "AIエージェントと外部ツール接続の業界標準MCPに、スキル提供を行う「Skills over MCP」がβ追加。エージェントの行動やユーザー指示をスキルとして配布・共有できる仕組みを目指す。",
+    "reason": "AIエージェント連携の標準プロトコルに機能追加は開発者やSIerに影響。エコシステム形成に資する技術動向として重要。",
+    "published_at": "2026-11-27 13:33:51",
+    "created_at": "2026-11-28 08:35:54",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2611/27/2000003513/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
     "has_itmedia_article": true
   },
   {
@@ -21902,35 +21648,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "dc9226e2d2cf",
-    "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
-    "published_date": "2026-12-19",
-    "importance_score": 2,
-    "category": "セキュリティ",
-    "summary": "偽の採用面接を装う攻撃を起点に、GitHubトークンが悪用され顧客情報が流出。暗号化された保管庫やパスワードへの影響はない。",
-    "reason": "認証情報を狙う巧妙な攻撃手法は参考になるが、流出範囲と影響は限定的。",
-    "published_at": "2026-12-19 18:56:09",
-    "created_at": "2026-12-20 04:11:12",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 1,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "9545392cb9ae",
     "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
     "published_date": "2026-12-19",
@@ -22069,34 +21786,6 @@
     "urgency_score": 0,
     "utility_score": 0,
     "has_itmedia_article": true
-  },
-  {
-    "id": "cf37ae4140c0",
-    "title": "ファミマの「ネットワークプリント」に不正アクセス サムネ36万件漏えい",
-    "published_date": "2026-12-19",
-    "importance_score": 2,
-    "category": "セキュリティ",
-    "summary": "ファミマのネットワークプリントで不正アクセスが発生し、アップロードされた印刷情報のサムネイル約36万件が漏えいした可能性がある。",
-    "reason": "利用者がアップロードした情報に関わる漏えいで、サービスのデータ保護状況を確認する価値がある。",
-    "published_at": "2026-12-19 07:30:00",
-    "created_at": "2026-12-20 04:11:12",
-    "representative_source": "Impress Watch",
-    "representative_url": "https://www.watch.impress.co.jp/docs/news/2166253.html",
-    "sources": [
-      "Impress Watch"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
   },
   {
     "id": "2d3f9cf97772",
@@ -23982,6 +23671,91 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "109bfc88fc1f",
+    "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進 次世代マイナカードは計画通りに",
+    "published_date": "2026-12-26",
+    "importance_score": 3,
+    "category": "法規制",
+    "summary": "デジタル庁がPQC移行を検討するタスクフォースを設置した。政府情報システムやガバメントクラウド、マイナンバーカードを対象に、次世代暗号への移行を推進する。",
+    "reason": "政府システムやカード基盤の暗号移行に関わる方針で、長期的なセキュリティ計画の把握に役立つ。",
+    "published_at": "2026-12-26 08:00:00",
+    "created_at": "2026-12-27 04:30:12",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "cloud",
+      "development"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "921b0cb28bb4",
+    "title": "マイナンバー9000人分漏えいか 「マイナポータル」電子申請に不正アクセス",
+    "published_date": "2026-12-26",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "電子申請システムなどへの不正アクセスにより、マイナンバーや口座番号を含む約30万人分の個人情報が漏えいした可能性が公表された。関連サービスやAPIにも影響が及んでいる。",
+    "reason": "政府関連サービスで機微な個人情報が広範囲に影響した可能性があり、被害状況や対応を注視すべきニュース。",
+    "published_at": "2026-12-26 07:00:00",
+    "created_at": "2026-12-27 04:30:12",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 1,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "d5f3859f5c0e",
+    "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+    "published_date": "2026-12-26",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "調査ではAIエージェントを使う部門が3分の2に達する一方、承認なしでタスクを完了するケースは17％にとどまる。過剰なレビューがROIを弱める可能性と、成果を上げる組織の取り組みを紹介する。",
+    "reason": "企業のAIエージェント導入・運用設計の判断材料になるが、調査に基づく解説記事のため。",
+    "published_at": "2026-12-26 08:00:00",
+    "created_at": "2026-12-27 04:30:12",
+    "representative_source": "ITmedia AI+",
+    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+    "sources": [
+      "ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 1,
     "has_itmedia_article": true
   }
 ]

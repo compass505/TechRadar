@@ -1,5 +1,38 @@
 [
   {
+    "source": "Impress Watch",
+    "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進 次世代マイナカードは計画通りに",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+    "summary": "デジタル庁がPQC移行を検討するタスクフォースを設置した。政府情報システムやガバメントクラウド、マイナンバーカードを対象に、次世代暗号への移行を推進する。",
+    "importance": 3,
+    "category": "法規制",
+    "reason": "政府システムやカード基盤の暗号移行に関わる方針で、長期的なセキュリティ計画の把握に役立つ。",
+    "published_at": "2026-12-26 08:00:00",
+    "created_at": "2026-12-27 04:30:12"
+  },
+  {
+    "source": "ITmedia AI+",
+    "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+    "summary": "調査ではAIエージェントを使う部門が3分の2に達する一方、承認なしでタスクを完了するケースは17％にとどまる。過剰なレビューがROIを弱める可能性と、成果を上げる組織の取り組みを紹介する。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "企業のAIエージェント導入・運用設計の判断材料になるが、調査に基づく解説記事のため。",
+    "published_at": "2026-12-26 08:00:00",
+    "created_at": "2026-12-27 04:30:12"
+  },
+  {
+    "source": "＠IT",
+    "title": "マイナンバー9000人分漏えいか 「マイナポータル」電子申請に不正アクセス",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
+    "summary": "電子申請システムなどへの不正アクセスにより、マイナンバーや口座番号を含む約30万人分の個人情報が漏えいした可能性が公表された。関連サービスやAPIにも影響が及んでいる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "政府関連サービスで機微な個人情報が広範囲に影響した可能性があり、被害状況や対応を注視すべきニュース。",
+    "published_at": "2026-12-26 07:00:00",
+    "created_at": "2026-12-27 04:30:12"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
     "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
@@ -738,17 +771,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
-    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-    "summary": "偽の採用面接を装う攻撃を起点に、GitHubトークンが悪用され顧客情報が流出。暗号化された保管庫やパスワードへの影響はない。",
-    "importance": 2,
-    "category": "セキュリティ",
-    "reason": "認証情報を狙う巧妙な攻撃手法は参考になるが、流出範囲と影響は限定的。",
-    "published_at": "2026-12-19 18:56:09",
-    "created_at": "2026-12-20 04:11:12"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
     "summary": "映像認識と聞き取り、発話を同時に処理する全二重音声AIモデルを発表。ChatGPTの有料プランやAPIなどに順次展開する。",
@@ -800,17 +822,6 @@
     "category": "AI",
     "reason": "無料提供を含む広い展開と、モデルの高速化・低コスト化はAI活用の判断材料になる。",
     "published_at": "2026-12-19 07:33:36",
-    "created_at": "2026-12-20 04:11:12"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "ファミマの「ネットワークプリント」に不正アクセス サムネ36万件漏えい",
-    "url": "https://www.watch.impress.co.jp/docs/news/2166253.html",
-    "summary": "ファミマのネットワークプリントで不正アクセスが発生し、アップロードされた印刷情報のサムネイル約36万件が漏えいした可能性がある。",
-    "importance": 2,
-    "category": "セキュリティ",
-    "reason": "利用者がアップロードした情報に関わる漏えいで、サービスのデータ保護状況を確認する価値がある。",
-    "published_at": "2026-12-19 07:30:00",
     "created_at": "2026-12-20 04:11:12"
   },
   {
@@ -2443,17 +2454,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "KDDI、Xのデータ利用で包括契約 通信品質向上や法人向けサービスに活用へ",
-    "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003480/",
-    "summary": "KDDIとXがデータ連携の包括契約を締結。XのリアルタイムデータとKDDIの人流・属性データを組み合わせて分析し、通信品質や法人向けサービスに活用する方針だと説明。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "通信事業者と大規模SNSのデータ連携は企業向けサービスやマーケティングに影響し、データ利活用方針の参考になる。",
-    "published_at": "2026-11-26 14:11:44",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "脆弱性の発見数、1年で2倍超 Microsoft製品も月100件から1000件超に……AIで一変",
     "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003446/",
     "summary": "2026年に入って脆弱性発見が急増し、他社製品も含め年間で10万件超に。Microsoftの月次修正も100件台から1000件超に増加。AIが脆弱性発見と悪用を加速している影響と対処法を論じる。",
@@ -2476,17 +2476,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査",
-    "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
-    "summary": "研究チームがGitHub上のコードやドキュメントに埋め込まれたAI向けの隠しテキストを分析。小型AIエージェントを誘導・操作する目的の手法や攻撃者像を報告している。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "開発リポジトリ経由でAIを悪用する新たな攻撃ベクトルで、開発者・セキュリティ担当が対策を検討すべき研究成果。",
-    "published_at": "2026-11-26 12:00:00",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "SpaceXの軌道上データセンター衛星「Starmind」、米FCCが最大100万基を承認",
     "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003468/",
     "summary": "FCCが軌道上データセンター衛星群『Starmind』の配備を条件付きで承認。最大100万基規模の軌道コンピュートモジュールという前例のない計画で、宇宙デブリ対策は一部保留。",
@@ -2494,17 +2483,6 @@
     "category": "クラウド",
     "reason": "宇宙でのクラウド/コンピュート展開という新領域の規制と事業性に関わる大きな技術・ビジネス転換点。",
     "published_at": "2026-11-26 09:15:54",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "M&A検討資料など最大数千社分漏えいか ミロク情報子会社に不正アクセス 役職員の認証情報取得される",
-    "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003467/",
-    "summary": "ミロク情報サービスの子会社でファイアウォール設定改ざんや役職員の認証情報取得を伴う不正アクセスが確認され、M&A検討資料など多数の企業データが漏えいした可能性があると発表した。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "委託先経由での機密ビジネスデータ流出はサプライチェーンリスクとして多くの企業が参考にすべき事案。",
-    "published_at": "2026-11-26 08:35:38",
     "created_at": "2026-11-27 08:55:30"
   },
   {
@@ -2516,39 +2494,6 @@
     "category": "セキュリティ",
     "reason": "大手交通インフラ関連企業での大規模漏えいは事業・信頼・規制対応に重大影響を与えるため格上評価。",
     "published_at": "2026-11-26 08:00:00",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "1Password、一部顧客の氏名やメールアドレスが流出 保管庫内のデータに「影響なし」",
-    "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003466/",
-    "summary": "1Passwordを提供するAgileBitsが従業員のGitHubアカウント悪用による不正アクセスを公表。一部顧客の氏名やメールが流出したが、Vault内のパスワードや暗号鍵には影響ないと説明。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "パスワード管理サービスでの流出はフィッシング等二次被害のリスクが高く、企業・ユーザー双方で警戒すべき事案。",
-    "published_at": "2026-11-26 07:01:52",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "管理職の約7割が黙認するシャドーAIの現実 「相談すると禁止されそう」「承認が遅い」",
-    "url": "https://kn.itmedia.co.jp/kn/article/2611/26/2000003428/",
-    "summary": "現場で非公式なAIツール利用（シャドーAI）がまん延し、管理職の約7割が黙認している実態を調査。承認遅延や業務スピード重視が背景で、IT統制の課題が浮き彫りに。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "企業のAIガバナンス構築が急務であり、情シス・経営層の意思決定に役立つ実務知見を示す。",
-    "published_at": "2026-11-26 07:00:00",
-    "created_at": "2026-11-27 08:55:30"
-  },
-  {
-    "source": "Publickey",
-    "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-    "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-    "summary": "AIエージェント向けプロトコルMCPにβ機能『Skills over MCP』が追加。外部ツール接続だけでなく、ツールの使い方や運用スキルをMCP経由で配布・管理できる仕組みを提供する。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "エージェントプラットフォームの標準プロトコル拡張は開発者やサービス設計に直接影響する技術動向。",
-    "published_at": "2026-11-26 00:29:05",
     "created_at": "2026-11-27 08:55:30"
   },
   {
@@ -9183,50 +9128,6 @@
     "reason": "主要AIベンダーによる次世代モデルの発表と政府調整は開発・運用・セキュリティに広範な影響を与えるため掲載価値が高い。",
     "published_at": "2026-06-27 04:56:10",
     "created_at": "2026-06-28 01:36:16"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "防衛省は“認知戦”にどう挑む ウクライナ脅かすAIフェイク、偽アカウントへの対応は 分析資料を公開",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/26/news091.html",
-    "summary": "防衛省が認知戦対策としてAI活用や情報関連機能の強化、戦略的発信強化などを盛り込んだ資料を公開した。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "国家安全と情報戦に関するAI対策は政策・法制度、民間の情報対策にも波及するため優先度が高い。",
-    "published_at": "2026-06-26 13:35:00",
-    "created_at": "2026-06-27 02:13:15"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "欧州委、AWSやAzureをデジタル規制対象に DMAをクラウド適用",
-    "url": "https://www.watch.impress.co.jp/docs/news/2120254.html",
-    "summary": "欧州委がAWSとMicrosoft AzureをDMAのゲートキーパー指定対象とする暫定見解を通知。クラウド事業への規制適用を示唆している。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "欧州で主要クラウド事業者に対するデジタル規制適用の動きは、クラウド事業者と顧客双方に広範な影響を与えるため。",
-    "published_at": "2026-06-26 11:17:14",
-    "created_at": "2026-06-27 02:13:15"
-  },
-  {
-    "source": "＠IT",
-    "title": "「漏えい確認なし」でもサーバ廃止へ NTTPCが下した異例の判断、その背景は",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/25/news134.html",
-    "summary": "NTTPCのWebARENAサービスで不正アクセスの痕跡が確認され、一部サーバを廃止して顧客移行を決定。情報漏えいの有無に関わらず踏み込んだ対応を実施した。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "事業者が漏えい確認前にサーバ廃止を決断した点は運用・インシデント対応の新基準につながり得るため重要。",
-    "published_at": "2026-06-26 07:30:00",
-    "created_at": "2026-06-27 02:13:15"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "IBM、世界初の「1nm未満」チップ技術を発表――3D構造「ナノスタック」でAIの処理を高速化",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/26/news059.html",
-    "summary": "IBMがsub-1nm（1ナノ未満）の3Dトランジスタ構造「nanostack」を発表。2nm比で性能最大50％向上、電力効率70％改善を謳い、5年以内の量産を目指す。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "AI処理基盤を大きく変える可能性がある半導体技術の発表で、業界競争・製造計画に影響するため。",
-    "published_at": "2026-06-26 06:47:00",
-    "created_at": "2026-06-27 02:13:15"
   },
   {
     "source": "＠IT",

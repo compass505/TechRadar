@@ -1,0 +1,31 @@
+{
+  "edition_date": "2026-12-27",
+  "surfaces": {
+    "top_yesterday": [
+      "921b0cb28bb4"
+    ],
+    "recent_important": [
+      "2c862cb02206",
+      "d56f8220719b",
+      "921b0cb28bb4",
+      "aa5026743bcd",
+      "ea8dd6d9ffda",
+      "58365c84cea7",
+      "1e38231e21df",
+      "4068ba970b96",
+      "b29764caedd5",
+      "6adbca6b7e69"
+    ],
+    "yesterday_ai": [
+      "d5f3859f5c0e"
+    ],
+    "yesterday_enterprise_it": [
+      "921b0cb28bb4",
+      "d5f3859f5c0e"
+    ],
+    "yesterday_development": [
+      "921b0cb28bb4",
+      "109bfc88fc1f"
+    ]
+  }
+}
