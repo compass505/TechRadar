@@ -1,14 +1,113 @@
 [
   {
+    "source": "＠IT",
+    "title": "Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？ Cloudflare通信量分析レポート",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html",
+    "summary": "Cloudflareの年次レポートが、HTMLリクエストの6割をボットが占めたことや、AIエージェント、耐量子暗号、Starlinkの動向を分析した。",
+    "importance": 3,
+    "category": "その他",
+    "reason": "インターネットのトラフィック構造やAIエージェントの広がりを把握できる、幅広い読者に有用な年次分析。",
+    "published_at": "2026-12-28 17:00:00",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+    "summary": "期限切れのクレジットカードが非接触決済で不正利用され得る仕組みを、研究チームが検証。国際会議で発表された研究報告を紹介する。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "決済システムの設計・運用上のリスクを示す研究だが、実被害の発生は示されていない。",
+    "published_at": "2026-12-28 14:06:29",
+    "created_at": "2026-12-26 05:42:44"
+  },
+  {
     "source": "ITmedia NEWS",
     "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
     "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-    "summary": "20万件の履歴書を調べ、AI選考を欺く隠し文字が実際の就職活動で使われている実態を研究者らが報告。LLMを採用に使う企業にとって、プロンプトインジェクション対策の必要性を示す。",
+    "summary": "AI採用選考をすり抜けるため、AIにだけ読める隠し文字を入れた履歴書が実際の応募で使われている状況を、20万件の調査で分析した。",
     "importance": 2,
     "category": "AI",
-    "reason": "AI選考の盲点を実データで示し、採用システムの設計・運用に役立つ。",
-    "published_at": "2026-12-27 12:00:00",
+    "reason": "AIによる採用選考の信頼性や、応募者・企業双方の対策を考えるうえで参考になる調査。",
+    "published_at": "2026-12-28 14:05:51",
     "created_at": "2026-12-28 04:54:00"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+    "summary": "クレディセゾンで顧客情報の一部が漏えいした可能性が判明。無効化が不完全だったシステムの組み込みIDが、第三者の初期アクセスに使われたと推定している。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "組み込みIDの無効化不備が侵入経路とされ、企業の認証情報管理に具体的な教訓がある。",
+    "published_at": "2026-12-28 11:22:32",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "＠IT",
+    "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+    "summary": "Microsoft Researchが、AI生成コードに数学的な証明を適用する証明駆動開発のツールキットを解説。Webアプリケーションへの適用結果も報告した。",
+    "importance": 2,
+    "category": "開発",
+    "reason": "AI生成コードの検証・品質保証を考える開発者にとって、具体的な手法と適用例が参考になる。",
+    "published_at": "2026-12-28 09:45:00",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+    "summary": "イケアの委託先への不正アクセスにより、約288万人の会員情報が漏えいした可能性がある。対象はレビュー依頼メールを受け取った会員の一部。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "大規模な情報漏えいの可能性があり、委託先を含むサプライチェーン管理の観点でも重要。",
+    "published_at": "2026-12-28 09:35:10",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+    "summary": "ベネッセが不正アクセスを検知し、個人向け・学校向けのデジタルサービスを停止。冬休み中の利用者や学校にも影響が及んでいる。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "教育サービスの広範な停止が発生しており、利用者への実害が明確なセキュリティ事案。",
+    "published_at": "2026-12-28 08:29:47",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "＠IT",
+    "title": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news027.html",
+    "summary": "D-Busの通信ライブラリ「libdbus」に、一般ユーザーがroot権限を取得できる脆弱性「FakeReply」が見つかった。2002年から約24年間残存していた問題を解説する。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "Linux環境に広く関わる権限昇格の脆弱性で、影響確認や修正対応に役立つ。",
+    "published_at": "2026-12-28 08:15:00",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "＠IT",
+    "title": "お名前.com デスクトップクラウド再開断念でサービス終了 データは“原則返却不可”",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news025.html",
+    "summary": "不正アクセスを受けた「お名前.com デスクトップクラウド」がサービス終了。利用領域に不正プログラムの形跡があり、保存データは原則返却されない。",
+    "importance": 3,
+    "category": "クラウド",
+    "reason": "セキュリティ事故がサービス終了とデータ喪失に直結した事例で、クラウド利用時の復旧・データ保全を考える材料になる。",
+    "published_at": "2026-12-28 08:00:00",
+    "created_at": "2026-12-29 09:14:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+    "summary": "Google DeepMindが、暗号技術の安全性を損なう目的でのGemini利用を禁止。最新モデルには専用の安全対策を導入した。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "生成AIの悪用防止策と、暗号技術に関わる利用制限の具体例として押さえておきたい。",
+    "published_at": "2026-12-28 07:58:56",
+    "created_at": "2026-12-29 09:14:42"
   },
   {
     "source": "ITmedia AI+",
@@ -53,17 +152,6 @@
     "reason": "政府関連サービスで機微な個人情報が広範囲に影響した可能性があり、被害状況や対応を注視すべきニュース。",
     "published_at": "2026-12-26 07:00:00",
     "created_at": "2026-12-27 04:30:12"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
-    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-    "summary": "研究チームが、期限切れのクレジットカードをタッチ決済で不正利用できるシステム上の脆弱性を報告した。国際セキュリティ会議で発表された研究に基づく。",
-    "importance": 2,
-    "category": "セキュリティ",
-    "reason": "決済基盤に関わる新たな攻撃手法の報告だが、研究段階の検証であり影響の実証範囲は限定的。",
-    "published_at": "2026-12-25 18:00:00",
-    "created_at": "2026-12-26 05:42:44"
   },
   {
     "source": "ITmedia NEWS",
@@ -635,17 +723,6 @@
     "category": "セキュリティ",
     "reason": "金融機関で大規模漏えいの可能性があり、認証情報を含む点も重大。",
     "published_at": "2026-12-21 20:40:51",
-    "created_at": "2026-12-22 07:40:44"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
-    "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
-    "summary": "AI文字起こしサービスNottaがサイバー攻撃を受け、Web版やアプリを停止した。顧客データへの影響を調査している。",
-    "importance": 2,
-    "category": "セキュリティ",
-    "reason": "利用者への影響が続き、業務で利用するクラウドAIサービスの可用性とデータ保護が問われる。",
-    "published_at": "2026-12-21 19:43:53",
     "created_at": "2026-12-22 07:40:44"
   },
   {
@@ -2308,17 +2385,6 @@
     "reason": "業務プロセスとデータ管理がAI/DX導入を阻む具体的な障壁と事例を示し、情シス・経営判断に役立つため。",
     "published_at": "2026-11-29 08:00:00",
     "created_at": "2026-11-30 07:11:56"
-  },
-  {
-    "source": "＠IT",
-    "title": "「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news006.html",
-    "summary": "ESETがパスワード管理ツール利用時に考慮すべき6つのリスクを列挙。ツール侵害や同期・バックアップ設定、マスターパスワード運用など具体的な懸念点を示す。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "企業・個人の認証管理方針や情シスのツール選定に直接影響する実務的な注意喚起のため。",
-    "published_at": "2026-11-28 17:15:00",
-    "created_at": "2026-11-29 07:10:57"
   },
   {
     "source": "ITmedia NEWS",
@@ -8974,28 +9040,6 @@
     "reason": "政府判断で重要インフラ向けのモデル提供が再開されるなど、AI供給の管理と安全性に直結する重大な運用変更のため。",
     "published_at": "2026-06-29 08:45:00",
     "created_at": "2026-06-30 02:57:47"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAI、次世代AI「GPT-5.6」を限定プレビュー──米政府の要請で全面公開見送り「恒久的な標準にすべきでない」",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/28/news020.html",
-    "summary": "OpenAIが次世代モデルGPT-5.6シリーズ（フラッグシップ「Sol」含む）を限定プレビューで提供開始。米連邦政府の要請により公開範囲を絞り、全面公開は見送られた。政府による事前確認プロセスの恒久化には反対の立場を示している。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "米政府介入による提供制限はAIプラットフォーム戦略と規制対応に直結し、企業や開発者の導入判断に大きな影響を与えるため。",
-    "published_at": "2026-06-28 08:20:00",
-    "created_at": "2026-06-29 01:39:49"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "米政府、Anthropicの「Mythos」（ミュトス）再開を一部容認──「Fable 5」は停止継続",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/28/news019.html",
-    "summary": "AnthropicのAIモデル「Claude Mythos 5」について、先に実施された全面停止後に一部の米国組織への再展開が米政府により認められた。対照的に「Claude Fable 5」は引き続き提供停止で、一般提供再開は協議中。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "輸出規制・政府の審査が実際のモデル提供可否を左右しており、企業の利用可否や市場競争に重大な影響を与えるため。",
-    "published_at": "2026-06-28 07:15:00",
-    "created_at": "2026-06-29 01:39:49"
   },
   {
     "source": "＠IT",

@@ -452,60 +452,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "d88e28a88170",
-    "title": "OpenAI、次世代AI「GPT-5.6」を限定プレビュー──米政府の要請で全面公開見送り「恒久的な標準にすべきでない」",
-    "published_date": "2026-06-28",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "OpenAIが次世代モデルGPT-5.6シリーズ（フラッグシップ「Sol」含む）を限定プレビューで提供開始。米連邦政府の要請により公開範囲を絞り、全面公開は見送られた。政府による事前確認プロセスの恒久化には反対の立場を示している。",
-    "reason": "米政府介入による提供制限はAIプラットフォーム戦略と規制対応に直結し、企業や開発者の導入判断に大きな影響を与えるため。",
-    "published_at": "2026-06-28 08:20:00",
-    "created_at": "2026-06-29 01:39:49",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/28/news020.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "aafd9524716a",
-    "title": "米政府、Anthropicの「Mythos」（ミュトス）再開を一部容認──「Fable 5」は停止継続",
-    "published_date": "2026-06-28",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "AnthropicのAIモデル「Claude Mythos 5」について、先に実施された全面停止後に一部の米国組織への再展開が米政府により認められた。対照的に「Claude Fable 5」は引き続き提供停止で、一般提供再開は協議中。",
-    "reason": "輸出規制・政府の審査が実際のモデル提供可否を左右しており、企業の利用可否や市場競争に重大な影響を与えるため。",
-    "published_at": "2026-06-28 07:15:00",
-    "created_at": "2026-06-29 01:39:49",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/28/news019.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 4,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "21e8c61c38b2",
     "title": "Anthropic、「Mythos 5」提供再開 米国の重要インフラ組織限定 Fable 5再開は依然協議中",
     "published_date": "2026-06-29",
@@ -17469,34 +17415,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "1e080ef7cbbc",
-    "title": "「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘",
-    "published_date": "2026-11-28",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "ESETがパスワード管理ツール利用時に考慮すべき6つのリスクを列挙。ツール侵害や同期・バックアップ設定、マスターパスワード運用など具体的な懸念点を示す。",
-    "reason": "企業・個人の認証管理方針や情シスのツール選定に直接影響する実務的な注意喚起のため。",
-    "published_at": "2026-11-28 17:15:00",
-    "created_at": "2026-11-29 07:10:57",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news006.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 3,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
     "id": "ca1efeae12dd",
     "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
     "published_date": "2026-11-29",
@@ -21509,35 +21427,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "400d07ad23d8",
-    "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
-    "published_date": "2026-12-21",
-    "importance_score": 2,
-    "category": "セキュリティ",
-    "summary": "AI文字起こしサービスNottaがサイバー攻撃を受け、Web版やアプリを停止した。顧客データへの影響を調査している。",
-    "reason": "利用者への影響が続き、業務で利用するクラウドAIサービスの可用性とデータ保護が問われる。",
-    "published_at": "2026-12-21 19:43:53",
-    "created_at": "2026-12-22 07:40:44",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 2,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "24a8710bd9d7",
     "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
     "published_date": "2026-12-21",
@@ -23001,34 +22890,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "7ea1fdac34bd",
-    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
-    "published_date": "2026-12-25",
-    "importance_score": 2,
-    "category": "セキュリティ",
-    "summary": "研究チームが、期限切れのクレジットカードをタッチ決済で不正利用できるシステム上の脆弱性を報告した。国際セキュリティ会議で発表された研究に基づく。",
-    "reason": "決済基盤に関わる新たな攻撃手法の報告だが、研究段階の検証であり影響の実証範囲は限定的。",
-    "published_at": "2026-12-25 18:00:00",
-    "created_at": "2026-12-26 05:42:44",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 3,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 2,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
     "id": "aa5026743bcd",
     "title": "「ドスパラ」運営元に不正アクセス、2000年6月から過去26年分、727万人超の情報漏えいか",
     "published_date": "2026-12-25",
@@ -23367,34 +23228,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "108182a13032",
-    "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-    "published_date": "2026-12-27",
-    "importance_score": 2,
-    "category": "AI",
-    "summary": "20万件の履歴書を調べ、AI選考を欺く隠し文字が実際の就職活動で使われている実態を研究者らが報告。LLMを採用に使う企業にとって、プロンプトインジェクション対策の必要性を示す。",
-    "reason": "AI選考の盲点を実データで示し、採用システムの設計・運用に役立つ。",
-    "published_at": "2026-12-27 12:00:00",
-    "created_at": "2026-12-28 04:54:00",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
     "id": "e83a41c999ee",
     "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
     "published_date": "2026-12-27",
@@ -23414,6 +23247,288 @@
     "facets": [
       "ai",
       "enterprise_it"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "143c13fb992f",
+    "title": "Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？ Cloudflare通信量分析レポート",
+    "published_date": "2026-12-28",
+    "importance_score": 3,
+    "category": "その他",
+    "summary": "Cloudflareの年次レポートが、HTMLリクエストの6割をボットが占めたことや、AIエージェント、耐量子暗号、Starlinkの動向を分析した。",
+    "reason": "インターネットのトラフィック構造やAIエージェントの広がりを把握できる、幅広い読者に有用な年次分析。",
+    "published_at": "2026-12-28 17:00:00",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "cloud",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 3,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "85df20659910",
+    "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+    "published_date": "2026-12-28",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "Google DeepMindが、暗号技術の安全性を損なう目的でのGemini利用を禁止。最新モデルには専用の安全対策を導入した。",
+    "reason": "生成AIの悪用防止策と、暗号技術に関わる利用制限の具体例として押さえておきたい。",
+    "published_at": "2026-12-28 07:58:56",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "0d8da92a213b",
+    "title": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説",
+    "published_date": "2026-12-28",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "D-Busの通信ライブラリ「libdbus」に、一般ユーザーがroot権限を取得できる脆弱性「FakeReply」が見つかった。2002年から約24年間残存していた問題を解説する。",
+    "reason": "Linux環境に広く関わる権限昇格の脆弱性で、影響確認や修正対応に役立つ。",
+    "published_at": "2026-12-28 08:15:00",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news027.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "1d09abcfc326",
+    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+    "published_date": "2026-12-28",
+    "importance_score": 2,
+    "category": "セキュリティ",
+    "summary": "期限切れのクレジットカードが非接触決済で不正利用され得る仕組みを、研究チームが検証。国際会議で発表された研究報告を紹介する。",
+    "reason": "決済システムの設計・運用上のリスクを示す研究だが、実被害の発生は示されていない。",
+    "published_at": "2026-12-28 14:06:29",
+    "created_at": "2026-12-26 05:42:44",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 1,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "44c36c88398e",
+    "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+    "published_date": "2026-12-28",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "ベネッセが不正アクセスを検知し、個人向け・学校向けのデジタルサービスを停止。冬休み中の利用者や学校にも影響が及んでいる。",
+    "reason": "教育サービスの広範な停止が発生しており、利用者への実害が明確なセキュリティ事案。",
+    "published_at": "2026-12-28 08:29:47",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "63968c323cc1",
+    "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+    "published_date": "2026-12-28",
+    "importance_score": 2,
+    "category": "開発",
+    "summary": "Microsoft Researchが、AI生成コードに数学的な証明を適用する証明駆動開発のツールキットを解説。Webアプリケーションへの適用結果も報告した。",
+    "reason": "AI生成コードの検証・品質保証を考える開発者にとって、具体的な手法と適用例が参考になる。",
+    "published_at": "2026-12-28 09:45:00",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 3,
+    "urgency_score": 0,
+    "utility_score": 3,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "9512e4e21cab",
+    "title": "お名前.com デスクトップクラウド再開断念でサービス終了 データは“原則返却不可”",
+    "published_date": "2026-12-28",
+    "importance_score": 3,
+    "category": "クラウド",
+    "summary": "不正アクセスを受けた「お名前.com デスクトップクラウド」がサービス終了。利用領域に不正プログラムの形跡があり、保存データは原則返却されない。",
+    "reason": "セキュリティ事故がサービス終了とデータ喪失に直結した事例で、クラウド利用時の復旧・データ保全を考える材料になる。",
+    "published_at": "2026-12-28 08:00:00",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "＠IT",
+    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news025.html",
+    "sources": [
+      "＠IT"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "cloud",
+      "development",
+      "enterprise_it"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 0,
+    "has_itmedia_article": false
+  },
+  {
+    "id": "93368ef21181",
+    "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+    "published_date": "2026-12-28",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "イケアの委託先への不正アクセスにより、約288万人の会員情報が漏えいした可能性がある。対象はレビュー依頼メールを受け取った会員の一部。",
+    "reason": "大規模な情報漏えいの可能性があり、委託先を含むサプライチェーン管理の観点でも重要。",
+    "published_at": "2026-12-28 09:35:10",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "8cb798ea9549",
+    "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+    "published_date": "2026-12-28",
+    "importance_score": 3,
+    "category": "セキュリティ",
+    "summary": "クレディセゾンで顧客情報の一部が漏えいした可能性が判明。無効化が不完全だったシステムの組み込みIDが、第三者の初期アクセスに使われたと推定している。",
+    "reason": "組み込みIDの無効化不備が侵入経路とされ、企業の認証情報管理に具体的な教訓がある。",
+    "published_at": "2026-12-28 11:22:32",
+    "created_at": "2026-12-29 09:14:42",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "50ed2eab374a",
+    "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+    "published_date": "2026-12-28",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "AI採用選考をすり抜けるため、AIにだけ読める隠し文字を入れた履歴書が実際の応募で使われている状況を、20万件の調査で分析した。",
+    "reason": "AIによる採用選考の信頼性や、応募者・企業双方の対策を考えるうえで参考になる調査。",
+    "published_at": "2026-12-28 14:05:51",
+    "created_at": "2026-12-28 04:54:00",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
     ],
     "ai_relevance_score": 1,
     "practical_impact_score": 0,
