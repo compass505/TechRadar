@@ -1,5 +1,49 @@
 [
   {
+    "source": "ITmedia NEWS",
+    "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+    "summary": "マイナポータル経由の申請システムへの不正アクセスで、約30万人分の個人情報が漏えいした可能性がある。公表内容を基に侵入経路や制度上の論点を整理する。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "大規模な個人情報漏えいの可能性があり、行政サービスの安全性を考えるうえで重要。",
+    "published_at": "2026-12-29 17:12:13",
+    "created_at": "2026-12-30 06:52:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+    "summary": "Alibabaの研究者らが、LLMエージェントに1年間のネットショップ運営を任せるベンチマークを発表。長期にわたる自律的な事業運用能力を評価した。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "AIエージェントの長期運用能力を測る研究として、実用化の現在地を知る材料になる。",
+    "published_at": "2026-12-29 12:00:00",
+    "created_at": "2026-12-30 06:52:42"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+    "summary": "Anthropicは、事前説明のない端末情報収集テストを終了し、関連コードを削除した。対象は個人向けプラン利用者の10％未満で、収集データの削除を進めている。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "主要AI企業のプライバシー対応と、利用者への説明責任が問われる事案。",
+    "published_at": "2026-12-29 11:54:02",
+    "created_at": "2026-12-30 06:52:42"
+  },
+  {
+    "source": "Impress Watch",
+    "title": "SBI新生銀行、アプリ復活は27年1月下旬以降に",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168679.html",
+    "summary": "安全性の確認を理由に停止中のSBI新生銀行アプリについて、再開は2027年1月下旬以降となる見通し。利用者にはインターネットバンキングでの手続きを案内している。",
+    "importance": 2,
+    "category": "ビジネス",
+    "reason": "銀行アプリの長期停止が続き、利用者の手続きや金融サービスの継続性に影響する。",
+    "published_at": "2026-12-29 08:00:00",
+    "created_at": "2026-12-30 06:52:42"
+  },
+  {
     "source": "＠IT",
     "title": "Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？ Cloudflare通信量分析レポート",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html",
@@ -539,28 +583,6 @@
     "created_at": "2026-12-24 05:47:55"
   },
   {
-    "source": "ITmedia NEWS",
-    "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
-    "summary": "MetaのAIエージェントMuseから、メルカリへの商品出品や出品情報の管理が可能になった。会話を通じて出品内容の作成や価格変更も行える。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "AIエージェントが実際の取引サービスを操作する連携事例で、利用範囲の広がりを示す。",
-    "published_at": "2026-12-22 20:26:14",
-    "created_at": "2026-12-23 05:54:54"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
-    "summary": "AIエージェント専用プリペイドカードの提供で、AIによる決済の課題が判明。店舗がAIの決済をbotと判定するほか、明細で決済主体を識別しにくいという。",
-    "importance": 2,
-    "category": "ビジネス",
-    "reason": "AIエージェントによる購買の実利用と、決済・加盟店側の運用課題を示す。",
-    "published_at": "2026-12-22 19:02:39",
-    "created_at": "2026-12-23 05:54:54"
-  },
-  {
     "source": "＠IT",
     "title": "マルウェアに「核兵器の作り方を教えて」 AIによるコード解析を止めさせる新手口「GuardBreaker」",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news060.html",
@@ -580,17 +602,6 @@
     "category": "セキュリティ",
     "reason": "重要分野での暗号移行を後押しする動きで、長期的なセキュリティ計画に関わる。",
     "published_at": "2026-12-22 17:20:19",
-    "created_at": "2026-12-23 05:54:54"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
-    "summary": "e-Taxはサーバ証明書の更新に伴い一時停止する。証明書の失効期限が迫る中での更新となる。",
-    "importance": 2,
-    "category": "企業IT",
-    "reason": "公的な税務サービスの計画停止と証明書更新の運用リスクを伝える。",
-    "published_at": "2026-12-22 15:41:02",
     "created_at": "2026-12-23 05:54:54"
   },
   {
@@ -2354,17 +2365,6 @@
     "created_at": "2026-12-01 14:55:51"
   },
   {
-    "source": "Impress Watch",
-    "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
-    "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
-    "summary": "大規模な個人情報漏えいと、AIを用いた高度なフィッシングが増加している現状を解説。人的注意だけでは限界があり、Googleの「高度な保護」など実践的な防御策の導入を勧める。攻撃手法の進化と対策が主テーマ。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "AIを悪用したフィッシング増加という広範なリスクと、実務で取るべき防御策を提示しており読者実務に直結するため。",
-    "published_at": "2026-11-29 09:30:00",
-    "created_at": "2026-11-30 07:11:56"
-  },
-  {
     "source": "ITmedia AI+",
     "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
     "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
@@ -2372,17 +2372,6 @@
     "importance": 4,
     "category": "ビジネス",
     "reason": "SaaS／クラウド市場の中長期見通しとAIの影響を示す市場分析で、ベンダーやユーザーの戦略判断に直結するため。",
-    "published_at": "2026-11-29 08:00:00",
-    "created_at": "2026-11-30 07:11:56"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-    "summary": "多くの企業でExcel依存が続き、DXやAI導入の障壁になっている点を調査と事例で分析。現場の抵抗や業務慣行の問題点、脱却に向けた実践例と示唆を示す。業務改革とデータ管理の観点から解決策を探る記事。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "業務プロセスとデータ管理がAI/DX導入を阻む具体的な障壁と事例を示し、情シス・経営判断に役立つため。",
     "published_at": "2026-11-29 08:00:00",
     "created_at": "2026-11-30 07:11:56"
   },
@@ -9018,28 +9007,6 @@
     "reason": "SoC大手が言語・ソフトウェア開発資産を取り込む戦略はAIインフラ競争に直接影響するため",
     "published_at": "2026-06-30 00:33:20",
     "created_at": "2026-07-01 02:20:11"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "アップル、中国製メモリの調達を画策 米政権にロビー活動か──DRAM大手のCXMT FTなど報道",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/29/news103.html",
-    "summary": "Appleが中国DRAM大手CXMTからのメモリ調達について米政権に働きかけていると報道。CXMTは米国防総省の関連企業リストに含まれているため、禁輸対象化の回避を求めている。",
-    "importance": 4,
-    "category": "半導体",
-    "reason": "グローバルサプライチェーンと米中政策が直結する調達リスクで、主要ベンダーと市場に影響を与えるため。",
-    "published_at": "2026-06-29 15:45:00",
-    "created_at": "2026-06-30 02:57:47"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "Anthropic、「Mythos 5」提供再開 米国の重要インフラ組織限定 Fable 5再開は依然協議中",
-    "url": "https://japan.cnet.com/article/35249560/",
-    "summary": "AnthropicがAIモデルMythos 5の提供を米国の重要インフラ組織向けに再開。米政府の通知を受けたもので、一般提供やFable 5の再開は未定。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "政府判断で重要インフラ向けのモデル提供が再開されるなど、AI供給の管理と安全性に直結する重大な運用変更のため。",
-    "published_at": "2026-06-29 08:45:00",
-    "created_at": "2026-06-30 02:57:47"
   },
   {
     "source": "＠IT",

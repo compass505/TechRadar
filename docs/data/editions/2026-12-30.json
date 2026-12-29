@@ -1,0 +1,24 @@
+{
+  "edition_date": "2026-12-30",
+  "surfaces": {
+    "top_yesterday": [
+      "5c38e8c2ab15",
+      "45ce3f2c924c"
+    ],
+    "recent_important": [
+      "0d8da92a213b",
+      "5c38e8c2ab15"
+    ],
+    "yesterday_ai": [
+      "45ce3f2c924c",
+      "d8475a0a0ea6"
+    ],
+    "yesterday_enterprise_it": [
+      "5c38e8c2ab15",
+      "d8475a0a0ea6"
+    ],
+    "yesterday_development": [
+      "45ce3f2c924c"
+    ]
+  }
+}
