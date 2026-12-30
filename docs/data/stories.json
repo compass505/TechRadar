@@ -452,37 +452,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "10ee6008546f",
-    "title": "「本番データベースが消えた」だけじゃない、AIコーディングエージェントがやらかした暴走“6選”",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "DockerがAIコーディングエージェントによる誤操作や暴走の事例を紹介。本番データ削除や認証情報流出など、開発現場での具体的リスクを整理している。",
-    "reason": "AIエージェントの実運用リスクが具体例で示され、開発・情シスの安全策に直結するため",
-    "published_at": "2026-06-30 08:30:00",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2606/30/news078.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "cloud",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
     "id": "0ee8df5fe78b",
     "title": "アフラックに不正アクセス、約438万人分の個人情報漏えい 口座情報23万件も",
     "published_date": "2026-06-30",
@@ -508,146 +477,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 1,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "c16e8cd171a8",
-    "title": "クアルコムがPythonライクな新言語「Mojo」開発元のModular社買収を発表。AIデータセンター市場へ本格参入",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "半導体",
-    "summary": "クアルコムがMojo開発元のModularを買収し、AI処理高速化とデータセンター向けGPU/AI市場への本格参入を表明。ハードとソフトの統合戦略を強化。",
-    "reason": "SoC大手が言語・ソフトウェア開発資産を取り込む戦略はAIインフラ競争に直接影響するため",
-    "published_at": "2026-06-30 00:33:20",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/pythonmojomodularai.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 3,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "88e0262babf6",
-    "title": "国産ロボット・フィジカルAI基盤実現へ 大手出資の新会社Noetraが始動",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "ソニー、ソフトバンク、NEC、本田技研などが出資するNoetraが事業開始。国産のマルチモーダル基盤モデルでフィジカルAIやロボット分野の研究開発を進める。",
-    "reason": "国内大手が連携する国産基盤モデルの立ち上げは産業競争力と研究開発の方向性に直結するため",
-    "published_at": "2026-06-30 18:37:28",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "Impress Watch",
-    "representative_url": "https://www.watch.impress.co.jp/docs/news/2121279.html",
-    "sources": [
-      "Impress Watch"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "43efd05f3bd5",
-    "title": "日印「防衛用AIドローン」共同開発へ 首脳会談で確認、対中念頭に安保協力深化",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "日印両政府がAI搭載の防衛用無人機の共同開発を推進する方針で一致。インド太平洋での安全保障協力を具体化し、対中対応も念頭に置く動き。",
-    "reason": "防衛分野でのAI活用と国際防衛協力の具体化は技術・政策双方に大きな影響を及ぼすため",
-    "published_at": "2026-06-30 16:12:00",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/30/news141.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 1,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "bffd82070f68",
-    "title": "米最高裁、Googleからの位置情報取得は「捜索」と判断──「ジオフェンス令状」めぐる歴史的判決",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "法規制",
-    "summary": "米最高裁がジオフェンス令状によるGoogleからの位置情報取得を憲法上の「捜索」と判断。第三者提供理論の適用を排除し、デジタル時代のプライバシー保護を強化する判決。",
-    "reason": "捜査手法とデータ保護に重大な影響を与える判例で、企業のデータ提供・法務対応方針に関わるため",
-    "published_at": "2026-06-30 12:41:00",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/30/news120.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "edd3db6bd174",
-    "title": "韓国政府、半導体・フィジカルAI・AIデータセンターの3大メガプロジェクト発表 SamsungとSKが巨額投資",
-    "published_date": "2026-06-30",
-    "importance_score": 4,
-    "category": "半導体",
-    "summary": "韓国が半導体、フィジカルAI、AIデータセンターを柱とする大規模プロジェクトを発表。SamsungやSKが数千億ウォン規模の投資計画を明らかにした。",
-    "reason": "国家主導の大規模投資はサプライチェーンとグローバル競争に大きな波及効果を持つため",
-    "published_at": "2026-06-30 07:11:00",
-    "created_at": "2026-07-01 02:20:11",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2606/30/news083.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
     "has_itmedia_article": true
   },
   {
@@ -17390,89 +17219,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "415368c4b495",
-    "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
-    "published_date": "2026-11-30",
-    "importance_score": 3,
-    "category": "AI",
-    "summary": "Agentic AI FoundationがMCP（Model Context Protocol）仕様の更新頻度を半年ごと（3月・9月）に定めると発表。標準化の安定化を図る意図。",
-    "reason": "AIエージェント間の相互運用基準の更新スケジュール確定はエコシステムと開発計画に影響するため開発者目線で重要。",
-    "published_at": "2026-11-30 00:08:08",
-    "created_at": "2026-12-01 14:55:51",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/mcp39.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "8942dd632d08",
-    "title": "NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止",
-    "published_date": "2026-11-30",
-    "importance_score": 3,
-    "category": "セキュリティ",
-    "summary": "NHK文化センターのWebサイトが不正アクセスを受け、受講者約121万人分の氏名、住所などが漏えい。サイトは公開停止中。",
-    "reason": "公的色の強い教育サービスで多数の個人情報流出、利用者影響は大きいが範囲は企業大規模事案より狭い。",
-    "published_at": "2026-11-30 11:17:30",
-    "created_at": "2026-12-01 14:55:51",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "8e87e2f38190",
-    "title": "NTTドコモが進める「9000万超契約レガシーCRMのフロントエンド分離」、“通信制御の基盤”をどう刷新？",
-    "published_date": "2026-11-30",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "NTTドコモのレガシーCRMをフロントエンド分離してマイクロサービス化する取り組みと、通信制御・負荷対策の設計課題を解説するケーススタディ。",
-    "reason": "大規模顧客基盤を持つ通信事業者のシステム刷新事例は、同規模システム運用や情シスの意思決定に有益。",
-    "published_at": "2026-11-30 13:00:00",
-    "created_at": "2026-12-01 14:55:51",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news025.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
     "id": "a3b5f8ce7756",
     "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
     "published_date": "2026-11-30",
@@ -17611,34 +17357,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 1,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "417a51e7e770",
-    "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-    "published_date": "2026-11-30",
-    "importance_score": 3,
-    "category": "企業IT",
-    "summary": "参天製薬はCopilot導入により現場主導で約4000のAIエージェントを運用し、導入1年でROIを達成。業務削減やMR訓練など具体活用事例を紹介。",
-    "reason": "大企業での現場主導型AI導入成功事例は同業他社の意思決定やROI試算に資するため価値が高い。",
-    "published_at": "2026-11-30 06:30:00",
-    "created_at": "2026-12-01 14:55:51",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 3,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 2,
     "has_itmedia_article": true
   },
   {
@@ -22078,35 +21796,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "d9a3f91a780e",
-    "title": "「Python一択」が23％に増加、学生は「JS離れ」 2026年、Python開発現場はどう変わった？",
-    "published_date": "2026-12-23",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "Python Software FoundationとJetBrainsの開発者調査で、Pythonの利用やAI活用、型チェックの普及など2026年の開発動向が明らかになった。",
-    "reason": "開発言語やAI活用の変化を大規模調査から把握でき、技術選定や開発者動向の参考になる。",
-    "published_at": "2026-12-23 12:45:00",
-    "created_at": "2026-12-24 05:47:55",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news047.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
     "id": "7ac7caec2eb7",
     "title": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？",
     "published_date": "2026-12-23",
@@ -22244,90 +21933,6 @@
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
     "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "fe5ecd09a014",
-    "title": "三菱UFJ銀行が“FAT PC回帰” 「起動が遅い」「操作が重い」VDIからどう安全に脱却した？",
-    "published_date": "2026-12-23",
-    "importance_score": 2,
-    "category": "企業IT",
-    "summary": "三菱UFJ銀行が、性能面の課題を抱えるVDIから端末環境を刷新した。セキュリティ水準を保ちながら移行した検討過程と効果を紹介する。",
-    "reason": "大規模組織の端末・仮想デスクトップ構成を見直す際の実務的な事例になる。",
-    "published_at": "2026-12-23 09:45:00",
-    "created_at": "2026-12-24 05:47:55",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news033.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "4cfa0f182d64",
-    "title": "富士通でも日立でもNECでもない、エンジニアが選んだ「開発組織ブランド」のトップは？",
-    "published_date": "2026-12-23",
-    "importance_score": 1,
-    "category": "開発",
-    "summary": "エンジニアが企業の発信などを基に開発組織の魅力を評価した「開発組織ブランドアワード 2026」の結果を紹介する。",
-    "reason": "採用や開発組織づくりの参考にはなるが、ランキング中心で影響範囲は限られる。",
-    "published_at": "2026-12-23 18:00:00",
-    "created_at": "2026-12-24 05:47:55",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news048.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 3,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "261b92c80527",
-    "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
-    "published_date": "2026-12-23",
-    "importance_score": 2,
-    "category": "企業IT",
-    "summary": "AIの普及を背景に、ITサービスの人月型価格モデルが変わり始めている。成果報酬や従量課金への転換と、ユーザー企業の調達上の論点を整理する。",
-    "reason": "ITベンダーの価格モデル変化は、企業の調達や予算計画に影響する。",
-    "published_at": "2026-12-23 09:00:00",
-    "created_at": "2026-12-24 05:47:55",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 1,
     "has_itmedia_article": true
   },
   {
@@ -23448,6 +23053,120 @@
       "security"
     ],
     "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "b9d429e5e7f3",
+    "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+    "published_date": "2026-12-30",
+    "importance_score": 2,
+    "category": "企業IT",
+    "summary": "AIエージェントが支払いや設定変更を実行する際、企業が判断や操作をどう監視・管理するかを取り上げる。",
+    "reason": "業務を実行するAIエージェントの導入に伴う権限管理や監査の論点は、情シスや導入判断者に関係する。",
+    "published_at": "2026-12-30 07:00:00",
+    "created_at": "2026-12-31 06:29:30",
+    "representative_source": "ITmedia AI+",
+    "representative_url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+    "sources": [
+      "ITmedia AI+"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 3,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 2,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "1dcdc5d80345",
+    "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+    "published_date": "2026-12-30",
+    "importance_score": 4,
+    "category": "セキュリティ",
+    "summary": "Googleの独立したテスト環境が不正侵入され、Gemini 4の2モデルに関するコードが流出した。モデルの重みや顧客データへの影響は確認されていない。",
+    "reason": "主要AI企業への侵入で、認証情報管理やテスト環境の分離など企業のセキュリティ対策に示唆がある。重複記事の代表として選定。",
+    "published_at": "2026-12-30 07:29:31",
+    "created_at": "2026-12-31 06:29:30",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development",
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 2,
+    "practical_impact_score": 2,
+    "dev_cloud_relevance_score": 1,
+    "urgency_score": 1,
+    "utility_score": 1,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "3d0e128837f3",
+    "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+    "published_date": "2026-12-30",
+    "importance_score": 2,
+    "category": "セキュリティ",
+    "summary": "独大学の研究者らが、パスキーを導入した103サイトの普及状況と安全性を調査。安全基準を満たすサイトがなかったとして、サイト側の実装上の課題を指摘した。",
+    "reason": "パスキー導入を進める企業や開発者が、認証方式だけでなく実装品質も確認する必要性を示す調査。",
+    "published_at": "2026-12-30 12:00:00",
+    "created_at": "2026-12-31 06:29:30",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "enterprise_it",
+      "security"
+    ],
+    "ai_relevance_score": 0,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 0,
+    "urgency_score": 0,
+    "utility_score": 0,
+    "has_itmedia_article": true
+  },
+  {
+    "id": "e6f45e68f245",
+    "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+    "published_date": "2026-12-30",
+    "importance_score": 2,
+    "category": "法規制",
+    "summary": "未アニメ化の続編をファンが生成AIで映像化する動きが広がり、監督や原作者から懸念の声が上がっている。取り締まりだけでは解決しにくい、ファンとの関係や権利の課題を扱う。",
+    "reason": "生成AIによる著作物の二次利用が、権利者とファン、コンテンツ産業に及ぼす影響を考える材料になる。",
+    "published_at": "2026-12-30 14:12:48",
+    "created_at": "2026-12-31 06:29:30",
+    "representative_source": "ITmedia NEWS",
+    "representative_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+    "sources": [
+      "ITmedia NEWS"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai"
+    ],
+    "ai_relevance_score": 2,
     "practical_impact_score": 0,
     "dev_cloud_relevance_score": 0,
     "urgency_score": 0,
