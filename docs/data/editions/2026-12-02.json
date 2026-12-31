@@ -6,7 +6,6 @@
       "c1a25d62df33",
       "04bfd181868a",
       "08572b692f58",
-      "5fdb58d28577",
       "ac7a6caf9ba9",
       "0ab781449def"
     ],
@@ -26,11 +25,7 @@
       "ca1efeae12dd"
     ],
     "yesterday_ai": [
-      "0ab781449def",
-      "5fdb58d28577",
-      "feca63f67805",
-      "712b3764e96a",
-      "aaa0bbc151e1"
+      "0ab781449def"
     ],
     "yesterday_enterprise_it": [
       "171b8f70fc64",
@@ -38,12 +33,10 @@
       "c1a25d62df33",
       "04bfd181868a",
       "0ab781449def",
-      "08572b692f58",
-      "5fdb58d28577"
+      "08572b692f58"
     ],
     "yesterday_development": [
-      "171b8f70fc64",
-      "aaa0bbc151e1"
+      "171b8f70fc64"
     ]
   }
 }

@@ -1,6 +1,17 @@
 [
   {
     "source": "ITmedia NEWS",
+    "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "summary": "米ジョージア工科大学やミシガン大学などの研究者が、生成AIチャットと検索エンジンの学習効果を比較した。8日間の実験を通じ、情報収集ツールの選択が学習に与える影響を検証している。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "生成AIの利用が学習に与える影響を扱い、教育や情報収集の方法を考える材料になる研究。",
+    "published_at": "2026-12-31 12:00:00",
+    "created_at": "2027-01-01 06:27:21"
+  },
+  {
+    "source": "ITmedia NEWS",
     "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "summary": "未アニメ化の続編をファンが生成AIで映像化する動きが広がり、監督や原作者から懸念の声が上がっている。取り締まりだけでは解決しにくい、ファンとの関係や権利の課題を扱う。",
@@ -440,17 +451,6 @@
     "created_at": "2026-12-25 05:44:35"
   },
   {
-    "source": "＠IT",
-    "title": "「応用情報」が消えて情報処理技術者試験はどう変わる？ 2027年度からデータ・AI関連など新設で全8区分へ",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news029.html",
-    "summary": "IPAは2027年度から情報処理技術者試験の制度を刷新する。現行の応用情報や高度試験を再編し、データマネジメント試験などを含む全8区分とする。",
-    "importance": 2,
-    "category": "開発",
-    "reason": "IT人材の学習・資格取得計画や、企業の人材育成方針に影響する制度変更。",
-    "published_at": "2026-12-24 08:00:00",
-    "created_at": "2026-12-25 05:44:35"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
     "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
@@ -470,17 +470,6 @@
     "category": "ビジネス",
     "reason": "衛星通信の提供企業が紛争下の利用を制限した事例で、通信インフラの契約条件と事業者の影響力を示す。",
     "published_at": "2026-12-24 07:18:36",
-    "created_at": "2026-12-25 05:44:35"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
-    "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-    "summary": "日経平均構成225社の調査では、生成AIを本番運用する企業は149社だった一方、AIエージェントを本番運用する企業は18社にとどまった。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "大企業の導入状況を示す調査で、AIエージェント導入の実態や投資判断を考える材料になる。",
-    "published_at": "2026-12-24 07:00:00",
     "created_at": "2026-12-25 05:44:35"
   },
   {
@@ -2145,17 +2134,6 @@
     "created_at": "2026-12-04 02:23:32"
   },
   {
-    "source": "Publickey",
-    "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-    "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-    "summary": "AWSがAIエージェントと形式検証を組み合わせた『Project C2』を発表。仕様とコードから検証可能なLean形式のコードを生成し、稀なバグの検出・修正を図る。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "ソフトウェア品質と自動検証に関する技術的前進で、開発プロセスに影響を与える可能性がある。",
-    "published_at": "2026-12-01 15:09:38",
-    "created_at": "2026-12-02 22:09:33"
-  },
-  {
     "source": "＠IT",
     "title": "偵察から特権奪取まで「わずか数分」 ARTEXのアーキテクチャを“完全解剖”",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news038.html",
@@ -2190,17 +2168,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
-    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
-    "summary": "AppleはSiri AIのニュース応答に報道機関のコンテンツを商業契約で活用開始。APやBBCなどが初期提携先で、回答に参照元リンクを付す方針。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "大手プラットフォーマーと報道機関の商業協業はコンテンツ流通と著作権・ビジネスモデルに影響するため重要。",
-    "published_at": "2026-12-01 08:31:38",
-    "created_at": "2026-12-02 22:09:33"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "IIJ、ISP向けメールシステムに不正アクセス メアドとパスワード最大30万件超漏えいか",
     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
     "summary": "IIJのISP向けメールシステムに不正アクセスが発覚。利用事業者経由で最大30万件超のメールアドレスとパスワードが流出した可能性がある。",
@@ -2223,17 +2190,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
-    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-    "summary": "Googleは検索やマップ等の利用履歴について、保存は継続しつつ生成AIのトレーニング利用のみを拒否できる新設定を追加。数カ月で段階提供予定。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "ユーザーデータのAI学習利用に関する設定強化はプライバシーと企業運用のあり方に関わるため関心が高い。",
-    "published_at": "2026-12-01 07:52:34",
-    "created_at": "2026-12-02 22:09:33"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
     "summary": "食材直販サービス『食べチョク』が不正アクセスを受け、現会員だけでなく退会者や購入者、出荷生産者の口座情報なども漏えいした可能性があると発表。",
@@ -2241,17 +2197,6 @@
     "category": "セキュリティ",
     "reason": "個人・事業者双方の金融情報流出は被害範囲と実害が大きく、対処や通知の方針が重要。",
     "published_at": "2026-12-01 07:14:20",
-    "created_at": "2026-12-02 22:09:33"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
-    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-    "summary": "AnthropicのCEOが次期モデルの事前学習開始を最低6週間延期すると発表。セキュリティ・アライメント強化の自主措置と連邦レベルのAI規制提案を明示した。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "主要AI企業の開発スケジュール変更と自己規律、規制提案は業界のガバナンス動向を示すため注目。",
-    "published_at": "2026-12-01 06:45:54",
     "created_at": "2026-12-02 22:09:33"
   },
   {
@@ -8842,28 +8787,6 @@
     "reason": "AIエージェントの識別・信頼基盤はエコシステムとセキュリティに直結するインフラ的な標準提案として高い意義があるため。",
     "published_at": "2026-07-02 00:04:00",
     "created_at": "2026-07-03 02:06:49"
-  },
-  {
-    "source": "Impress Watch",
-    "title": "モバイルSuicaが復旧 チャージなど全サービス利用可能に",
-    "url": "https://www.watch.impress.co.jp/docs/news/2121653.html",
-    "summary": "モバイルSuicaで約9時間半に及ぶ障害が発生していたが、7月1日17時34分ごろに復旧。チャージや定期券購入など全サービスが利用可能に。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "公共交通系決済サービスの長時間停止で影響範囲が広く、運用/可用性の教訓として重要。",
-    "published_at": "2026-07-01 18:34:09",
-    "created_at": "2026-07-02 02:27:15"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "ソフトバンクG、OpenAIに1兆6273億円の追加出資 第3弾は10月に",
-    "url": "https://www.itmedia.co.jp/news/articles/2607/01/news139.html",
-    "summary": "ソフトバンクグループがOpenAIへの追加出資として100億ドル（約1兆6273億円）を実行。総額300億ドル枠のうち第2弾。第3弾は10月実行予定。",
-    "importance": 4,
-    "category": "ビジネス",
-    "reason": "巨額投資がAIエコシステムと競争構造に直接影響を与えるため、業界戦略上重要。",
-    "published_at": "2026-07-01 18:10:00",
-    "created_at": "2026-07-02 02:27:15"
   },
   {
     "source": "CNET Japan",
