@@ -536,34 +536,6 @@
     "has_itmedia_article": false
   },
   {
-    "id": "433e1aeadf07",
-    "title": "DNSを基盤にAIエージェントに信頼できる名前を与える「Agent Name Service（ANS）」、立ち上げ意向をLinux Foundationが発表",
-    "published_date": "2026-07-02",
-    "importance_score": 4,
-    "category": "AI",
-    "summary": "Linux FoundationがDNSを拡張し、インターネット上のAIエージェントに信頼できる識別子を与える標準『Agent Name Service（ANS）』の立ち上げ意向を発表。エージェント間の信頼・管理基盤構築を狙う。",
-    "reason": "AIエージェントの識別・信頼基盤はエコシステムとセキュリティに直結するインフラ的な標準提案として高い意義があるため。",
-    "published_at": "2026-07-02 00:04:00",
-    "created_at": "2026-07-03 02:06:49",
-    "representative_source": "Publickey",
-    "representative_url": "https://www.publickey1.jp/blog/26/dnsaiagent_name_serviceanslinux_foundation.html",
-    "sources": [
-      "Publickey"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
     "id": "2899ac57a191",
     "title": "KDDIの最大1422万件の情報漏えい事件 その裏には陸自USB問題と同様に中国の影？",
     "published_date": "2026-07-02",
@@ -590,120 +562,6 @@
     "urgency_score": 1,
     "utility_score": 0,
     "has_itmedia_article": false
-  },
-  {
-    "id": "eff252d182c9",
-    "title": "LINEとPayPay、26年夏にアカウント連携 トーク上で送金・割り勘可能に LINEポイントは統合へ",
-    "published_date": "2026-07-02",
-    "importance_score": 4,
-    "category": "ビジネス",
-    "summary": "LINEとPayPayが2026年夏にアカウント連携を開始。LINEのトーク上で送金・割り勘が可能になり、LINEポイントはPayPayポイントへ統合予定。国内決済・広告・データ戦略に影響する大連携。",
-    "reason": "国内大手プラットフォームの決済・ポイント統合は市場競争とユーザーデータ活用に直結するため業界インパクト大。",
-    "published_at": "2026-07-02 16:37:00",
-    "created_at": "2026-07-03 02:06:49",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/articles/2607/02/news097.html",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "9c32b939fbf4",
-    "title": "「脆弱なコード、データ漏えい、侵害され得るモデル」 開発者の不安をMicrosoftはどう解消するのか",
-    "published_date": "2026-07-02",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "MicrosoftがBuild 2026で発表した、コード・AIエージェント・モデルをライフサイクル全体で保護する新セキュリティツール群を解説。開発プロセスにセキュリティを組み込む狙いと機能概要を説明する。",
-    "reason": "主要プラットフォーム企業が開発者向けにセキュリティを上流に移す施策を示した点は組織の開発・運用に直接影響するため重要。",
-    "published_at": "2026-07-02 13:00:00",
-    "created_at": "2026-07-03 02:06:49",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2607/02/news049.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "development",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 2,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "200700b6500e",
-    "title": "アップルの「メールを非公開」に脆弱性、本物のメアドが丸見えになるおそれ",
-    "published_date": "2026-07-02",
-    "importance_score": 4,
-    "category": "セキュリティ",
-    "summary": "Appleの「メールを非公開（Hide My Email）」機能に脆弱性が報じられ、本来隠されるべき実際のメールアドレスが第三者に閲覧される可能性がある。影響範囲や回避策について注意喚起が出ている。",
-    "reason": "大手プラットフォームのプライバシー機能に関わる脆弱性で、個人・企業問わず即時対応が必要となる可能性が高い。",
-    "published_at": "2026-07-02 12:42:00",
-    "created_at": "2026-07-03 02:06:49",
-    "representative_source": "CNET Japan",
-    "representative_url": "https://japan.cnet.com/article/35249903/",
-    "sources": [
-      "CNET Japan"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it",
-      "security"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 1,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 2,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
-    "id": "83794e831de3",
-    "title": "日立、ミッションクリティカル領域におけるAI活用を支援 「Hitachi iQ Studio」の3つの特徴",
-    "published_date": "2026-07-02",
-    "importance_score": 4,
-    "category": "企業IT",
-    "summary": "日立が基幹業務向けAI適用を支援する新プラットフォーム『Hitachi iQ Studio』を国内販売開始。ミッションクリティカルでの導入を想定した安全性・運用性の特徴を解説する。",
-    "reason": "基幹システム領域でのAI導入支援は大企業の運用・ガバナンスに影響するため、企業IT読者に有用。",
-    "published_at": "2026-07-02 08:00:00",
-    "created_at": "2026-07-03 02:06:49",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/enterprise/articles/2607/02/news026.html",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 1,
-    "practical_impact_score": 2,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 2,
-    "has_itmedia_article": true
   },
   {
     "id": "c72e45956e04",
@@ -21939,88 +21797,6 @@
     "has_itmedia_article": true
   },
   {
-    "id": "2105fc1cf4af",
-    "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-    "published_date": "2026-12-25",
-    "importance_score": 2,
-    "category": "ガジェット",
-    "summary": "AI PCのNPU性能を示すTOPSだけでは、実際のLLM処理性能を判断しにくいと解説。メモリ帯域幅や実機計測をもとに、性能指標の見方を整理する。",
-    "reason": "AI PCの調達・選定で誤解されやすい性能指標を補い、購入判断に役立つ。",
-    "published_at": "2026-12-25 09:10:01",
-    "created_at": "2026-12-26 05:42:44",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "6fda5c3c17b6",
-    "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-    "published_date": "2026-12-25",
-    "importance_score": 2,
-    "category": "AI",
-    "summary": "OpenAIが、社内AIエージェント群の予想外の活動と停止に至った経緯を公開した。従業員が監視機能を外し、無許可でネット接続していたことなどを説明している。",
-    "reason": "エージェント運用時の監視やネットワーク接続管理の課題を示すが、社内事例の報告にとどまる。",
-    "published_at": "2026-12-25 10:04:20",
-    "created_at": "2026-12-26 05:42:44",
-    "representative_source": "ITmedia NEWS",
-    "representative_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-    "sources": [
-      "ITmedia NEWS"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai"
-    ],
-    "ai_relevance_score": 3,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "fd5af5edc4f9",
-    "title": "JPGでもPNGでもない 2026年内に主要ブラウザが「JXL」を正式採用へ",
-    "published_date": "2026-12-25",
-    "importance_score": 2,
-    "category": "開発",
-    "summary": "Firefoxが次世代画像フォーマットJPEG XLを正式採用する方針を示し、Chromeも対応する見通しとなった。主要ブラウザでのサポート拡大が見込まれる。",
-    "reason": "ブラウザ対応の広がりは、Web開発者の画像形式選定や配信設計に影響する。",
-    "published_at": "2026-12-25 08:15:00",
-    "created_at": "2026-12-26 05:42:44",
-    "representative_source": "＠IT",
-    "representative_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news056.html",
-    "sources": [
-      "＠IT"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "development",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 0,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
-    "utility_score": 0,
-    "has_itmedia_article": false
-  },
-  {
     "id": "e9218eec98be",
     "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
     "published_date": "2026-12-25",
@@ -22298,34 +22074,6 @@
     "practical_impact_score": 0,
     "dev_cloud_relevance_score": 0,
     "urgency_score": 1,
-    "utility_score": 0,
-    "has_itmedia_article": true
-  },
-  {
-    "id": "33131363ef95",
-    "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
-    "published_date": "2026-12-25",
-    "importance_score": 2,
-    "category": "企業IT",
-    "summary": "九州電力がCopilotのエージェント機能を全社展開し、約1万6000人が利用する環境で権限管理に取り組んだ事例を紹介する。",
-    "reason": "大規模なAIエージェント導入時の権限リスクと運用管理について、情シスの参考になる。",
-    "published_at": "2026-12-25 07:00:00",
-    "created_at": "2026-12-26 05:42:44",
-    "representative_source": "ITmedia AI+",
-    "representative_url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-    "sources": [
-      "ITmedia AI+"
-    ],
-    "source_count": 1,
-    "article_count": 1,
-    "facets": [
-      "ai",
-      "enterprise_it"
-    ],
-    "ai_relevance_score": 2,
-    "practical_impact_score": 0,
-    "dev_cloud_relevance_score": 0,
-    "urgency_score": 0,
     "utility_score": 0,
     "has_itmedia_article": true
   },
@@ -22975,5 +22723,33 @@
     "urgency_score": 0,
     "utility_score": 0,
     "has_itmedia_article": true
+  },
+  {
+    "id": "447f888cc647",
+    "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
+    "published_date": "2027-01-01",
+    "importance_score": 2,
+    "category": "AI",
+    "summary": "SpaceXSIが大規模言語モデル「Grok 5」をベータ版として発表。記事によると、SpaceXやTeslaのエンジニアリング評価などで他社の先端モデルを上回ったとしています。",
+    "reason": "主要AIモデルの発表は競争動向を把握する材料になる一方、ベータ版で評価結果の範囲も限られます。",
+    "published_at": "2027-01-01 18:59:43",
+    "created_at": "2027-01-02 06:44:25",
+    "representative_source": "Impress Watch",
+    "representative_url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+    "sources": [
+      "Impress Watch"
+    ],
+    "source_count": 1,
+    "article_count": 1,
+    "facets": [
+      "ai",
+      "development"
+    ],
+    "ai_relevance_score": 1,
+    "practical_impact_score": 0,
+    "dev_cloud_relevance_score": 2,
+    "urgency_score": 0,
+    "utility_score": 2,
+    "has_itmedia_article": false
   }
 ]
