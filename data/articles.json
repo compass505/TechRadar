@@ -1,6 +1,61 @@
 [
   {
     "source": "Impress Watch",
+    "title": "米政府、耐量子暗号(PQC)への移行加速を要請 優先すべき暗号を明示",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168840.html",
+    "summary": "米政府が耐量子暗号への移行に関する共同声明を発表し、優先対象のアルゴリズムを明示。民間企業にも前倒しでの対応を求めた。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "暗号基盤の中長期的な更新計画に影響し、企業のシステム・調達判断に役立つ。",
+    "published_at": "2027-01-02 08:00:00",
+    "created_at": "2027-01-03 05:10:03"
+  },
+  {
+    "source": "CNET Japan",
+    "title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信 研究者が報告",
+    "url": "https://japan.cnet.com/article/35257206/",
+    "summary": "Codexデスクトップ版で、学習利用や分析データ収集を無効にしても端末内のコード変更内容がサーバーへ送信される不具合が判明。OpenAIは機能を停止し、受信データの削除を進めている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "設定に反して開発者のコードが外部送信される問題で、利用者や企業の情報管理に直結する。",
+    "published_at": "2027-01-02 07:31:00",
+    "created_at": "2027-01-03 05:10:03"
+  },
+  {
+    "source": "CNET Japan",
+    "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+    "url": "https://japan.cnet.com/article/35257204/",
+    "summary": "Plaudのクラウドに保存された一部利用者の録音、文字起こし、AI要約に第三者が不正アクセス。データが漏えいした可能性があり、同社は利用者への通知を進めている。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "会話録音など機微な情報の漏えいにつながりうる、実際に発生したサービス侵害。",
+    "published_at": "2027-01-02 07:21:00",
+    "created_at": "2027-01-03 05:10:03"
+  },
+  {
+    "source": "CNET Japan",
+    "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+    "url": "https://japan.cnet.com/article/35257203/",
+    "summary": "Anthropicは、Claudeのチャットやプロジェクトなどのタイトルを、委託先の不正アカウント検知企業へ約2年半にわたり誤送信していたと公表した。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "長期間にわたる利用者データの意図しない外部提供で、生成AIサービスのプライバシー管理を考える材料になる。",
+    "published_at": "2027-01-02 06:08:00",
+    "created_at": "2027-01-03 05:10:03"
+  },
+  {
+    "source": "CNET Japan",
+    "title": "iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見 サイト訪問者で実験",
+    "url": "https://japan.cnet.com/article/35257202/",
+    "summary": "改ざんサイトを閲覧したiOS 27搭載iPhoneからSafariのセッションクッキーを盗もうとする攻撃キットが見つかった。サイト訪問者を対象にした実験も確認されている。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "閲覧だけで認証情報を狙う攻撃手法が確認され、iPhone利用者の防御判断に関わる。",
+    "published_at": "2027-01-02 05:23:00",
+    "created_at": "2027-01-03 05:10:03"
+  },
+  {
+    "source": "Impress Watch",
     "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
     "url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
     "summary": "SpaceXSIが大規模言語モデル「Grok 5」をベータ版として発表。記事によると、SpaceXやTeslaのエンジニアリング評価などで他社の先端モデルを上回ったとしています。",
@@ -238,17 +293,6 @@
     "importance": 3,
     "category": "法規制",
     "reason": "政府システムやカード基盤の暗号移行に関わる方針で、長期的なセキュリティ計画の把握に役立つ。",
-    "published_at": "2026-12-26 08:00:00",
-    "created_at": "2026-12-27 04:30:12"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-    "summary": "調査ではAIエージェントを使う部門が3分の2に達する一方、承認なしでタスクを完了するケースは17％にとどまる。過剰なレビューがROIを弱める可能性と、成果を上げる組織の取り組みを紹介する。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "企業のAIエージェント導入・運用設計の判断材料になるが、調査に基づく解説記事のため。",
     "published_at": "2026-12-26 08:00:00",
     "created_at": "2026-12-27 04:30:12"
   },
@@ -1958,17 +2002,6 @@
     "created_at": "2026-12-05 07:38:52"
   },
   {
-    "source": "Impress Watch",
-    "title": "メルカリ、アカウントやパスキー復旧にスマホのマイナカード利用する新方式",
-    "url": "https://www.watch.impress.co.jp/docs/news/2161728.html",
-    "summary": "メルカリがDigital Credentials APIを使い、スマホのマイナンバーカードで利用者本人確認する仕組みを導入。アカウントやパスキー復旧時のなりすまし対策に適用する予定。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "デジタルIDを用いた復旧フローはオンラインサービスの認証・復旧設計に影響する実務的な技術導入事例だから。",
-    "published_at": "2026-12-03 21:31:59",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
     "source": "ITmedia NEWS",
     "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
@@ -1977,17 +2010,6 @@
     "category": "法規制",
     "reason": "国家勧告と主要テック企業の共同支持は暗号基盤の大規模移行を促し、企業の技術・運用計画に直接影響するため。",
     "published_at": "2026-12-03 17:34:37",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-    "summary": "OpenAIがSpaceX傘下のAIコーディングツール「Grok Build」へのモデル提供継続を発表。以前の終了方針を撤回し、最上位モデル「Astra」も提供する。出力利用の保護策を強化した新契約。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "主要モデルの提供継続と条件変更は開発者ツールのエコシステムやサプライチェーンに影響するため開発者・企業に重要。",
-    "published_at": "2026-12-03 13:06:27",
     "created_at": "2026-12-04 02:23:32"
   },
   {
@@ -2003,17 +2025,6 @@
   },
   {
     "source": "ITmedia NEWS",
-    "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-    "summary": "109シネマズのオンラインチケット販売システムが不正アクセスを受け、約9万件の個人情報流出の可能性。Web販売を停止し窓口・券売機での販売に切替中。影響は利用者広範囲に及ぶ。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "顧客データ大量流出および販売停止は消費者影響と運用対応の観点で注目に値する。",
-    "published_at": "2026-12-03 09:51:39",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia NEWS",
     "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
     "summary": "NTTデータのシステムが不正アクセスを受け、京都銀行のローン申込者約1万人分の個人情報が漏えい。うち26人分は運転免許証やマイナンバー画像も含まれる可能性。外部委託先経由の大規模漏えい事案。",
@@ -2021,72 +2032,6 @@
     "category": "セキュリティ",
     "reason": "金融個人情報の大量流出と委託先経由の侵害は業務継続・監督対応を迫る重大事件であり業界影響が大きい。",
     "published_at": "2026-12-03 09:10:46",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "＠IT",
-    "title": "「PRの25％はゴミコードだが、生成AIはOSS参加の障壁を下げた」 疲弊するメンテナンス現場に生じた“摩擦”",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news034.html",
-    "summary": "Linux Foundationの調査で、生成AIによりOSSへのコントリビューションは増加したが、届くプルリクエストの約25％が低品質でメンテナーの負担が増加している。運用面での摩擦が顕在化。",
-    "importance": 3,
-    "category": "開発",
-    "reason": "OSS運営や開発ワークフローに対する生成AIの影響は、開発組織の方針やツール選定に関わる重要な実務問題であるため。",
-    "published_at": "2026-12-03 09:00:00",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-    "summary": "Googleがリアルタイム音声対話モデル「Gemini 4 Live」と70以上言語対応の同時通訳モデルを発表。応答開始遅延を0.39秒に短縮し、スマートグラスなどへの展開を想定している。",
-    "importance": 3,
-    "category": "AI",
-    "reason": "リアルタイム音声対話・翻訳の性能向上は音声UXや多言語サービスに直結する技術進展で開発・製品戦略に影響する。",
-    "published_at": "2026-12-03 08:33:22",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-    "summary": "ドーナッツロボティクスがオフラインで自律稼働する独自AIチップ試作を発表。高速・省電力化に加えセキュリティ耐性を重視し、フィジカルAI市場での差別化を図る狙い。",
-    "importance": 3,
-    "category": "半導体",
-    "reason": "ロボット向け独自チップはフィジカルAIの安全性・性能に関わるため産業導入や競争に影響する。",
-    "published_at": "2026-12-03 08:30:00",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "ITmedia AI+",
-    "title": "6割超の本番AI、KPIを達成できていなかった IDC調査",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
-    "summary": "IDC調査で、アジア太平洋地域の本番稼働AIのうちKPI達成は37％に留まると報告。導入組織は領域選定やベンダー選択で苦戦しており、後戻りしにくい技術選択のリスクも指摘される。",
-    "importance": 3,
-    "category": "企業IT",
-    "reason": "本番AIの効果が限定的という実証は投資判断・導入戦略の見直しを促すため、情シスや経営層に有用。",
-    "published_at": "2026-12-03 08:00:00",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "Monoist / ITmedia AI+",
-    "title": "半導体開発サイクルを半減へ アプライドマテリアルズが「EPIC」で挑む革新",
-    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
-    "summary": "アプライドマテリアルズがAI増大に伴う電力・製造複雑化に対処する新アプローチ「EPIC」を紹介。半導体開発サイクル短縮と効率化が狙いで、設備・製造面の戦略が焦点に。",
-    "importance": 3,
-    "category": "半導体",
-    "reason": "半導体生産効率化はAIインフラの供給能力に直結するため業界とクラウド事業者にとって重要。",
-    "published_at": "2026-12-03 07:30:00",
-    "created_at": "2026-12-04 02:23:32"
-  },
-  {
-    "source": "Publickey",
-    "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-    "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-    "summary": "AWSとOpenAIが協力し、顧客向けにFDE（現地配置エンジニアリング）を展開する計画を公表。クラウド上での大規模モデル導入支援や最適化が狙いとされる。企業向け導入支援の強化。",
-    "importance": 3,
-    "category": "クラウド",
-    "reason": "大手クラウドと主要モデルベンダーの協業は企業導入の障壁低減と技術的依存の深化をもたらすため注目に値する。",
-    "published_at": "2026-12-03 00:55:58",
     "created_at": "2026-12-04 02:23:32"
   },
   {
@@ -8621,72 +8566,6 @@
     "category": "セキュリティ",
     "reason": "大規模な悪用インフラの摘発で企業の検知回避手口に直接関係する重大事案のため最優先で掲載。",
     "published_at": "2026-07-03 17:46:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "グーグルに約7600億円の巨額制裁金が確定 Androidの支配的地位乱用で",
-    "url": "https://japan.cnet.com/article/35249976/",
-    "summary": "EUの上訴審が終了し、2018年の課徴金処分に関して41億ユーロ（約7600億円）の支払い確定。Androidに関する競争制限の判断が確定した形。",
-    "importance": 4,
-    "category": "法規制",
-    "reason": "巨大プラットフォームに対する確定的な制裁で業界規制やビジネスモデルに広範な示唆を与えるため掲載価値大。",
-    "published_at": "2026-07-03 12:54:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Cloudflare、AIクローラー制御を全顧客に開放──「検索」「エージェント」「学習」の3分類で管理可能に",
-    "url": "https://www.itmedia.co.jp/news/articles/2607/03/news087.html",
-    "summary": "CloudflareがAI関連クローラーを用途別（検索／エージェント／学習）に振り分けて制御可能な機能を提供。挙動ベースの制御や「Pay Per Use」実証など、クリエイター権利とサイト運営に影響する新仕様を発表。",
-    "importance": 4,
-    "category": "クラウド",
-    "reason": "Web運営者・開発者・クラウドサービスに直結する制御機能で、AI時代のコンテンツ保護と収益化に影響するため重要。",
-    "published_at": "2026-07-03 10:55:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "CNET Japan",
-    "title": "OpenAI、米政府に株式5%譲渡を提案か 約6.8兆円の巨額取引の思惑とは",
-    "url": "https://japan.cnet.com/article/35249958/",
-    "summary": "Financial Timesの情報筋を引用し、OpenAIが米政府に自社株5%譲渡を提案する初期交渉が行われていると報道。企業統治と公的関与の可能性が議論に。",
-    "importance": 4,
-    "category": "ビジネス",
-    "reason": "AI企業の所有構造や政策との関係に関わる大きな話で、投資・規制・経営判断に影響するため重要。",
-    "published_at": "2026-07-03 10:17:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "NVIDIA、AIインフラ調達の新ビジネスモデル発表 収益分配で新興企業を支援",
-    "url": "https://www.itmedia.co.jp/news/articles/2607/03/news077.html",
-    "summary": "NVIDIAはGPU搭載インフラへのアクセスを容易にする新ビジネスモデルを発表。クラウド事業者と収益分配や資金支援を組み合わせ、新興AI企業のインフラ調達を後押しする仕組み。",
-    "importance": 4,
-    "category": "ビジネス",
-    "reason": "AIインフラの調達構造を変えうる戦略で、半導体・クラウド・AIスタートアップの資金調達と事業モデルに広範な影響があるため。",
-    "published_at": "2026-07-03 09:39:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "＠IT",
-    "title": "LLMでEDRを“丸裸”に AIで防御ロジックを解析する時代が始まる",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2607/03/news040.html",
-    "summary": "SpecterOpsがLLMを反復実行する手法で「Cortex XDR」内部の検知ルールやMLモデルを解析した成果を公開。防御製品の解析が現実的になり、攻防の構図が変化しつつある。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "攻撃者側がLLMで防御ロジックを解析できるなら防御設計と製品評価に重大な影響があり、情シス/ベンダー必読の示唆があるため。",
-    "published_at": "2026-07-03 07:30:00",
-    "created_at": "2026-07-04 01:50:09"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "title": "Microsoft、AI導入支援組織「Microsoft Frontier Company」設立 6000人体制で顧客企業を支援",
-    "url": "https://www.itmedia.co.jp/news/articles/2607/03/news067.html",
-    "summary": "Microsoftが顧客先常駐でAI導入を支援する新組織「Microsoft Frontier Company」を設立。投資額25億ドル、約6000人規模で企業のAI導入競争に本腰を入れる。",
-    "importance": 4,
-    "category": "企業IT",
-    "reason": "大手ベンダーによる大規模支援体制の構築は企業のAI導入の実務面・購買判断に直接影響するため重要。",
-    "published_at": "2026-07-03 06:37:00",
     "created_at": "2026-07-04 01:50:09"
   },
   {
